@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -122,7 +122,7 @@ $(document).ready(function(){initNavTree('moduleVCM.html',''); initResizable(); 
 <p>Related examples are <a class="el" href="dvcm-2d_8cpp_source.html">geometry/volumes/dvcm-2d.cpp</a>, <a class="el" href="dvcm-3d_8cpp_source.html">geometry/surfaces/dvcm-3d.cpp</a>, <a class="el" href="dvcm-2d-curvature_8cpp_source.html">geometry/surfaces/dvcm-2d-curvature.cpp</a>.</p>
 <h1><a class="anchor" id="moduleVCM_sec1"></a>
 Voronoi Covariance Measure</h1>
-<p>The <em>Voronoi</em> <em>covariance</em> <em>measure</em> (VCM) has been introduced in <a class="el" href="citelist.html#CITEREF_Merigot_2011-tvcg">[95]</a> for normals and curvature estimations. Let <em>K</em> be a compact subset of \(\mathbb{R}^3\) and \(d_K\) the <em>distance</em> <em>function</em> to <em>K</em>, i.e. the map \( d_K(x) := \min_{p\in K} \|p-x\| \). <a class="el" href="structA.html">A</a> point <em>p</em> where the previous minimum is reached is called a <em>projection</em> of <em>x</em> on <em>K</em>. Almost every point admits a single projection on <em>K</em>, thus defining a map \( p_K: \mathbb{R}^3 \to K \) almost everywhere. The <em>R-<em>offset</em> of</em> <em>K</em> is the <em>R-sublevel</em> set of \( d_K\), i.e. the set \(K^R:=d_K^{-1}(]-\infty, R[)\). The VCM maps any integrable function \(\chi:\mathbb{R}^3 \to \mathbb{R}^+\) to the matrix  </p><p class="formulaDsp">
+<p>The <em>Voronoi</em> <em>covariance</em> <em>measure</em> (VCM) has been introduced in <a class="el" href="citelist.html#CITEREF_Merigot_2011-tvcg">[95]</a> for normals and curvature estimations. Let <em>K</em> be a compact subset of \(\mathbb{R}^3\) and \(d_K\) the <em>distance</em> <em>function</em> to <em>K</em>, i.e. the map \( d_K(x) := \min_{p\in K} \|p-x\| \). A point <em>p</em> where the previous minimum is reached is called a <em>projection</em> of <em>x</em> on <em>K</em>. Almost every point admits a single projection on <em>K</em>, thus defining a map \( p_K: \mathbb{R}^3 \to K \) almost everywhere. The <em>R-<em>offset</em> of</em> <em>K</em> is the <em>R-sublevel</em> set of \( d_K\), i.e. the set \(K^R:=d_K^{-1}(]-\infty, R[)\). The VCM maps any integrable function \(\chi:\mathbb{R}^3 \to \mathbb{R}^+\) to the matrix  </p><p class="formulaDsp">
 \[
 \mathcal{V}_{K,R}(\chi) := \int_{K^R}(x-p_K(x))(x-p_K(x))^{\mathbf{t}} \chi(p_K(x)) d x.
 \]
@@ -268,7 +268,7 @@ Absolute curvature estimation with Voronoi Covariance Measure.</div></div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

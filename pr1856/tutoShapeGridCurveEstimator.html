@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -141,8 +141,8 @@ Tracking, grid curve, range</h1>
 <div class="line">  <span class="comment">//adjacency (4-connectivity)</span></div>
 <div class="line">  SurfelAdjacency&lt;2&gt; sAdj( <span class="keyword">true</span> );</div>
 <div class="ttc" id="anamespaceDGtal_1_1Z2i_html_a6183d00ec6f8c4f81748fd20a52e5590"><div class="ttname"><a href="namespaceDGtal_1_1Z2i.html#a6183d00ec6f8c4f81748fd20a52e5590">DGtal::Z2i::KSpace</a></div><div class="ttdeci">KhalimskySpaceND&lt; 2, Integer &gt; KSpace</div><div class="ttdef"><b>Definition</b> <a href="StdDefs_8h_source.html#l00077">StdDefs.h:77</a></div></div>
-</div><!-- fragment --><p>Since there is only one connected digital set, a fast method is used to find a first boundary element (i.e. a 1-cell between a 2-cell inside the shape and a 2-cell outside the shape). Instead of scanning the whole domain, points are randomly tested, until one point inside the shape and one point outside the shape are found. <a class="el" href="structA.html">A</a> dichotomic process is then used to retrieve the boundary element that is lying between these two points.</p>
-<dl class="section note"><dt>Note</dt><dd><a class="el" href="structA.html">A</a> <a class="el" href="classDGtal_1_1InputException.html">DGtal::InputException</a> is raised if the method fails to find two different points.</dd></dl>
+</div><!-- fragment --><p>Since there is only one connected digital set, a fast method is used to find a first boundary element (i.e. a 1-cell between a 2-cell inside the shape and a 2-cell outside the shape). Instead of scanning the whole domain, points are randomly tested, until one point inside the shape and one point outside the shape are found. A dichotomic process is then used to retrieve the boundary element that is lying between these two points.</p>
+<dl class="section note"><dt>Note</dt><dd>A <a class="el" href="classDGtal_1_1InputException.html">DGtal::InputException</a> is raised if the method fails to find two different points.</dd></dl>
 <p>From one boundary 1-cell, the contour is then implicitly tracked as follows:</p>
 <div class="fragment"><div class="line">  <span class="comment">//searching for one boundary element</span></div>
 <div class="line">  <a class="code hl_typedef" href="namespaceDGtal_1_1Z2i.html#ada8961626acc7fab62a96bf22bc74281">Z2i::SCell</a> bel = <a class="code hl_function" href="classDGtal_1_1Surfaces.html#a48e3a0e7c4728f6a6f23ec6f468a41b8">Surfaces&lt;Z2i::KSpace&gt;::findABel</a>( ks, dig, 1000 );</div>
@@ -246,7 +246,7 @@ Required includes</h1>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageTutorials.html">Tutorials</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

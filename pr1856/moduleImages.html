@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -229,11 +229,11 @@ Main models</h1>
 <h2><a class="anchor" id="dgtalImagesModelsVector"></a>
 ImageContainerBySTLVector</h2>
 <p><a class="el" href="classDGtal_1_1ImageContainerBySTLVector.html">ImageContainerBySTLVector</a> is a model of <a class="el" href="structDGtal_1_1concepts_1_1CImage.html" title="Aim: Defines the concept describing a read/write image, having an output iterator.">concepts::CImage</a> that inherits the STL vector class. The hyper-rectangular domain, which the only model of domain accepted, is linearized so that each point is mapped, from its coordinates, into an index and each index is mapped into a unique value, as in any one-dimensional array.</p>
-<p>Let \( n \) be the domain size (the number of points). At construction all the needed space is allocated and filled with a default value (0) in \( O(n) \) space and time. After that, you can access to the value associated to any point at any time. Each access for reading (<code>operator()</code>) or writing ('setValue`) values is in \( O(1) \).</p>
+<p>Let \( n \) be the domain size (the number of points). At construction all the needed space is allocated and filled with a default value (0) in \( O(n) \) space and time. After that, you can access to the value associated to any point at any time. Each access for reading (<code>operator()</code>) or writing (<code>setValue</code>) values is in \( O(1) \).</p>
 <p>The (constant) range of this class only used the built-in iterators of the underlying STL vector. It is therefore a fast way of iterating over the values of the image.</p>
 <h2><a class="anchor" id="dgtalImagesModelsMap"></a>
 ImageContainerBySTLMap</h2>
-<p><a class="el" href="classDGtal_1_1ImageContainerBySTLMap.html">ImageContainerBySTLMap</a> is a model of <a class="el" href="structDGtal_1_1concepts_1_1CImage.html" title="Aim: Defines the concept describing a read/write image, having an output iterator.">concepts::CImage</a> that inherits the STL map class. The domain can be any set of points. Values are stored and associated to points in pairs point-value. The set of points stored in this way may be any domain subset. <a class="el" href="structA.html">A</a> default value (user-defined) is automatically associated to each point of the domain that does not belong the subset for which values are known. Once constructed (in \( O(1) \)), the image is valid and every point of the image domain has a value, which can be read and overwritten.</p>
+<p><a class="el" href="classDGtal_1_1ImageContainerBySTLMap.html">ImageContainerBySTLMap</a> is a model of <a class="el" href="structDGtal_1_1concepts_1_1CImage.html" title="Aim: Defines the concept describing a read/write image, having an output iterator.">concepts::CImage</a> that inherits the STL map class. The domain can be any set of points. Values are stored and associated to points in pairs point-value. The set of points stored in this way may be any domain subset. A default value (user-defined) is automatically associated to each point of the domain that does not belong the subset for which values are known. Once constructed (in \( O(1) \)), the image is valid and every point of the image domain has a value, which can be read and overwritten.</p>
 <p>The pairs point-value are stored in a red-black tree, where the points are used as keys, so that each access for reading (<code>operator()</code>) or writing (<code>setValue</code>) values is in \( O(log m) \), where \( m \) is the cardinal of the subset for which values are known (less or equal to the domain size \( n \)).</p>
 <p>The (constant) range of this class adapts the domain iterators in order to deal with values instead of points. The <code>operator*</code> of the iterators provided by the range calls the <code>operator()</code> and use the <code>setValue</code> method of the class.</p>
 <h2><a class="anchor" id="dgtalImagesModelsHashTree"></a>
@@ -350,7 +350,7 @@ ImageAdapter</h2>
 ArrayImageAdapter</h2>
 <p>The ArrayImageAdapter class is less generic than <a class="el" href="classDGtal_1_1ImageAdapter.html" title="Aim: implements an image adapter with a given domain (i.e. a subdomain) and 3 functors : g for domain...">ImageAdapter</a> but is able to adapt any storage that have a random-access iterator to a <a class="el" href="structDGtal_1_1concepts_1_1CImage.html" title="Aim: Defines the concept describing a read/write image, having an output iterator.">concepts::CImage</a> model. It is thus usable on C-style array but also on STL container like <code>std::vector</code> (and therefore on <a class="el" href="classDGtal_1_1ImageContainerBySTLVector.html">ImageContainerBySTLVector</a>) and on another ArrayImageAdapter instances.</p>
 <p>In addition, this class allows to restrict the visibility to a sub-domain of the definition domain and provides a read-write random-access iterator (depending on the mutability of the storage's iterator) with fast access to the underlying point (no need to iterate over the domain).</p>
-<p><a class="el" href="structA.html">A</a> common usage of this last feature is for padded raw data.</p>
+<p>A common usage of this last feature is for padded raw data.</p>
 <p>In order to illustrate the following ArrayImageAdapter usages, we need some common includes: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;new&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;cmath&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
@@ -434,7 +434,7 @@ Subsampling functor</h2>
 <div class="line">                            Image2D::Value,</div>
 <div class="line">                            functors::Identity &gt; ConstImageAdapterForSubSampling;</div>
 <div class="line"> </div>
-</div><!-- fragment --><p><a class="el" href="structA.html">A</a> subsampling functor can be constructed from a given grid size and a shift vector:</p>
+</div><!-- fragment --><p>A subsampling functor can be constructed from a given grid size and a shift vector:</p>
 <div class="fragment"><div class="line">    <a class="code hl_class" href="classDGtal_1_1functors_1_1BasicDomainSubSampler.html">DGtal::functors::BasicDomainSubSampler&lt;Image2D::Domain&gt;</a> subSampler2D(image2D.domain(), aGridSize2D, <a class="code hl_typedef" href="namespaceDGtal_1_1Z2i.html#ac0a04516c81db6f4a583eddda0f64875">Z2i::Point</a>(0 ,0));</div>
 <div class="ttc" id="aclassDGtal_1_1functors_1_1BasicDomainSubSampler_html"><div class="ttname"><a href="classDGtal_1_1functors_1_1BasicDomainSubSampler.html">DGtal::functors::BasicDomainSubSampler</a></div><div class="ttdoc">Aim: Functor that subsamples an initial domain by given a grid size and a shift vector....</div><div class="ttdef"><b>Definition</b> <a href="BasicPointFunctors_8h_source.html#l00644">BasicPointFunctors.h:645</a></div></div>
 <div class="ttc" id="anamespaceDGtal_1_1Z2i_html_ac0a04516c81db6f4a583eddda0f64875"><div class="ttname"><a href="namespaceDGtal_1_1Z2i.html#ac0a04516c81db6f4a583eddda0f64875">DGtal::Z2i::Point</a></div><div class="ttdeci">Space::Point Point</div><div class="ttdef"><b>Definition</b> <a href="StdDefs_8h_source.html#l00095">StdDefs.h:95</a></div></div>
@@ -453,7 +453,7 @@ Subsampling functor</h2>
 Constant image from a function, functor or lambda</h2>
 <p>If you need to define an image as the result of a callable object (function, functor or lambda) and you don't want to precalculate it or to store it, you should consider using the <a class="el" href="classDGtal_1_1functors_1_1ConstImageFunctorHolder.html">functors::ConstImageFunctorHolder</a> class.</p>
 <p>An instance of this class must be constructed through the associated helper <a class="el" href="namespaceDGtal_1_1functors.html#ae078b1e517d167341988d5a5d6366a91">functors::holdConstImageFunctor</a> and you can use any callable object that accepts a point alone or a point and a domain (in order to have a domain dependent image definition).</p>
-<p><a class="el" href="structA.html">A</a> first usage example should be composed of the appropriate include: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &quot;DGtal/images/ConstImageFunctorHolder.h&quot;</span></div>
+<p>A first usage example should be composed of the appropriate include: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &quot;DGtal/images/ConstImageFunctorHolder.h&quot;</span></div>
 </div><!-- fragment --><p> followed by the image definition: </p><div class="fragment"><div class="line">  <span class="keyword">const</span> <a class="code hl_typedef" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#acd532b318489cd93df57e0b3d136d050">Domain</a> domain1(<a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(1,1), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(16,16));</div>
 <div class="line"> </div>
 <div class="line">  <span class="keyword">auto</span> image1 = <a class="code hl_function" href="namespaceDGtal_1_1functors.html#ae078b1e517d167341988d5a5d6366a91">DGtal::functors::holdConstImageFunctor</a>(</div>
@@ -494,7 +494,7 @@ Constant image from a function, functor or lambda</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageImage.html">Image package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:15 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

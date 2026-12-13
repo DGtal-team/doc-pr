@@ -7,7 +7,7 @@ var searchData=
   ['basic_20graph_20definitions_20and_20concepts_4',['Basic graph definitions and concepts',['../moduleGraphDefinitions.html',1,'packageGraph']]],
   ['beltrami_20operator_5',['Heat Kernel Laplace&amp;ndash;Beltrami Operator',['../moduleHeatLaplaceOperator.html',1,'packageDEC']]],
   ['bibliography_6',['Bibliography',['../citelist.html',1,'']]],
-  ['binding_7',['DGtal python binding',['../packagePython.html',1,'packageIntroduction']]],
+  ['binding_7',['DGtal Python binding',['../packagePython.html',1,'index']]],
   ['board2d_3a_20a_20stream_20mechanism_20for_20displaying_202d_20digital_20objects_8',['Board2D: a stream mechanism for displaying 2D digital objects',['../moduleBoard2D.html',1,'packageIO']]],
   ['boost_3a_3agraph_20library_9',['Interfacing with boost::graph library',['../moduleBoostGraphWrapping.html',1,'packageGraph']]],
   ['boundary_20from_20image_10',['Tutorial &quot;Image -&gt; Region -&gt; Grid curve -&gt;  Extracting level set boundary from Image&quot;',['../tutoImageGridCurveExtraction.html',1,'packageTutorials']]],

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -108,7 +108,7 @@ $(document).ready(function(){initNavTree('classDGtal_1_1ParallelStrip.html','');
 </div><!--header-->
 <div class="contents">
 
-<p>Aim: <a class="el" href="structA.html">A</a> parallel strip in the space is the intersection of two parallel half-planes such that each half-plane includes the other.  
+<p>Aim: A parallel strip in the space is the intersection of two parallel half-planes such that each half-plane includes the other.  
  <a href="classDGtal_1_1ParallelStrip.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="ParallelStrip_8h_source.html">DGtal/geometry/surfaces/ParallelStrip.h</a>&gt;</code></p>
@@ -192,12 +192,12 @@ Private Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TSpace, bool muIncluded = true, bool muPlusNuIncluded = true&gt;<br />
-class DGtal::ParallelStrip&lt; TSpace, muIncluded, muPlusNuIncluded &gt;</div><p>Aim: <a class="el" href="structA.html">A</a> parallel strip in the space is the intersection of two parallel half-planes such that each half-plane includes the other. </p>
+class DGtal::ParallelStrip&lt; TSpace, muIncluded, muPlusNuIncluded &gt;</div><p>Aim: A parallel strip in the space is the intersection of two parallel half-planes such that each half-plane includes the other. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1ParallelStrip.html" title="Aim: A parallel strip in the space is the intersection of two parallel half-planes such that each hal...">ParallelStrip</a>' </p>
 <p>If N is the unit normal to one of the half-plane, the set of point <em>X</em> that is included in the strip satisfies some: \( \mu
 \le N \cdot X \le \mu + \nu \), where inequalities can be large or strict.</p>
 <p>The <b>normal</b> to the strip is the vector <em>N</em>. The <b>width</b> of the strip is the scalar \(\nu\). The <b>axis</b> <b>width</b> of the strip is the quantity \(|\nu / N_i|\) where \(|N_i|\) is the greatest component.</p>
-<p><b>Models:</b> <a class="el" href="structA.html">A</a> <a class="el" href="classDGtal_1_1ParallelStrip.html" title="Aim: A parallel strip in the space is the intersection of two parallel half-planes such that each hal...">ParallelStrip</a> is a model of <a class="el" href="structDGtal_1_1concepts_1_1CPointPredicate.html" title="Aim: Defines a predicate on a point.">concepts::CPointPredicate</a>.</p>
+<p><b>Models:</b> A <a class="el" href="classDGtal_1_1ParallelStrip.html" title="Aim: A parallel strip in the space is the intersection of two parallel half-planes such that each hal...">ParallelStrip</a> is a model of <a class="el" href="structDGtal_1_1concepts_1_1CPointPredicate.html" title="Aim: Defines a predicate on a point.">concepts::CPointPredicate</a>.</p>
 <dl class="section note"><dt>Note</dt><dd>Parallel strips of axis width smaller than 1 are not naive digital planes since their parameters are floating-point values. However, they approach naive digital planes.</dd>
 <dd>
 Parallel strips of diagonal width smaller than \(\sqrt{3}\) are not standard digital planes since their parameters are floating-point values. However, they approach standard digital planes.</dd></dl>
@@ -938,7 +938,7 @@ template&lt;typename TSpace , bool muIncluded = true, bool muPlusNuIncluded = tr
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1ParallelStrip.html">ParallelStrip</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:51 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:23 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

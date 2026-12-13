@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -226,7 +226,7 @@ Vertex-interpolated corrected greatest principal curvature and direction, r=1</d
 <div class="line">  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1Shortcuts.html">Shortcuts&lt; KSpace &gt;</a>          SH;</div>
 <div class="line">  <span class="keyword">typedef</span> <a id="_a9" name="_a9"></a><a class="code hl_class" href="classDGtal_1_1ShortcutsGeometry.html">ShortcutsGeometry&lt; KSpace &gt;</a> SHG;</div>
 <div class="line">  std::string  poly = argv[ 1 ]; <span class="comment">// polynomial</span></div>
-<div class="line">  <span class="keyword">const</span> <span class="keywordtype">double</span>    <a id="_a10" name="_a10"></a><a class="code hl_class" href="classB.html">B</a> = argc &gt; 2 ? atof( argv[ 2 ] ) : 1.0; <span class="comment">// max ||_oo bbox</span></div>
+<div class="line">  <span class="keyword">const</span> <span class="keywordtype">double</span>    B = argc &gt; 2 ? atof( argv[ 2 ] ) : 1.0; <span class="comment">// max ||_oo bbox</span></div>
 <div class="line">  <span class="keyword">const</span> <span class="keywordtype">double</span>    h = argc &gt; 3 ? atof( argv[ 3 ] ) : 1.0; <span class="comment">// gridstep</span></div>
 <div class="line">  <span class="keyword">const</span> <span class="keywordtype">double</span>    R = argc &gt; 4 ? atof( argv[ 4 ] ) : 2.0; <span class="comment">// radius of measuring ball</span></div>
 <div class="line">  std::string  mode = argc &gt; 5 ? argv[ 5 ] : <span class="stringliteral">&quot;Const&quot;</span>; <span class="comment">// either Const or Interp</span></div>
@@ -239,23 +239,23 @@ Vertex-interpolated corrected greatest principal curvature and direction, r=1</d
 <div class="line">  <span class="keyword">auto</span> params = SH::defaultParameters() | SHG::defaultParameters();</div>
 <div class="line">  params( <span class="stringliteral">&quot;t-ring&quot;</span>, 3 )( <span class="stringliteral">&quot;surfaceTraversal&quot;</span>, <span class="stringliteral">&quot;Default&quot;</span> );</div>
 <div class="line">  params( <span class="stringliteral">&quot;polynomial&quot;</span>, poly )( <span class="stringliteral">&quot;gridstep&quot;</span>, h );</div>
-<div class="line">  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -<a class="code hl_class" href="classB.html">B</a> )( <span class="stringliteral">&quot;maxAABB&quot;</span>, <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line">  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -B )( <span class="stringliteral">&quot;maxAABB&quot;</span>, B );</div>
 <div class="line">  params( <span class="stringliteral">&quot;offset&quot;</span>, 3.0 );</div>
 <div class="line">  <span class="keyword">auto</span> shape       = SH::makeImplicitShape3D( params );</div>
-<div class="line">  <span class="keyword">auto</span> <a id="a11" name="a11"></a><a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>           = SH::getKSpace( params );</div>
+<div class="line">  <span class="keyword">auto</span> <a id="a10" name="a10"></a><a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>           = SH::getKSpace( params );</div>
 <div class="line">  <span class="keyword">auto</span> dshape      = SH::makeDigitizedImplicitShape3D( shape, params );</div>
 <div class="line">  <span class="keyword">auto</span> bimage      = SH::makeBinaryImage( dshape, params );</div>
 <div class="line">  <span class="keywordflow">if</span> ( bimage == <span class="keyword">nullptr</span> )</div>
 <div class="line">    {</div>
-<div class="line">      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a id="a12" name="a12"></a><a class="code hl_function" href="classDGtal_1_1Trace.html#a7fc3d7aa5e75357287452e5689e03efa">error</a>() &lt;&lt;  <span class="stringliteral">&quot;Unable to read polynomial &lt;&quot;</span></div>
+<div class="line">      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a id="a11" name="a11"></a><a class="code hl_function" href="classDGtal_1_1Trace.html#a7fc3d7aa5e75357287452e5689e03efa">error</a>() &lt;&lt;  <span class="stringliteral">&quot;Unable to read polynomial &lt;&quot;</span></div>
 <div class="line">                    &lt;&lt; poly.c_str() &lt;&lt; <span class="stringliteral">&quot;&gt;&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line">      <span class="keywordflow">return</span> 1;</div>
 <div class="line">    }</div>
 <div class="line">  <span class="keyword">auto</span> sembedder   = SH::getSCellEmbedder( <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a> );</div>
 <div class="line">  <span class="keyword">auto</span> embedder    = SH::getCellEmbedder( <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a> );</div>
-<div class="line">  <span class="keyword">auto</span> <a id="a13" name="a13"></a><a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>     = SH::makeDigitalSurface( bimage, <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>, params );</div>
+<div class="line">  <span class="keyword">auto</span> <a id="a12" name="a12"></a><a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>     = SH::makeDigitalSurface( bimage, <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>, params );</div>
 <div class="line">  <span class="keyword">auto</span> surfels     = SH::getSurfelRange( <a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>, params );</div>
-<div class="line">  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a id="a14" name="a14"></a><a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;- surface has &quot;</span> &lt;&lt; surfels.size()&lt;&lt; <span class="stringliteral">&quot; surfels.&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line">  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a id="a13" name="a13"></a><a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;- surface has &quot;</span> &lt;&lt; surfels.size()&lt;&lt; <span class="stringliteral">&quot; surfels.&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line"> </div>
 <div class="line">  SM smesh;</div>
 <div class="line">  std::vector&lt; SM::Vertices &gt; faces;</div>
@@ -341,7 +341,7 @@ Vertex-interpolated corrected greatest principal curvature and direction, r=1</d
 <div class="line">  <span class="comment">// Remove normals for better blocky display.</span></div>
 <div class="line">  smesh.vertexNormals() = SH::RealVectors();</div>
 <div class="line">  smesh.faceNormals()   = SH::RealVectors();</div>
-<div class="line">  <span class="keyword">typedef</span> <a id="_a15" name="_a15"></a><a class="code hl_struct" href="structDGtal_1_1SurfaceMeshWriter.html">SurfaceMeshWriter&lt; RealPoint, RealVector &gt;</a> SMW;</div>
+<div class="line">  <span class="keyword">typedef</span> <a id="_a14" name="_a14"></a><a class="code hl_struct" href="structDGtal_1_1SurfaceMeshWriter.html">SurfaceMeshWriter&lt; RealPoint, RealVector &gt;</a> SMW;</div>
 <div class="line">  <span class="keyword">const</span> <span class="keywordtype">double</span>    Kmax = std::max( fabs( *exp_K1_min_max.first ),</div>
 <div class="line">                                   fabs( *exp_K2_min_max.second ) );</div>
 <div class="line">  <span class="keyword">const</span> <span class="keyword">auto</span> colormapK1 = <a class="code hl_function" href="namespaceDGtal.html#a2f512f10158f1714e32151336072f150">makeQuantifiedColorMap</a>( <a class="code hl_function" href="curvature-comparator-ii-cnc-3d_8cpp.html#a6b119c76b13c64dc85622b1258bdb400">makeColorMap</a>( -Kmax, Kmax ) );</div>
@@ -375,7 +375,6 @@ Vertex-interpolated corrected greatest principal curvature and direction, r=1</d
 <div class="line">                          SH::Color::Black, SH::Color(128, 0,128 ) );</div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Color_html"><div class="ttname"><a href="classDGtal_1_1Color.html">DGtal::Color</a></div><div class="ttdoc">Structure representing an RGB triple with alpha component.</div><div class="ttdef"><b>Definition</b> <a href="Color_8h_source.html#l00076">Color.h:77</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1GradientColorMap_html"><div class="ttname"><a href="classDGtal_1_1GradientColorMap.html">DGtal::GradientColorMap</a></div><div class="ttdoc">Aim: This class template may be used to (linearly) convert scalar values in a given range into a colo...</div><div class="ttdef"><b>Definition</b> <a href="GradientColorMap_8h_source.html#l00119">GradientColorMap.h:120</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1GradientColorMap_html_a0d40c7b3643e533b2357ce908ae1f08c"><div class="ttname"><a href="classDGtal_1_1GradientColorMap.html#a0d40c7b3643e533b2357ce908ae1f08c">DGtal::GradientColorMap::addColor</a></div><div class="ttdeci">void addColor(const Color &amp;color)</div></div>
@@ -403,7 +402,7 @@ Vertex-interpolated corrected greatest principal curvature and direction, r=1</d
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:10 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:15:40 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -2,11 +2,11 @@ var hierarchy =
 [
     [ "DGtal::LabelledMap< TData, L, TWord, N, M >::__AnyBlock", "structDGtal_1_1LabelledMap_1_1____AnyBlock.html", null ],
     [ "DGtal::LabelledMap< TData, L, TWord, N, M >::__FirstBlock", "structDGtal_1_1LabelledMap_1_1____FirstBlock.html", null ],
-    [ "A< TC, TD >", "structA.html", null ],
-    [ "A1", "structA1.html", null ],
-    [ "A< TC, int >", "structA.html", [
-      [ "B< TC >", "classB.html", null ]
+    [ "_A< TC, TD >", "struct__A.html", null ],
+    [ "_A< TC, int >", "struct__A.html", [
+      [ "_B< TC >", "class__B.html", null ]
     ] ],
+    [ "A1", "structA1.html", null ],
     [ "DGtal::functors::Abs< T >", "structDGtal_1_1functors_1_1Abs.html", null ],
     [ "boost::AdaptableBinaryFunction< Func, First, Second >", "structboost_1_1AdaptableBinaryFunction.html", null ],
     [ "boost::AdaptableBinaryPredicate< Func, First, Second >", "structboost_1_1AdaptableBinaryPredicate.html", null ],

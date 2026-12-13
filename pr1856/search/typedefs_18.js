@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['z2_0',['Z2',['../namespaceDGtal_1_1Z2i.html#adf7ebed7141fd4101a0eb93ed99145c5',1,'DGtal::Z2i']]],
-  ['z3_1',['Z3',['../namespaceDGtal_1_1Z3i.html#a53d22fc69530a513baf89080684d8158',1,'DGtal::Z3i']]],
-  ['zerotickedcolormap_2',['ZeroTickedColorMap',['../classDGtal_1_1Shortcuts.html#af538ffd54006f362aee0635dd73d64fd',1,'DGtal::Shortcuts']]]
+  ['yes_0',['yes',['../structDGtal_1_1detail_1_1HasNestedTypeCategory.html#a6b8251e160eab0ce8ecf56f5c1ed3b52',1,'DGtal::detail::HasNestedTypeCategory::yes'],['../structDGtal_1_1detail_1_1HasNestedTypeType.html#af6cd5312bfe446d297d8dd10a09ebcf3',1,'DGtal::detail::HasNestedTypeType::yes']]]
 ];

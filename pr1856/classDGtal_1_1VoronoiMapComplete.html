@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -261,7 +261,7 @@ class DGtal::VoronoiMapComplete&lt; TSpace, TPointPredicate, TSeparableMetric, T
 <li>as we have to use a specific container to store the per pixel equi-distant points we obviously have a memory overhead when there are equi-distant points, but a slight computational one too to access sites from the container (std::set&lt;Point&gt; per grid point).</li>
 </ul>
 <p>See <a class="el" href="moduleVolumetric.html">nD Volumetric Analysis using Separable Processes</a> documentation page.</p>
-<p>By default, the domain is considered non-periodic but per-dimension periodicity can be specified in the constructor. When the domain has periodic dimensions, the closest point coordinates <code><a class="el" href="classB.html">B</a></code> to a given point <code><a class="el" href="structA.html">A</a></code> may not be between the lower and upper bounds of the domain, in such a way that the non-periodic distance between <code><a class="el" href="structA.html">A</a></code> and <code><a class="el" href="classB.html">B</a></code> is equal to their distance considering the periodicity.</p>
+<p>By default, the domain is considered non-periodic but per-dimension periodicity can be specified in the constructor. When the domain has periodic dimensions, the closest point coordinates <code>B</code> to a given point <code>A</code> may not be between the lower and upper bounds of the domain, in such a way that the non-periodic distance between <code>A</code> and <code>B</code> is equal to their distance considering the periodicity.</p>
 <p>The metric is specified by a model of <a class="el" href="structDGtal_1_1concepts_1_1CSeparableMetric.html" title="Aim: defines the concept of separable metrics.">concepts::CSeparableMetric</a> (for instance, any instance of <a class="el" href="classDGtal_1_1ExactPredicateLpSeparableMetric.html" title="Aim: implements separable l_p metrics with exact predicates.">ExactPredicateLpSeparableMetric</a> or <a class="el" href="classDGtal_1_1InexactPredicateLpSeparableMetric.html" title="Aim: implements separable l_p metrics with approximated predicates.">InexactPredicateLpSeparableMetric</a>). If the separable metric has a complexity of O(h) for its "hiddenBy" predicate, the overall Voronoi construction algorithm is in \( O(f.h.d.n^d)\) for \(
 n^d\) domains (see class constructor). For Euclidean the \(
 l_2\) metric, the overall computation is in \( O(f.d.n^d)\), which is optimal.</p>
@@ -1670,7 +1670,7 @@ template&lt;typename TSpace , typename TPointPredicate , typename TSeparableMetr
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1VoronoiMapComplete.html">VoronoiMapComplete</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:54 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:25 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

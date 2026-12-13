@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -220,7 +220,7 @@ Private Attributes</h2></td></tr>
 class DGtal::DistanceBreadthFirstVisitor&lt; TGraph, TVertexFunctor, TMarkSet &gt;</div><p>Aim: This class is useful to perform an exploration of a graph given a starting point or set (called initial core) and a distance criterion. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1DistanceBreadthFirstVisitor.html" title="Aim: This class is useful to perform an exploration of a graph given a starting point or set (called ...">DistanceBreadthFirstVisitor</a>' </p>
 <p>The visitor implements a modified breadth-first algorithm on the graph of adjacencies that is based on a priority queue, the priority of which is given by the distance object (and not by the topological distance as in classical breadth-first traversal). It can be used not only to detect connected component but also to identify the layers of the object located at a given distance of a starting set.</p>
-<p>The <b>core</b> of the visitor is by definition at the beginning the set of points at the lowest distances. <a class="el" href="structA.html">A</a> layer is a set of vertices at the same distance. The visitor can visit one vertex at a time or one layer at a time. Each layer is at a different distance from the initial core, layers having increasing distances.</p>
+<p>The <b>core</b> of the visitor is by definition at the beginning the set of points at the lowest distances. A layer is a set of vertices at the same distance. The visitor can visit one vertex at a time or one layer at a time. Each layer is at a different distance from the initial core, layers having increasing distances.</p>
 <p>The object guarantees that vertices are visited in a non-decreasing ordering with respect to the distance object, as long as the breadth-first traversal order can be consistent with the given distance ordering.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -1265,7 +1265,7 @@ template&lt;typename TGraph , typename TVertexFunctor , typename TMarkSet  = typ
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1DistanceBreadthFirstVisitor.html">DistanceBreadthFirstVisitor</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:47 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:19 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

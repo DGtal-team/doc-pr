@@ -106,68 +106,6 @@
             </Subnodes>
            </Node>
            <Node>
-            <Name>DGtal python binding</Name>
-            <Path>packagePython.html</Path>
-          <Subnodes>
-             <Node>
-              <Name>Installing and building the library</Name>
-              <Path>packagePython.html</Path>
-              <Anchor>install_and_build</Anchor>
-             </Node>
-             <Node>
-              <Name>Examples</Name>
-              <Path>packagePython.html</Path>
-              <Anchor>code_example_python</Anchor>
-            <Subnodes>
-               <Node>
-                <Name>Topology example (Euler characteristics)</Name>
-                <Path>packagePython.html</Path>
-                <Anchor>topology_example</Anchor>
-               </Node>
-               <Node>
-                <Name>Geometrical Estimators (Curvature and normals)</Name>
-                <Path>packagePython.html</Path>
-                <Anchor>shortcuts_examples_python</Anchor>
-               </Node>
-              </Subnodes>
-             </Node>
-             <Node>
-              <Name>Documentation</Name>
-              <Path>packagePython.html</Path>
-              <Anchor>documentation_python</Anchor>
-            <Subnodes>
-               <Node>
-                <Name>Base, Topology and Kernel</Name>
-                <Path>packagePython.html</Path>
-                <Anchor>base_topology_kernel</Anchor>
-               </Node>
-               <Node>
-                <Name>Python Shortcuts</Name>
-                <Path>packagePython.html</Path>
-                <Anchor>shortcuts_python</Anchor>
-              <Subnodes>
-                 <Node>
-                  <Name>Classes</Name>
-                  <Path>packagePython.html</Path>
-                  <Anchor>shortcuts_classes_python</Anchor>
-                 </Node>
-                 <Node>
-                  <Name>Functions</Name>
-                  <Path>packagePython.html</Path>
-                  <Anchor>shortcuts_functions_python</Anchor>
-                 </Node>
-                 <Node>
-                  <Name>Helpers functions</Name>
-                  <Path>packagePython.html</Path>
-                  <Anchor>shortcuts_helpers_python</Anchor>
-                 </Node>
-                </Subnodes>
-               </Node>
-              </Subnodes>
-             </Node>
-            </Subnodes>
-           </Node>
-           <Node>
             <Name>Building DGtal</Name>
             <Path>moduleBuildDGtal.html</Path>
           <Subnodes>
@@ -800,6 +738,68 @@
           </Subnodes>
          </Node>
          <Node>
+          <Name>DGtal Python binding</Name>
+          <Path>packagePython.html</Path>
+        <Subnodes>
+           <Node>
+            <Name>Installing and building the library</Name>
+            <Path>packagePython.html</Path>
+            <Anchor>install_and_build</Anchor>
+           </Node>
+           <Node>
+            <Name>Examples</Name>
+            <Path>packagePython.html</Path>
+            <Anchor>code_example_python</Anchor>
+          <Subnodes>
+             <Node>
+              <Name>Topology example (Euler characteristics)</Name>
+              <Path>packagePython.html</Path>
+              <Anchor>topology_example</Anchor>
+             </Node>
+             <Node>
+              <Name>Geometrical Estimators (Curvature and normals)</Name>
+              <Path>packagePython.html</Path>
+              <Anchor>shortcuts_examples_python</Anchor>
+             </Node>
+            </Subnodes>
+           </Node>
+           <Node>
+            <Name>Documentation</Name>
+            <Path>packagePython.html</Path>
+            <Anchor>documentation_python</Anchor>
+          <Subnodes>
+             <Node>
+              <Name>Base, Topology and Kernel</Name>
+              <Path>packagePython.html</Path>
+              <Anchor>base_topology_kernel</Anchor>
+             </Node>
+             <Node>
+              <Name>Python Shortcuts</Name>
+              <Path>packagePython.html</Path>
+              <Anchor>shortcuts_python</Anchor>
+            <Subnodes>
+               <Node>
+                <Name>Classes</Name>
+                <Path>packagePython.html</Path>
+                <Anchor>shortcuts_classes_python</Anchor>
+               </Node>
+               <Node>
+                <Name>Functions</Name>
+                <Path>packagePython.html</Path>
+                <Anchor>shortcuts_functions_python</Anchor>
+               </Node>
+               <Node>
+                <Name>Helpers functions</Name>
+                <Path>packagePython.html</Path>
+                <Anchor>shortcuts_helpers_python</Anchor>
+               </Node>
+              </Subnodes>
+             </Node>
+            </Subnodes>
+           </Node>
+          </Subnodes>
+         </Node>
+         <Node>
           <Name>Base package</Name>
           <Path>packageBase.html</Path>
         <Subnodes>
@@ -843,6 +843,60 @@
                 <Name>Circulators</Name>
                 <Path>moduleIteratorsRanges.html</Path>
                 <Anchor>subsecIteratorRangesAdaptersCirculators</Anchor>
+               </Node>
+              </Subnodes>
+             </Node>
+             <Node>
+              <Name>Iterator Utilities</Name>
+              <Path>moduleIteratorsRanges.html</Path>
+              <Anchor>secIteratorRangesUtils</Anchor>
+            <Subnodes>
+               <Node>
+                <Name>Useful functions</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangesUtilsFuns</Anchor>
+               </Node>
+               <Node>
+                <Name>Categories and other associated types</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangesUtilsTags</Anchor>
+               </Node>
+               <Node>
+                <Name>For developers: Tag dispatching</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangesUtilsTagsDispatching</Anchor>
+               </Node>
+               <Node>
+                <Name>For developers: How to create new iterators ?</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangesUtilsTagsNew</Anchor>
+               </Node>
+               <Node>
+                <Name>For developers: interface completion for classes with random-access iterators over points</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangeUtilsIteratorCompletion</Anchor>
+               </Node>
+               <Node>
+                <Name>Concepts checking</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>subsecIteratorRangesUtilsConcepts</Anchor>
+               </Node>
+              </Subnodes>
+             </Node>
+             <Node>
+              <Name>Applications</Name>
+              <Path>moduleIteratorsRanges.html</Path>
+              <Anchor>secIteratorRangesApps</Anchor>
+            <Subnodes>
+               <Node>
+                <Name>Iterators and ranges in the Geometry package</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>secIteratorRangesAppsGeometry</Anchor>
+               </Node>
+               <Node>
+                <Name>Iterators and ranges in the Image package</Name>
+                <Path>moduleIteratorsRanges.html</Path>
+                <Anchor>secIteratorRangesAppsImage</Anchor>
                </Node>
               </Subnodes>
              </Node>
@@ -206618,88 +206672,109 @@
             </Subnodes>
            </Node>
            <Node>
-            <Name>A</Name>
-            <Path>structA.html</Path>
+            <Name>_A</Name>
+            <Path>struct__A.html</Path>
           <Subnodes>
              <Node>
-              <Name>C</Name>
-              <Path>structA.html</Path>
-              <Anchor>a1fd0f648b54e4425d422982251794b27</Anchor>
+              <Name>_C</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>ab6639056251c9175fd1e211520eeb129</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
              </Node>
              <Node>
-              <Name>~A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+              <Name>~_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
              </Node>
              <Node>
-              <Name>~A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+              <Name>~_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
              </Node>
              <Node>
-              <Name>~A</Name>
-              <Path>structA.html</Path>
-              <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+              <Name>~_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
              </Node>
              <Node>
-              <Name>A</Name>
-              <Path>structA.html</Path>
-              <Anchor>a09e1f616d7d0c697b57f89a4a574c60d</Anchor>
-             </Node>
-             <Node>
-              <Name>operator=</Name>
-              <Path>structA.html</Path>
-              <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+              <Name>_A</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>aee5209397742722151ffcc0300f4db4d</Anchor>
              </Node>
              <Node>
               <Name>operator=</Name>
-              <Path>structA.html</Path>
-              <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+              <Path>struct__A.html</Path>
+              <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
              </Node>
              <Node>
               <Name>operator=</Name>
-              <Path>structA.html</Path>
-              <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+              <Path>struct__A.html</Path>
+              <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
+             </Node>
+             <Node>
+              <Name>operator=</Name>
+              <Path>struct__A.html</Path>
+              <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
              </Node>
              <Node>
               <Name>a</Name>
-              <Path>structA.html</Path>
-              <Anchor>a03ad43b960a76253883ace0ca42ac539</Anchor>
+              <Path>struct__A.html</Path>
+              <Anchor>a660a6dc361765f6208110b3c6597a677</Anchor>
              </Node>
              <Node>
               <Name>nb</Name>
-              <Path>structA.html</Path>
-              <Anchor>a55a655e0cc1ef928fe8f1b578e4ba563</Anchor>
+              <Path>struct__A.html</Path>
+              <Anchor>ad77f739f54ed01d1785c81666c2fbbf0</Anchor>
+             </Node>
+            </Subnodes>
+           </Node>
+           <Node>
+            <Name>_B</Name>
+            <Path>class__B.html</Path>
+          <Subnodes>
+             <Node>
+              <Name>_C</Name>
+              <Path>class__B.html</Path>
+              <Anchor>a9594fa3d709294bb00b9db59af191735</Anchor>
+             </Node>
+             <Node>
+              <Name>Super</Name>
+              <Path>class__B.html</Path>
+              <Anchor>a58420cb0ceafd51b52ea5c286fd627cb</Anchor>
+             </Node>
+             <Node>
+              <Name>_B</Name>
+              <Path>class__B.html</Path>
+              <Anchor>a6942781b147c675c9ecc795d40bee603</Anchor>
              </Node>
             </Subnodes>
            </Node>
@@ -207206,27 +207281,6 @@
               <Name>_data</Name>
               <Path>classArrayXYOfMap.html</Path>
               <Anchor>a78e536894e76dc68c8e50d6cbd579d7c</Anchor>
-             </Node>
-            </Subnodes>
-           </Node>
-           <Node>
-            <Name>B</Name>
-            <Path>classB.html</Path>
-          <Subnodes>
-             <Node>
-              <Name>C</Name>
-              <Path>classB.html</Path>
-              <Anchor>a8fdbc45bce193ab1c095d6545cddca09</Anchor>
-             </Node>
-             <Node>
-              <Name>Super</Name>
-              <Path>classB.html</Path>
-              <Anchor>a5d8b4123b498934e96910d583fc8b6af</Anchor>
-             </Node>
-             <Node>
-              <Name>B</Name>
-              <Path>classB.html</Path>
-              <Anchor>ab91d43c8217174ea114d3ffd00189dab</Anchor>
              </Node>
             </Subnodes>
            </Node>
@@ -210939,22 +210993,22 @@
             <Path>structDGtal_1_1LabelledMap_1_1____FirstBlock.html</Path>
            </Node>
            <Node>
-            <Name>A&lt; TC, TD &gt;</Name>
-            <Path>structA.html</Path>
+            <Name>_A&lt; TC, TD &gt;</Name>
+            <Path>struct__A.html</Path>
+           </Node>
+           <Node>
+            <Name>_A&lt; TC, int &gt;</Name>
+            <Path>struct__A.html</Path>
+          <Subnodes>
+             <Node>
+              <Name>_B&lt; TC &gt;</Name>
+              <Path>class__B.html</Path>
+             </Node>
+            </Subnodes>
            </Node>
            <Node>
             <Name>A1</Name>
             <Path>structA1.html</Path>
-           </Node>
-           <Node>
-            <Name>A&lt; TC, int &gt;</Name>
-            <Path>structA.html</Path>
-          <Subnodes>
-             <Node>
-              <Name>B&lt; TC &gt;</Name>
-              <Path>classB.html</Path>
-             </Node>
-            </Subnodes>
            </Node>
            <Node>
             <Name>DGtal::functors::Abs&lt; T &gt;</Name>
@@ -218517,8 +218571,12 @@
             <Path>functions_type.html</Path>
           <Subnodes>
              <Node>
-              <Name>a</Name>
+              <Name>_</Name>
               <Path>functions_type.html</Path>
+             </Node>
+             <Node>
+              <Name>a</Name>
+              <Path>functions_type_a.html</Path>
              </Node>
              <Node>
               <Name>b</Name>

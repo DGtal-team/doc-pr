@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -166,7 +166,7 @@ Variables</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2025/08/24</dd></dl>
@@ -355,26 +355,24 @@ template&lt;typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc69
 <div class="line"><span class="lineno">   69</span>  vector&lt; Point &gt; P;</div>
 <div class="line"><span class="lineno">   70</span>  <span class="keywordtype">int</span> n = V[0].size();</div>
 <div class="line"><span class="lineno">   71</span>  <span class="keywordtype">int</span> m = V.size();</div>
-<div class="line"><span class="lineno">   72</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>;</div>
+<div class="line"><span class="lineno">   72</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> A;</div>
 <div class="line"><span class="lineno">   73</span>  <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; n; i++ )</div>
-<div class="line"><span class="lineno">   74</span>    <a class="code hl_class" href="structA.html">A</a>[ i ] = U( <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
-<div class="line"><span class="lineno">   75</span>  P.push_back( <a class="code hl_class" href="structA.html">A</a> );</div>
+<div class="line"><span class="lineno">   74</span>    A[ i ] = U( <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
+<div class="line"><span class="lineno">   75</span>  P.push_back( A );</div>
 <div class="line"><span class="lineno">   76</span>  <span class="keywordflow">for</span> ( <span class="keyword">auto</span> k = 0; k &lt; nb; k++ )</div>
 <div class="line"><span class="lineno">   77</span>    {</div>
-<div class="line"><span class="lineno">   78</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="classB.html">B</a> = <a class="code hl_class" href="structA.html">A</a>;</div>
+<div class="line"><span class="lineno">   78</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> B = A;</div>
 <div class="line"><span class="lineno">   79</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; m; i++ )</div>
 <div class="line"><span class="lineno">   80</span>        {</div>
 <div class="line"><span class="lineno">   81</span>          <span class="keywordtype">int</span> l = U( <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
-<div class="line"><span class="lineno">   82</span>          <a class="code hl_class" href="classB.html">B</a> += l * V[ i ];</div>
+<div class="line"><span class="lineno">   82</span>          B += l * V[ i ];</div>
 <div class="line"><span class="lineno">   83</span>        }</div>
-<div class="line"><span class="lineno">   84</span>      P.push_back( <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">   84</span>      P.push_back( B );</div>
 <div class="line"><span class="lineno">   85</span>    }</div>
 <div class="line"><span class="lineno">   86</span>  std::shuffle( P.begin(), P.end(), <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
 <div class="line"><span class="lineno">   87</span>  <span class="keywordflow">return</span> P;</div>
 <div class="line"><span class="lineno">   88</span>}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassMyPointD_html"><div class="ttname"><a href="classMyPointD.html">MyPointD</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00346">testClone2.cpp:346</a></div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="atestAffineBasis_8cpp_html_a084ce2d13c06cb401f76aac783808344"><div class="ttname"><a href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a></div><div class="ttdeci">std::mt19937 g(rd())</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g()</a>.</p>
@@ -417,10 +415,10 @@ template&lt;typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc69
 <div class="line"><span class="lineno">   53</span>  std::vector&lt; Point &gt; P;</div>
 <div class="line"><span class="lineno">   54</span>  <span class="keywordflow">for</span> ( <span class="keyword">auto</span> n = 0; n &lt; nb; ++n )</div>
 <div class="line"><span class="lineno">   55</span>    {</div>
-<div class="line"><span class="lineno">   56</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>;</div>
+<div class="line"><span class="lineno">   56</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> A;</div>
 <div class="line"><span class="lineno">   57</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; Point::dimension; i++ )</div>
-<div class="line"><span class="lineno">   58</span>        <a class="code hl_class" href="structA.html">A</a>[ i ] = U( <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
-<div class="line"><span class="lineno">   59</span>      P.push_back( <a class="code hl_class" href="structA.html">A</a> );</div>
+<div class="line"><span class="lineno">   58</span>        A[ i ] = U( <a class="code hl_function" href="testAffineBasis_8cpp.html#a084ce2d13c06cb401f76aac783808344">g</a> );</div>
+<div class="line"><span class="lineno">   59</span>      P.push_back( A );</div>
 <div class="line"><span class="lineno">   60</span>    }</div>
 <div class="line"><span class="lineno">   61</span>  <span class="keywordflow">return</span> P;</div>
 <div class="line"><span class="lineno">   62</span>}</div>
@@ -501,13 +499,13 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  143</span>    <a class="code hl_class" href="classMyPointD.html">Point</a> o( 0, 0 );</div>
 <div class="line"><span class="lineno">  144</span>    std::vector&lt;Point&gt; X</div>
 <div class="line"><span class="lineno">  145</span>      = { <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(8,2), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-4,-1), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-8,-2), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(16,4), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(200,50) };</div>
-<div class="line"><span class="lineno">  146</span>    Basis <a class="code hl_class" href="classB.html">B</a>( o, X, Basis::Type::ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  146</span>    Basis B( o, X, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  147</span>    THEN( <span class="stringliteral">&quot;When reduced, it has dimension 1&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  148</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
-<div class="line"><span class="lineno">  149</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 1 );</div>
+<div class="line"><span class="lineno">  148</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
+<div class="line"><span class="lineno">  149</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 1 );</div>
 <div class="line"><span class="lineno">  150</span>    }</div>
 <div class="line"><span class="lineno">  151</span>    THEN( <span class="stringliteral">&quot;When reduced, it is the vector (-4,-1) or (4,1)&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  152</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = <a class="code hl_class" href="classB.html">B</a>.basis()[ 0 ];</div>
+<div class="line"><span class="lineno">  152</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = B.basis()[ 0 ];</div>
 <div class="line"><span class="lineno">  153</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( b0 );</div>
 <div class="line"><span class="lineno">  154</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( ((b0 == <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-4,-1)) || (b0 == <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(4,1))) );</div>
 <div class="line"><span class="lineno">  155</span>    }</div>
@@ -565,21 +563,21 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  270</span>  <a class="code hl_function" href="testCubicalComplex_8cpp.html#aceb279843a36c0d5d27663b8d479fcb9">GIVEN</a>( <span class="stringliteral">&quot;Given X a set of randomly generated points by adding linear combinations of 2 lattice vectors, and Y the same set but with real coordinates&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  271</span>    std::vector&lt; Point &gt; V = { <a class="code hl_class" href="classMyPointD.html">Point</a>{ 3, 4, 0, 2 }, <a class="code hl_class" href="classMyPointD.html">Point</a>{ -2, -1, 5, -7 } };</div>
 <div class="line"><span class="lineno">  272</span>    <span class="keyword">auto</span> X = <a class="code hl_function" href="testAffineBasis_8cpp.html#a81800803de292be806416076c84f5f48">makeRandomLatticePointsFromDirVectors</a>( 20, V );</div>
-<div class="line"><span class="lineno">  273</span>    Basis <a class="code hl_class" href="classB.html">B</a>( X, Basis::Type::ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  273</span>    Basis B( X, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  274</span>    std::vector&lt; RealPoint &gt; Y( X.size() );</div>
 <div class="line"><span class="lineno">  275</span>    <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; Y.size(); i++ )</div>
 <div class="line"><span class="lineno">  276</span>      Basis::transform( Y[ i ], X[ i ] );</div>
 <div class="line"><span class="lineno">  277</span>    RealBasis RB( Y, RealBasis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  278</span>    std::vector&lt; PPoint &gt;     pX;</div>
 <div class="line"><span class="lineno">  279</span>    std::vector&lt; PRealPoint &gt; pY;</div>
-<div class="line"><span class="lineno">  280</span>    <span class="keyword">auto</span> lcm  = <a class="code hl_class" href="classB.html">B</a> .projectPoints( pX, X );</div>
+<div class="line"><span class="lineno">  280</span>    <span class="keyword">auto</span> lcm  = B .projectPoints( pX, X );</div>
 <div class="line"><span class="lineno">  281</span>    <span class="keyword">auto</span> rlcm = RB.projectPoints( pY, Y );</div>
 <div class="line"><span class="lineno">  282</span>    <span class="keyword">auto</span> rbox = <a class="code hl_function" href="testAffineBasis_8cpp.html#aca52dc110336dce4884a83a02e1dfd06">boundingBox</a>( pY );</div>
 <div class="line"><span class="lineno">  283</span>    <span class="keywordtype">double</span> factor = ( rbox.second - rbox.first ).<a class="code hl_function" href="namespaceDGtal_1_1detail.html#aac254730bc635cbb5523af95f98e0f25">squaredNorm</a>();</div>
 <div class="line"><span class="lineno">  284</span>    THEN( <span class="stringliteral">&quot;When reduced, their affine bases has same dimension 2&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  285</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  285</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  286</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( RB.basis() );</div>
-<div class="line"><span class="lineno">  287</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 2 );</div>
+<div class="line"><span class="lineno">  287</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 2 );</div>
 <div class="line"><span class="lineno">  288</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( RB.dimension() == 2 );</div>
 <div class="line"><span class="lineno">  289</span>    }</div>
 <div class="line"><span class="lineno">  290</span>    THEN( <span class="stringliteral">&quot;Their projections have the same geometry (i.e. orientations within points)&quot;</span> ) {</div>
@@ -661,14 +659,14 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  196</span>  <a class="code hl_function" href="testCubicalComplex_8cpp.html#aceb279843a36c0d5d27663b8d479fcb9">GIVEN</a>( <span class="stringliteral">&quot;Given X a set of randomly generated points by adding linear combinations of 1 lattice vectors&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  197</span>    std::vector&lt; Point &gt; V = { <a class="code hl_class" href="classMyPointD.html">Point</a>{ 3, 1, 0, 2 } };</div>
 <div class="line"><span class="lineno">  198</span>    <span class="keyword">auto</span> X = <a class="code hl_function" href="testAffineBasis_8cpp.html#a81800803de292be806416076c84f5f48">makeRandomLatticePointsFromDirVectors</a>( 20, V );</div>
-<div class="line"><span class="lineno">  199</span>    Basis <a class="code hl_class" href="classB.html">B</a>( X, Basis::Type::ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  199</span>    Basis B( X, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  200</span>    THEN( <span class="stringliteral">&quot;When reduced, it has dimension 1&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  201</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
-<div class="line"><span class="lineno">  202</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 1 );</div>
+<div class="line"><span class="lineno">  201</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
+<div class="line"><span class="lineno">  202</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 1 );</div>
 <div class="line"><span class="lineno">  203</span>    }</div>
 <div class="line"><span class="lineno">  204</span>    THEN( <span class="stringliteral">&quot;When reduced, it is the vector V[0] or -V[0]&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  205</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( V );</div>
-<div class="line"><span class="lineno">  206</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = <a class="code hl_class" href="classB.html">B</a>.basis()[ 0 ];</div>
+<div class="line"><span class="lineno">  206</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = B.basis()[ 0 ];</div>
 <div class="line"><span class="lineno">  207</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( b0 );</div>
 <div class="line"><span class="lineno">  208</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( ((b0 == V[0]) || (b0 == -V[0])) );</div>
 <div class="line"><span class="lineno">  209</span>    }</div>
@@ -676,25 +674,25 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  211</span>  <a class="code hl_function" href="testCubicalComplex_8cpp.html#aceb279843a36c0d5d27663b8d479fcb9">GIVEN</a>( <span class="stringliteral">&quot;Given X a set of randomly generated points by adding linear combinations of 2 lattice vectors&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  212</span>    std::vector&lt; Point &gt; V = { <a class="code hl_class" href="classMyPointD.html">Point</a>{ 3, 1, 0, 2 }, <a class="code hl_class" href="classMyPointD.html">Point</a>{ -2, -1, 2, 7 } };</div>
 <div class="line"><span class="lineno">  213</span>    <span class="keyword">auto</span> X = <a class="code hl_function" href="testAffineBasis_8cpp.html#a81800803de292be806416076c84f5f48">makeRandomLatticePointsFromDirVectors</a>( 20, V );</div>
-<div class="line"><span class="lineno">  214</span>    Basis <a class="code hl_class" href="classB.html">B</a>( X, Basis::Type::SHORTEST_ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  214</span>    Basis B( X, Basis::Type::SHORTEST_ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  215</span>    THEN( <span class="stringliteral">&quot;When reduced, basis has dimension 2&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  216</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
-<div class="line"><span class="lineno">  217</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 2 );</div>
+<div class="line"><span class="lineno">  216</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
+<div class="line"><span class="lineno">  217</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 2 );</div>
 <div class="line"><span class="lineno">  218</span>    }</div>
 <div class="line"><span class="lineno">  219</span>    THEN( <span class="stringliteral">&quot;When reduced, basis spans vectors V[i] or -V[i]&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  220</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( V );</div>
-<div class="line"><span class="lineno">  221</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = <a class="code hl_class" href="classB.html">B</a>.basis()[ 0 ];</div>
-<div class="line"><span class="lineno">  222</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b1 = <a class="code hl_class" href="classB.html">B</a>.basis()[ 1 ];</div>
+<div class="line"><span class="lineno">  221</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b0 = B.basis()[ 0 ];</div>
+<div class="line"><span class="lineno">  222</span>      <a class="code hl_class" href="classMyPointD.html">Point</a> b1 = B.basis()[ 1 ];</div>
 <div class="line"><span class="lineno">  223</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( b0 );</div>
 <div class="line"><span class="lineno">  224</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( b1 );</div>
-<div class="line"><span class="lineno">  225</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.isParallel( V[ 0 ] ) );</div>
-<div class="line"><span class="lineno">  226</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.isParallel( V[ 1 ] ) );</div>
+<div class="line"><span class="lineno">  225</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.isParallel( V[ 0 ] ) );</div>
+<div class="line"><span class="lineno">  226</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.isParallel( V[ 1 ] ) );</div>
 <div class="line"><span class="lineno">  227</span>    }</div>
 <div class="line"><span class="lineno">  228</span>    THEN( <span class="stringliteral">&quot;every point of X has rational coordinates with no remainder&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  229</span>      <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb_ok = 0;</div>
 <div class="line"><span class="lineno">  230</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> p : X )</div>
 <div class="line"><span class="lineno">  231</span>        {</div>
-<div class="line"><span class="lineno">  232</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, rem ] = <a class="code hl_class" href="classB.html">B</a>.decompose( p );</div>
+<div class="line"><span class="lineno">  232</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, rem ] = B.decompose( p );</div>
 <div class="line"><span class="lineno">  233</span>          nb_ok += ( rem == Point::zero ) ?  1:0;</div>
 <div class="line"><span class="lineno">  234</span>          <span class="keywordflow">if</span> ( rem != Point::zero )</div>
 <div class="line"><span class="lineno">  235</span>            std::cout &lt;&lt; <span class="stringliteral">&quot;p=&quot;</span> &lt;&lt; p &lt;&lt; <span class="stringliteral">&quot; d=&quot;</span> &lt;&lt; d</div>
@@ -707,9 +705,9 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  242</span>      <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb_ok = 0;</div>
 <div class="line"><span class="lineno">  243</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> y : Y )</div>
 <div class="line"><span class="lineno">  244</span>        {</div>
-<div class="line"><span class="lineno">  245</span>          <span class="keyword">const</span> <span class="keyword">auto</span> p = y + <a class="code hl_class" href="classB.html">B</a>.first;</div>
-<div class="line"><span class="lineno">  246</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, rem ] = <a class="code hl_class" href="classB.html">B</a>.decompose( p );</div>
-<div class="line"><span class="lineno">  247</span>          <span class="keyword">auto</span> q = <a class="code hl_class" href="classB.html">B</a>.recompose( d, lambda, rem );</div>
+<div class="line"><span class="lineno">  245</span>          <span class="keyword">const</span> <span class="keyword">auto</span> p = y + B.first;</div>
+<div class="line"><span class="lineno">  246</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, rem ] = B.decompose( p );</div>
+<div class="line"><span class="lineno">  247</span>          <span class="keyword">auto</span> q = B.recompose( d, lambda, rem );</div>
 <div class="line"><span class="lineno">  248</span>          nb_ok += ( p == q ) ? 1: 0;</div>
 <div class="line"><span class="lineno">  249</span>          <span class="keywordflow">if</span> ( p != q )</div>
 <div class="line"><span class="lineno">  250</span>            std::cout &lt;&lt; <span class="stringliteral">&quot;p=&quot;</span> &lt;&lt; p &lt;&lt; <span class="stringliteral">&quot; d=&quot;</span> &lt;&lt; d</div>
@@ -765,21 +763,21 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  468</span>    <span class="keyword">typedef</span> Space2::RealPoint                PRealPoint;</div>
 <div class="line"><span class="lineno">  469</span>    std::vector&lt; Point &gt; V = { <a class="code hl_class" href="classMyPointD.html">Point</a>{ 3, 4, 0, 2, -5 }, <a class="code hl_class" href="classMyPointD.html">Point</a>{ -2, -1, 5, -7, 1 } };</div>
 <div class="line"><span class="lineno">  470</span>    <span class="keyword">auto</span> X = <a class="code hl_function" href="testAffineBasis_8cpp.html#a81800803de292be806416076c84f5f48">makeRandomLatticePointsFromDirVectors</a>( 20, V );</div>
-<div class="line"><span class="lineno">  471</span>    Basis <a class="code hl_class" href="classB.html">B</a>( X, Basis::Type::ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  471</span>    Basis B( X, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  472</span>    std::vector&lt; RealPoint &gt; Y( X.size() );</div>
 <div class="line"><span class="lineno">  473</span>    <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; Y.size(); i++ )</div>
 <div class="line"><span class="lineno">  474</span>      Basis::transform( Y[ i ], X[ i ] );</div>
 <div class="line"><span class="lineno">  475</span>    RealBasis RB( Y, RealBasis::Type::ECHELON_REDUCED, 0.99, 1e-10 );</div>
 <div class="line"><span class="lineno">  476</span>    std::vector&lt; PPoint &gt;     pX;</div>
 <div class="line"><span class="lineno">  477</span>    std::vector&lt; PRealPoint &gt; pY;</div>
-<div class="line"><span class="lineno">  478</span>    <span class="keyword">auto</span> lcm  = <a class="code hl_class" href="classB.html">B</a> .projectPoints( pX, X );</div>
+<div class="line"><span class="lineno">  478</span>    <span class="keyword">auto</span> lcm  = B .projectPoints( pX, X );</div>
 <div class="line"><span class="lineno">  479</span>    <span class="keyword">auto</span> rlcm = RB.projectPoints( pY, Y );</div>
 <div class="line"><span class="lineno">  480</span>    <span class="keyword">auto</span> rbox = <a class="code hl_function" href="testAffineBasis_8cpp.html#aca52dc110336dce4884a83a02e1dfd06">boundingBox</a>( pY );</div>
 <div class="line"><span class="lineno">  481</span>    <span class="keywordtype">double</span> factor = ( rbox.second - rbox.first ).<a class="code hl_function" href="namespaceDGtal_1_1detail.html#aac254730bc635cbb5523af95f98e0f25">squaredNorm</a>();</div>
 <div class="line"><span class="lineno">  482</span>    THEN( <span class="stringliteral">&quot;When reduced, their affine bases has same dimension 2&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  483</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  483</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  484</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( RB.basis() );</div>
-<div class="line"><span class="lineno">  485</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 2 );</div>
+<div class="line"><span class="lineno">  485</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 2 );</div>
 <div class="line"><span class="lineno">  486</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( RB.dimension() == 2 );</div>
 <div class="line"><span class="lineno">  487</span>    }</div>
 <div class="line"><span class="lineno">  488</span>    THEN( <span class="stringliteral">&quot;Their projections have the same geometry (i.e. orientations within points)&quot;</span> ) {</div>
@@ -826,37 +824,37 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  529</span>                               <a class="code hl_class" href="classMyPointD.html">Point</a>{ -2, -1, 5, -7, 1 },</div>
 <div class="line"><span class="lineno">  530</span>                               <a class="code hl_class" href="classMyPointD.html">Point</a>{ -5, 2, 11, 1, 4 } };</div>
 <div class="line"><span class="lineno">  531</span>    <span class="keyword">auto</span> X = <a class="code hl_function" href="testAffineBasis_8cpp.html#a81800803de292be806416076c84f5f48">makeRandomLatticePointsFromDirVectors</a>( 20, V );</div>
-<div class="line"><span class="lineno">  532</span>    Basis <a class="code hl_class" href="classB.html">B</a>( X, Basis::Type::ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  532</span>    Basis B( X, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  533</span>    std::vector&lt; RealPoint &gt; Y( X.size() );</div>
 <div class="line"><span class="lineno">  534</span>    <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; Y.size(); i++ )</div>
 <div class="line"><span class="lineno">  535</span>      Basis::transform( Y[ i ], X[ i ] );</div>
 <div class="line"><span class="lineno">  536</span>    RealBasis RB( Y, RealBasis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  537</span>    std::vector&lt; PPoint &gt;     pX;</div>
 <div class="line"><span class="lineno">  538</span>    std::vector&lt; PRealPoint &gt; pY;</div>
-<div class="line"><span class="lineno">  539</span>    <span class="keyword">auto</span> lcm  = <a class="code hl_class" href="classB.html">B</a> .projectPoints( pX, X );</div>
+<div class="line"><span class="lineno">  539</span>    <span class="keyword">auto</span> lcm  = B .projectPoints( pX, X );</div>
 <div class="line"><span class="lineno">  540</span>    <span class="keyword">auto</span> rlcm = RB.projectPoints( pY, Y );</div>
 <div class="line"><span class="lineno">  541</span>    <span class="keyword">auto</span> rbox = <a class="code hl_function" href="testAffineBasis_8cpp.html#aca52dc110336dce4884a83a02e1dfd06">boundingBox</a>( pY );</div>
 <div class="line"><span class="lineno">  542</span>    <span class="keywordtype">double</span> factor = ( rbox.second - rbox.first ).<a class="code hl_function" href="namespaceDGtal_1_1detail.html#aac254730bc635cbb5523af95f98e0f25">squaredNorm</a>();</div>
 <div class="line"><span class="lineno">  543</span>    THEN( <span class="stringliteral">&quot;When reduced, their affine bases has same dimension 2&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  544</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  544</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  545</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( RB.basis() );</div>
-<div class="line"><span class="lineno">  546</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="classB.html">B</a>.dimension() == 3 );</div>
+<div class="line"><span class="lineno">  546</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( B.dimension() == 3 );</div>
 <div class="line"><span class="lineno">  547</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( RB.dimension() == 3 );</div>
 <div class="line"><span class="lineno">  548</span>    }</div>
 <div class="line"><span class="lineno">  549</span>    THEN( <span class="stringliteral">&quot;Their projections have null remainder&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  550</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  550</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  551</span>      <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb_null_rem = 0;</div>
 <div class="line"><span class="lineno">  552</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; X.size(); i++ )</div>
 <div class="line"><span class="lineno">  553</span>        {</div>
-<div class="line"><span class="lineno">  554</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [ d, <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>, r ] = <a class="code hl_class" href="classB.html">B</a>.decomposeVector( X[i] - <a class="code hl_class" href="classB.html">B</a>.origin() );</div>
+<div class="line"><span class="lineno">  554</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [ d, <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>, r ] = B.decomposeVector( X[i] - B.origin() );</div>
 <div class="line"><span class="lineno">  555</span>          nb_null_rem += ( r == Point::zero ) ? 1 : 0;</div>
 <div class="line"><span class="lineno">  556</span>          <span class="keywordflow">if</span> ( r != Point::zero )</div>
-<div class="line"><span class="lineno">  557</span>            std::cout &lt;&lt; (X[i] - <a class="code hl_class" href="classB.html">B</a>.origin()) &lt;&lt; <span class="stringliteral">&quot; =&gt; &quot;</span> &lt;&lt; d &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a> &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; r &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  557</span>            std::cout &lt;&lt; (X[i] - B.origin()) &lt;&lt; <span class="stringliteral">&quot; =&gt; &quot;</span> &lt;&lt; d &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a> &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; r &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><span class="lineno">  558</span>        }</div>
 <div class="line"><span class="lineno">  559</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( nb_null_rem == X.size() );</div>
 <div class="line"><span class="lineno">  560</span>    }</div>
 <div class="line"><span class="lineno">  561</span>    THEN( <span class="stringliteral">&quot;Their projections have the same geometry (i.e. orientations within points)&quot;</span> ) {</div>
-<div class="line"><span class="lineno">  562</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  562</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  563</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( RB.basis() );</div>
 <div class="line"><span class="lineno">  564</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( lcm );</div>
 <div class="line"><span class="lineno">  565</span>      <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( rlcm );</div>
@@ -948,12 +946,12 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  346</span>      std::vector&lt; Point &gt; X = makeRandomVectors&lt;Point&gt;( 5, 100 );</div>
 <div class="line"><span class="lineno">  347</span>      std::vector&lt; Point &gt; Y;</div>
 <div class="line"><span class="lineno">  348</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 1; i &lt; X.size(); i++ ) Y.push_back( X[ i ] - X[ 0 ] );</div>
-<div class="line"><span class="lineno">  349</span>      Basis <a class="code hl_class" href="classB.html">B</a> ( X[ 0 ], Y, Basis::Type::LLL_REDUCED );</div>
+<div class="line"><span class="lineno">  349</span>      Basis B ( X[ 0 ], Y, Basis::Type::LLL_REDUCED );</div>
 <div class="line"><span class="lineno">  350</span>      Basis Br( X[ 0 ], Y, Basis::Type::ECHELON_REDUCED );</div>
 <div class="line"><span class="lineno">  351</span>      <span class="keywordflow">if</span> ( <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a2c824ceec41116e7aeb7adc31790ee58">functions::computeAffineDimension</a>( X ) != 4 ) <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  352</span>      <span class="keyword">auto</span> N = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#abf13f0eeaaf6bbd4c367376b3ad4a85c">functions::computeOrthogonalVectorToBasis</a>( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  352</span>      <span class="keyword">auto</span> N = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#abf13f0eeaaf6bbd4c367376b3ad4a85c">functions::computeOrthogonalVectorToBasis</a>( B.basis() );</div>
 <div class="line"><span class="lineno">  353</span>      <span class="keyword">auto</span> Nr = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#abf13f0eeaaf6bbd4c367376b3ad4a85c">functions::computeOrthogonalVectorToBasis</a>( Br.basis() );</div>
-<div class="line"><span class="lineno">  354</span>      <span class="keyword">auto</span> N_big  = Affine::template orthogonalVector&lt;BigInteger&gt;( <a class="code hl_class" href="classB.html">B</a>.basis() );</div>
+<div class="line"><span class="lineno">  354</span>      <span class="keyword">auto</span> N_big  = Affine::template orthogonalVector&lt;BigInteger&gt;( B.basis() );</div>
 <div class="line"><span class="lineno">  355</span>      <span class="keyword">auto</span> Nr_big = Affine::template orthogonalVector&lt;BigInteger&gt;( Br.basis() );</div>
 <div class="line"><span class="lineno">  356</span>      <span class="keyword">auto</span> N_cast  = N_big;</div>
 <div class="line"><span class="lineno">  357</span>      <span class="keyword">auto</span> Nr_cast = Nr_big;</div>
@@ -963,19 +961,19 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  361</span>      nb_equal_N   += <a class="code hl_function" href="testAffineBasis_8cpp.html#a8ec07c634a6795698c297202f2e0ea01">sameDirection</a>( N_cast,  N_big  ) ? 1 : 0;</div>
 <div class="line"><span class="lineno">  362</span>      nb_equal_Nr  += <a class="code hl_function" href="testAffineBasis_8cpp.html#a8ec07c634a6795698c297202f2e0ea01">sameDirection</a>( Nr_cast, Nr_big ) ? 1 : 0;</div>
 <div class="line"><span class="lineno">  363</span>      nb           += 1;</div>
-<div class="line"><span class="lineno">  364</span>      <span class="keywordtype">bool</span> s_parallel_l = Br.isParallel( <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">  364</span>      <span class="keywordtype">bool</span> s_parallel_l = Br.isParallel( B );</div>
 <div class="line"><span class="lineno">  365</span>      nb_s_parallel_l  += s_parallel_l ? 1 : 0;</div>
 <div class="line"><span class="lineno">  366</span>      <span class="keywordflow">if</span> ( ! s_parallel_l )</div>
 <div class="line"><span class="lineno">  367</span>        {</div>
-<div class="line"><span class="lineno">  368</span>          std::cout &lt;&lt; <span class="stringliteral">&quot;dim(B)=&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a>.dimension() &lt;&lt; <span class="stringliteral">&quot; dim(Br)=&quot;</span> &lt;&lt; Br.dimension() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  368</span>          std::cout &lt;&lt; <span class="stringliteral">&quot;dim(B)=&quot;</span> &lt;&lt; B.dimension() &lt;&lt; <span class="stringliteral">&quot; dim(Br)=&quot;</span> &lt;&lt; Br.dimension() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><span class="lineno">  369</span>          std::cout &lt;&lt; <span class="stringliteral">&quot;* Br is not // to B:\n&quot;</span> &lt;&lt; Br &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"><span class="lineno">  370</span>          <span class="keywordflow">for</span> ( <span class="keyword">auto</span> v : <a class="code hl_class" href="classB.html">B</a>.basis() )</div>
+<div class="line"><span class="lineno">  370</span>          <span class="keywordflow">for</span> ( <span class="keyword">auto</span> v : B.basis() )</div>
 <div class="line"><span class="lineno">  371</span>            {</div>
 <div class="line"><span class="lineno">  372</span>              <span class="keywordtype">bool</span> parallel = Br.isParallel( v );</div>
 <div class="line"><span class="lineno">  373</span>              std::cout &lt;&lt; <span class="stringliteral">&quot;  v=&quot;</span> &lt;&lt; v &lt;&lt; <span class="stringliteral">&quot; //=&quot;</span> &lt;&lt; ( parallel ? <span class="stringliteral">&quot;True&quot;</span> : <span class="stringliteral">&quot;False&quot;</span> ) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><span class="lineno">  374</span>              <span class="keywordflow">if</span> ( ! parallel )</div>
 <div class="line"><span class="lineno">  375</span>                {</div>
-<div class="line"><span class="lineno">  376</span>                  <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, r] = <a class="code hl_class" href="classB.html">B</a>.decomposeVector( v );</div>
+<div class="line"><span class="lineno">  376</span>                  <span class="keyword">const</span> <span class="keyword">auto</span> [d, lambda, r] = B.decomposeVector( v );</div>
 <div class="line"><span class="lineno">  377</span>                  std::cout &lt;&lt; <span class="stringliteral">&quot;d=&quot;</span> &lt;&lt; d &lt;&lt; <span class="stringliteral">&quot; L=&quot;</span> &lt;&lt; lambda &lt;&lt; <span class="stringliteral">&quot; r=&quot;</span> &lt;&lt; r &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><span class="lineno">  378</span>                }</div>
 <div class="line"><span class="lineno">  379</span>            }</div>
@@ -1038,7 +1036,7 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  407</span> </div>
 <div class="line"><span class="lineno">  408</span>  WHEN( <span class="stringliteral">&quot;Using basis is unimodular&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  409</span>    <span class="comment">// when the matrix is unimodular, outputs canonic vectors.</span></div>
-<div class="line"><span class="lineno">  410</span>    std::vector&lt; Point &gt; <a class="code hl_class" href="classB.html">B</a> = {</div>
+<div class="line"><span class="lineno">  410</span>    std::vector&lt; Point &gt; B = {</div>
 <div class="line"><span class="lineno">  411</span>      <a class="code hl_class" href="classMyPointD.html">Point</a>{   -3,   10,   47,   61,  -53, -126,  713,  601,-1476, 1569},</div>
 <div class="line"><span class="lineno">  412</span>      <a class="code hl_class" href="classMyPointD.html">Point</a>{    2,   -7,  -33,  -43,   37,   89, -502, -425, 1047,-1103},</div>
 <div class="line"><span class="lineno">  413</span>      <a class="code hl_class" href="classMyPointD.html">Point</a>{   -3,   11,   53,   69,  -59, -142,  800,  677,-1663, 1764},</div>
@@ -1051,8 +1049,8 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  420</span>      <a class="code hl_class" href="classMyPointD.html">Point</a>{    1,   -5,  -23,  -27,   33,   64, -405, -315,  784, -868}</div>
 <div class="line"><span class="lineno">  421</span>    };</div>
 <div class="line"><span class="lineno">  422</span>    <a class="code hl_class" href="classMyPointD.html">Point</a> o = Point::zero;</div>
-<div class="line"><span class="lineno">  423</span>    Basis S( o, <a class="code hl_class" href="classB.html">B</a>, Basis::Type::SHORTEST_ECHELON_REDUCED );</div>
-<div class="line"><span class="lineno">  424</span>    Basis <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>( o, <a class="code hl_class" href="classB.html">B</a>, Basis::Type::LLL_REDUCED );</div>
+<div class="line"><span class="lineno">  423</span>    Basis S( o, B, Basis::Type::SHORTEST_ECHELON_REDUCED );</div>
+<div class="line"><span class="lineno">  424</span>    Basis <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>( o, B, Basis::Type::LLL_REDUCED );</div>
 <div class="line"><span class="lineno">  425</span>    THEN( <span class="stringliteral">&quot;The LLL-reduced basis is canonic&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  426</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp;  V    = <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>.basis();</div>
 <div class="line"><span class="lineno">  427</span>      <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb   = 0;</div>
@@ -1123,11 +1121,11 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  169</span> </div>
 <div class="line"><span class="lineno">  170</span>  WHEN( <span class="stringliteral">&quot;Using basis B = (1, 0, -2) (1, 0, -1)&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  171</span>    std::vector&lt; Point &gt; b = { <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( 0, 0, 0), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(1, 0, -2), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(1, 0, -1) };</div>
-<div class="line"><span class="lineno">  172</span>    <span class="keyword">const</span> <span class="keyword">auto</span> [ o, <a class="code hl_class" href="classB.html">B</a> ] = Affine::affineBasis( b );</div>
-<div class="line"><span class="lineno">  173</span>    <a class="code hl_class" href="classMyPointD.html">Point</a> e  = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a7900f5ff00193be1ca0f75ad281ab986">functions::computeIndependentVector</a>( <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">  172</span>    <span class="keyword">const</span> <span class="keyword">auto</span> [ o, B ] = Affine::affineBasis( b );</div>
+<div class="line"><span class="lineno">  173</span>    <a class="code hl_class" href="classMyPointD.html">Point</a> e  = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a7900f5ff00193be1ca0f75ad281ab986">functions::computeIndependentVector</a>( B );</div>
 <div class="line"><span class="lineno">  174</span>    Basis AB( b, Basis::Type::LLL_REDUCED );</div>
 <div class="line"><span class="lineno">  175</span>    <span class="keyword">const</span> <span class="keyword">auto</span> [ d, <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a>, r ] = AB.decomposeVector( e );</div>
-<div class="line"><span class="lineno">  176</span>    <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">  176</span>    <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( B );</div>
 <div class="line"><span class="lineno">  177</span>    <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( AB.basis() );</div>
 <div class="line"><span class="lineno">  178</span>    <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( d );</div>
 <div class="line"><span class="lineno">  179</span>    <a class="code hl_function" href="testConvexHull2DReverse_8cpp.html#a9bfb339d7f43fbbcb68ca21b3536bea8">CAPTURE</a>( <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">L</a> );</div>
@@ -1169,7 +1167,7 @@ template&lt;typename TPoint &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_2751d6f01b35f5fec7131f6adf42b522.html">geometry</a></li><li class="navelem"><a class="el" href="dir_125fd55c9127a09f0b4dd6b6c090c8f1.html">tools</a></li><li class="navelem"><a class="el" href="testAffineBasis_8cpp.html">testAffineBasis.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:42 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:13 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

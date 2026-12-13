@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -154,7 +154,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2014/06/21</dd></dl>
@@ -203,7 +203,7 @@ template&lt;typename <a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13
 <div class="fragment"><div class="line"><span class="lineno">  124</span>{</div>
 <div class="line"><span class="lineno">  125</span>  <span class="keyword">typedef</span> <span class="keyword">typename</span> <a class="code hl_typedef" href="classDGtal_1_1PointVector.html#ab5f7548d4edc0d8edb4b64cc332db8f2">RealVector::Component</a> Component;</div>
 <div class="line"><span class="lineno">  126</span>  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1SimpleMatrix.html">SimpleMatrix&lt;Component,3,3&gt;</a> Matrix;</div>
-<div class="line"><span class="lineno">  127</span>  Matrix <a class="code hl_class" href="structA.html">A</a>; <a class="code hl_class" href="structA.html">A</a>.clear();</div>
+<div class="line"><span class="lineno">  127</span>  Matrix A; A.<a class="code hl_function" href="classDGtal_1_1SimpleMatrix.html#a3caa17eb0ff9fa9464f6591b5e596d3c">clear</a>();</div>
 <div class="line"><span class="lineno">  128</span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb = 0;</div>
 <div class="line"><span class="lineno">  129</span>  <a class="code hl_class" href="classDGtal_1_1PointVector.html">RealVector</a> G = <a class="code hl_variable" href="classDGtal_1_1PointVector.html#acd6b03ecf112cf2ae8bae7b644164932">RealVector::zero</a>; <span class="comment">// center of gravity</span></div>
 <div class="line"><span class="lineno">  130</span>  <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = itB; it != itE; ++it )</div>
@@ -218,13 +218,13 @@ template&lt;typename <a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13
 <div class="line"><span class="lineno">  139</span>      p -= G;</div>
 <div class="line"><span class="lineno">  140</span>      <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">Dimension</a> i = 0; i &lt; 3; ++i )</div>
 <div class="line"><span class="lineno">  141</span>        <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">Dimension</a> j = 0; j &lt; 3; ++j )</div>
-<div class="line"><span class="lineno">  142</span>          <a class="code hl_class" href="structA.html">A</a>.setComponent( i, j, <a class="code hl_class" href="structA.html">A</a>( i, j ) + p[ i ] * p[ j ] );</div>
+<div class="line"><span class="lineno">  142</span>          A.setComponent( i, j, A( i, j ) + p[ i ] * p[ j ] );</div>
 <div class="line"><span class="lineno">  143</span>    }</div>
 <div class="line"><span class="lineno">  144</span>  <span class="comment">// A is Gram matrix. We look for V such that V^t A V / |V|^2 is</span></div>
 <div class="line"><span class="lineno">  145</span>  <span class="comment">// minimal. It is thus the first eigenvalue.</span></div>
 <div class="line"><span class="lineno">  146</span>  Matrix V;</div>
 <div class="line"><span class="lineno">  147</span>  <a class="code hl_class" href="classDGtal_1_1PointVector.html">RealVector</a> values;</div>
-<div class="line"><span class="lineno">  148</span>  <a class="code hl_function" href="classDGtal_1_1EigenDecomposition.html#a062ae590027b118c107dac78f0e9773c">EigenDecomposition&lt;3,Component&gt;::getEigenDecomposition</a>( <a class="code hl_class" href="structA.html">A</a>, V, values );</div>
+<div class="line"><span class="lineno">  148</span>  <a class="code hl_function" href="classDGtal_1_1EigenDecomposition.html#a062ae590027b118c107dac78f0e9773c">EigenDecomposition&lt;3,Component&gt;::getEigenDecomposition</a>( A, V, values );</div>
 <div class="line"><span class="lineno">  149</span>  N = V.column( 0 ); <span class="comment">// first eigenvector;</span></div>
 <div class="line"><span class="lineno">  150</span>  <span class="keywordtype">double</span> mu = 0.0;</div>
 <div class="line"><span class="lineno">  151</span>  <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = itB; it != itE; ++it )</div>
@@ -237,12 +237,12 @@ template&lt;typename <a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13
 <div class="ttc" id="aclassDGtal_1_1PointVector_html_ab5f7548d4edc0d8edb4b64cc332db8f2"><div class="ttname"><a href="classDGtal_1_1PointVector.html#ab5f7548d4edc0d8edb4b64cc332db8f2">DGtal::PointVector::Component</a></div><div class="ttdeci">TEuclideanRing Component</div><div class="ttdoc">Type for Vector elements.</div><div class="ttdef"><b>Definition</b> <a href="PointVector_8h_source.html#l00614">PointVector.h:614</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1PointVector_html_acd6b03ecf112cf2ae8bae7b644164932"><div class="ttname"><a href="classDGtal_1_1PointVector.html#acd6b03ecf112cf2ae8bae7b644164932">DGtal::PointVector::zero</a></div><div class="ttdeci">static Self zero</div><div class="ttdoc">Static const for zero PointVector.</div><div class="ttdef"><b>Definition</b> <a href="PointVector_8h_source.html#l01595">PointVector.h:1595</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html">DGtal::SimpleMatrix</a></div><div class="ttdoc">Aim: implements basic MxN Matrix services (M,N&gt;=1).</div><div class="ttdef"><b>Definition</b> <a href="SimpleMatrix_8h_source.html#l00075">SimpleMatrix.h:76</a></div></div>
+<div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html_a3caa17eb0ff9fa9464f6591b5e596d3c"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html#a3caa17eb0ff9fa9464f6591b5e596d3c">DGtal::SimpleMatrix::clear</a></div><div class="ttdeci">void clear()</div></div>
 <div class="ttc" id="agreedy-plane-segmentation-ex2_8cpp_html_a6d06fad433cff067dfcbbbf16d6e2dbf"><div class="ttname"><a href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a></div><div class="ttdeci">MyDigitalSurface::ConstIterator ConstIterator</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00090">greedy-plane-segmentation-ex2.cpp:90</a></div></div>
 <div class="ttc" id="anamespaceDGtal_1_1Z3i_html_a5576ca14b13483060ec716f17bf6d81d"><div class="ttname"><a href="namespaceDGtal_1_1Z3i.html#a5576ca14b13483060ec716f17bf6d81d">DGtal::Z3i::RealVector</a></div><div class="ttdeci">Space::RealVector RealVector</div><div class="ttdef"><b>Definition</b> <a href="StdDefs_8h_source.html#l00171">StdDefs.h:171</a></div></div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classDGtal_1_1PointVector.html#a3f503e466ac845411ff5cf4379b63e01">DGtal::PointVector&lt; dim, TEuclideanRing, TContainer &gt;::dot()</a>, <a class="el" href="classDGtal_1_1EigenDecomposition.html#a062ae590027b118c107dac78f0e9773c">DGtal::EigenDecomposition&lt; TN, TComponent, TMatrix &gt;::getEigenDecomposition()</a>, and <a class="el" href="PointVector_8h_source.html#l01595">DGtal::PointVector&lt; dim, TEuclideanRing, TContainer &gt;::zero</a>.</p>
+<p class="reference">References <a class="el" href="classDGtal_1_1SimpleMatrix.html#a3caa17eb0ff9fa9464f6591b5e596d3c">DGtal::SimpleMatrix&lt; TComponent, TM, TN &gt;::clear()</a>, <a class="el" href="classDGtal_1_1PointVector.html#a3f503e466ac845411ff5cf4379b63e01">DGtal::PointVector&lt; dim, TEuclideanRing, TContainer &gt;::dot()</a>, <a class="el" href="classDGtal_1_1EigenDecomposition.html#a062ae590027b118c107dac78f0e9773c">DGtal::EigenDecomposition&lt; TN, TComponent, TMatrix &gt;::getEigenDecomposition()</a>, and <a class="el" href="PointVector_8h_source.html#l01595">DGtal::PointVector&lt; dim, TEuclideanRing, TContainer &gt;::zero</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="polyhedralizer_8cpp_source.html#l00157">main()</a>.</p>
 
@@ -606,7 +606,7 @@ template&lt;typename <a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_d28a4824dc47e487b107a5db32ef43c4.html">examples</a></li><li class="navelem"><a class="el" href="dir_a423f34ab0b0a6c5fe36e9fbc0523270.html">tutorial-examples</a></li><li class="navelem"><a class="el" href="polyhedralizer_8cpp.html">polyhedralizer.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:41 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:12 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

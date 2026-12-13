@@ -1,11 +1,5 @@
 var NAVTREEINDEX142 =
 {
-"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#af95f9a87a946ece04c3fc8772e697041":[2,0,0,8],
-"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#afc1cc32b1f3ded65d8bd9a100cbf24b6":[2,0,0,9],
-"structDGtal_1_1concepts_1_1CPowerMetric.html":[2,0,47],
-"structDGtal_1_1concepts_1_1CPowerMetric.html#a09003d8a6159d61b7572dd813b44b579":[2,0,47,15],
-"structDGtal_1_1concepts_1_1CPowerMetric.html#a15b34a663d5bf592f13bbeaa6a96f688":[2,0,47,10],
-"structDGtal_1_1concepts_1_1CPowerMetric.html#a19ae03a329cdf15369789f246dad1f91":[2,0,47,1],
 "structDGtal_1_1concepts_1_1CPowerMetric.html#a2298cf22faec2ddcd3998d199861e190":[2,0,47,6],
 "structDGtal_1_1concepts_1_1CPowerMetric.html#a2e2b9858fc82db0998dbc822979f5e1d":[2,0,47,0],
 "structDGtal_1_1concepts_1_1CPowerMetric.html#a3389edaba6556f6d1cbeb5547557bbb6":[2,0,47,7],
@@ -249,5 +243,11 @@ var NAVTREEINDEX142 =
 "structDGtal_1_1concepts_1_1CSurfelLocalEstimator.html#adf0e75053af2dc30822fdca558c5e4b2":[2,0,39,7],
 "structDGtal_1_1concepts_1_1CSurfelLocalEstimator.html#af979a0128c1f5aa686b329f3e74312c2":[2,0,39,1],
 "structDGtal_1_1concepts_1_1CSurfelPredicate.html":[2,0,107],
-"structDGtal_1_1concepts_1_1CTrivialConstImage.html":[2,0,60]
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html":[2,0,60],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#a032d307e297dfff0d9723bc288db4061":[2,0,60,0],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#a5d996dbfdd6305f6f3e2dd1cb7e15a2d":[2,0,60,3],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#a7045e4c64d893525feda31fe5132c74b":[2,0,60,2],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#ad5da09ef5a6cd8f21e6d2e91b0fbe17c":[2,0,60,4],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#adc56d4f4841f252b427e19b36a12a830":[2,0,60,5],
+"structDGtal_1_1concepts_1_1CTrivialConstImage.html#af3b5f6e621c9a0dbafd1393b1fd4699c":[2,0,60,1]
 };

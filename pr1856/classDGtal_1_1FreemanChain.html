@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -169,9 +169,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a56c7d51b09cdbc59ea043f321708ed9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a18a9ff2e2e05495414a96a49adef37" id="r_a0a18a9ff2e2e05495414a96a49adef37"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#a0a18a9ff2e2e05495414a96a49adef37">computeBoundingBox</a> (TInteger &amp;min_x, TInteger &amp;min_y, TInteger &amp;max_x, TInteger &amp;max_y) const</td></tr>
 <tr class="separator:a0a18a9ff2e2e05495414a96a49adef37"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa389702a76ab252bce4326f973d6004" id="r_aaa389702a76ab252bce4326f973d6004"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1FreemanChain_1_1ConstIterator.html">Self::ConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#aaa389702a76ab252bce4326f973d6004">findQuadrantChange</a> (<a class="el" href="classDGtal_1_1OrderedAlphabet.html">OrderedAlphabet</a> &amp;<a class="el" href="structA.html">A</a>) const</td></tr>
+<tr class="memitem:aaa389702a76ab252bce4326f973d6004" id="r_aaa389702a76ab252bce4326f973d6004"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1FreemanChain_1_1ConstIterator.html">Self::ConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#aaa389702a76ab252bce4326f973d6004">findQuadrantChange</a> (<a class="el" href="classDGtal_1_1OrderedAlphabet.html">OrderedAlphabet</a> &amp;A) const</td></tr>
 <tr class="separator:aaa389702a76ab252bce4326f973d6004"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae960bcb91a47a3b24f0e1f8493509f2a" id="r_ae960bcb91a47a3b24f0e1f8493509f2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1FreemanChain_1_1ConstIterator.html">Self::ConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#ae960bcb91a47a3b24f0e1f8493509f2a">findQuadrantChange4</a> (<a class="el" href="classDGtal_1_1OrderedAlphabet.html">OrderedAlphabet</a> &amp;<a class="el" href="structA.html">A</a>) const</td></tr>
+<tr class="memitem:ae960bcb91a47a3b24f0e1f8493509f2a" id="r_ae960bcb91a47a3b24f0e1f8493509f2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1FreemanChain_1_1ConstIterator.html">Self::ConstIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#ae960bcb91a47a3b24f0e1f8493509f2a">findQuadrantChange4</a> (<a class="el" href="classDGtal_1_1OrderedAlphabet.html">OrderedAlphabet</a> &amp;A) const</td></tr>
 <tr class="separator:ae960bcb91a47a3b24f0e1f8493509f2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d909526a4793578f23a2218388df564" id="r_a6d909526a4793578f23a2218388df564"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1FreemanChain.html#a6d909526a4793578f23a2218388df564">isClosed</a> () const</td></tr>
 <tr class="separator:a6d909526a4793578f23a2218388df564"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1036,13 +1036,13 @@ template&lt;typename TInteger &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Finds a quadrant change in 'this' Freeman chain and returns the position as an iterator. <a class="el" href="structA.html">A</a> quadrant change is some </p><div class="fragment"><div class="line">abb..bc</div>
+<p>Finds a quadrant change in 'this' Freeman chain and returns the position as an iterator. A quadrant change is some </p><div class="fragment"><div class="line">abb..bc</div>
 <div class="line">|</div>
 <div class="line">iterator</div>
 </div><!-- fragment --><p>The alphabet is possibly re-ordered so that a &gt; b &gt; c.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname"><a class="el" href="structA.html">A</a></td><td>(possibly updated) a Freeman chain alphabet, possibly re-ordered so that a &gt; b &gt; c.</td></tr>
+    <tr><td class="paramname">A</td><td>(possibly updated) a Freeman chain alphabet, possibly re-ordered so that a &gt; b &gt; c.</td></tr>
   </table>
   </dd>
 </dl>
@@ -1069,14 +1069,14 @@ template&lt;typename TInteger &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Finds a quadrant change in 'this' Freeman chain and returns the position as an iterator. <a class="el" href="structA.html">A</a> quadrant change is some </p><div class="fragment"><div class="line">(abc)*bc...cd</div>
+<p>Finds a quadrant change in 'this' Freeman chain and returns the position as an iterator. A quadrant change is some </p><div class="fragment"><div class="line">(abc)*bc...cd</div>
 <div class="line">|</div>
 <div class="line">iterator</div>
 </div><!-- fragment --><p>This quadrant change also guarantees that is not a place where a convexity change occurs in the combinatorial MLP algorithm.</p>
 <p>The alphabet is possibly re-ordered so that b &gt; c &gt; d &gt; a.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname"><a class="el" href="structA.html">A</a></td><td>(possibly updated) a Freeman chain alphabet, possibly re-ordered so that b &gt; c &gt; d &gt; a.</td></tr>
+    <tr><td class="paramname">A</td><td>(possibly updated) a Freeman chain alphabet, possibly re-ordered so that b &gt; c &gt; d &gt; a.</td></tr>
   </table>
   </dd>
 </dl>
@@ -2425,7 +2425,7 @@ template&lt;typename TInteger &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1FreemanChain.html">FreemanChain</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:48 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:20 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

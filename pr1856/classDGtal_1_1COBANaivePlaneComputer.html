@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -110,7 +110,7 @@ $(document).ready(function(){initNavTree('classDGtal_1_1COBANaivePlaneComputer.h
 </div><!--header-->
 <div class="contents">
 
-<p>Aim: <a class="el" href="structA.html">A</a> class that contains the COBA algorithm (Emilie Charrier, Lilian Buzer, DGCI2008) for recognizing pieces of digital planes of given axis width. When the width is 1, it corresponds to naive planes. The axis is specified at initialization of the object.  
+<p>Aim: A class that contains the COBA algorithm (Emilie Charrier, Lilian Buzer, DGCI2008) for recognizing pieces of digital planes of given axis width. When the width is 1, it corresponds to naive planes. The axis is specified at initialization of the object.  
  <a href="classDGtal_1_1COBANaivePlaneComputer.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="COBANaivePlaneComputer_8h_source.html">DGtal/geometry/surfaces/COBANaivePlaneComputer.h</a>&gt;</code></p>
@@ -286,7 +286,7 @@ Private Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TSpace, typename TInternalInteger&gt;<br />
-class DGtal::COBANaivePlaneComputer&lt; TSpace, TInternalInteger &gt;</div><p>Aim: <a class="el" href="structA.html">A</a> class that contains the COBA algorithm (Emilie Charrier, Lilian Buzer, DGCI2008) for recognizing pieces of digital planes of given axis width. When the width is 1, it corresponds to naive planes. The axis is specified at initialization of the object. </p>
+class DGtal::COBANaivePlaneComputer&lt; TSpace, TInternalInteger &gt;</div><p>Aim: A class that contains the COBA algorithm (Emilie Charrier, Lilian Buzer, DGCI2008) for recognizing pieces of digital planes of given axis width. When the width is 1, it corresponds to naive planes. The axis is specified at initialization of the object. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html" title="Aim: A class that contains the COBA algorithm (Emilie Charrier, Lilian Buzer, DGCI2008) for recognizi...">COBANaivePlaneComputer</a>' </p>
 <p>As a (3D) geometric primitive, it obeys to a subset of the concept CSegmentComputer. It is copy constructible, assignable. It is iterable (inner type ConstIterator, <a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html#a957344a760b562ac81ba7d68ca25c5fe">begin()</a>, <a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html#a784dbede0ba6361e63e52c6a1a7a3e80">end()</a>). It has methods <a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html#af2772a864766a21ee7ab9538c6c8d66e">extend()</a>, extend( InputIterator,
   InputIterator) and <a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html#ade84fff24b51267194134370648c7171">isExtendable()</a>, isExtendable(InputIterator, InputIterator). The object stores all the distinct points <code>p</code> such that 'extend( <code>p</code> )' was successful. It is thus a model of <a class="el" href="structboost_1_1ForwardContainer.html" title="Go to http://www.sgi.com/tech/stl/ForwardContainer.html.">boost::ForwardContainer</a> (non mutable).</p>
@@ -296,7 +296,7 @@ class DGtal::COBANaivePlaneComputer&lt; TSpace, TInternalInteger &gt;</div><p>Ai
 <p>Note on execution times: The user should favor int64_t instead of BigInteger whenever possible (diameter smaller than 500). The speed-up is between 10 and 20 for these diameters. For greater diameters, it is necessary to use BigInteger (see below).</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">TSpace</td><td>specifies the type of digital space in which lies input digital points. <a class="el" href="structA.html">A</a> model of CSpace.</td></tr>
+    <tr><td class="paramname">TSpace</td><td>specifies the type of digital space in which lies input digital points. A model of CSpace.</td></tr>
     <tr><td class="paramname">TInternalInteger</td><td>specifies the type of integer used in internal computations. The type should be able to hold integers of order (2*D^3)^2 if D is the diameter of the set of digital points. In practice, diameter is limited to 20 for int32_t, diameter is approximately 500 for int64_t, and whatever with BigInteger. For huge diameters, the slow-down is polylogarithmic with respect to the diameter.</td></tr>
   </table>
   </dd>
@@ -2175,7 +2175,7 @@ template&lt;typename TSpace , typename TInternalInteger &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html">COBANaivePlaneComputer</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:46 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:17 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

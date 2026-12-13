@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -143,7 +143,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2012/03/05</dd></dl>
@@ -599,21 +599,21 @@ template&lt;typename <a class="el" href="examplePlaneProbingParallelepipedEstima
 <div class="line"><span class="lineno">  214</span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nbok = 0;</div>
 <div class="line"><span class="lineno">  215</span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb = 0;</div>
 <div class="line"><span class="lineno">  216</span>  Vector2I v;</div>
-<div class="line"><span class="lineno">  217</span>  Point2I <a class="code hl_class" href="structA.html">A</a>( rand(), rand() );</div>
+<div class="line"><span class="lineno">  217</span>  Point2I A( rand(), rand() );</div>
 <div class="line"><span class="lineno">  218</span>  Vector2I u( rand() / 100, rand() / 100 );</div>
 <div class="line"><span class="lineno">  219</span>  ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a6206f64800b3e27c8ac541389fde7f96">reduce</a>( u );</div>
 <div class="line"><span class="lineno">  220</span>  Vector2I N( rand(), rand() );</div>
 <div class="line"><span class="lineno">  221</span>  Vector2I N2( rand(), rand() );</div>
 <div class="line"><span class="lineno">  222</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> c = rand() * rand();</div>
 <div class="line"><span class="lineno">  223</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> c2 = rand() * rand();</div>
-<div class="line"><span class="lineno">  224</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;A = &quot;</span> &lt;&lt; <a class="code hl_class" href="structA.html">A</a> &lt;&lt; std::endl;</div>
+<div class="line"><span class="lineno">  224</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;A = &quot;</span> &lt;&lt; A &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  225</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;u = &quot;</span> &lt;&lt; u &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  226</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;N = &quot;</span> &lt;&lt; N &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  227</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;c = &quot;</span> &lt;&lt; c &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  228</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;N2 = &quot;</span> &lt;&lt; N2 &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  229</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;c2 = &quot;</span> &lt;&lt; c2 &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  230</span>  ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#ab02b4afda409afffbc41c39a018304dc">getValidBezout</a> ( v,</div>
-<div class="line"><span class="lineno">  231</span>                      <a class="code hl_class" href="structA.html">A</a>, u, N, c, N2, c2, <span class="keyword">true</span> );</div>
+<div class="line"><span class="lineno">  231</span>                      A, u, N, c, N2, c2, <span class="keyword">true</span> );</div>
 <div class="line"><span class="lineno">  232</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;-&gt; v = &quot;</span> &lt;&lt; v &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  233</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> a0 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a239b474bd9f3fd2a7cbb6093281320d3">crossProduct</a>(u,v);</div>
 <div class="line"><span class="lineno">  234</span>  nbok += ( ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a51ab86734119bf41fba58a69ca5360f3">abs</a>( a0 ) == 1 ) ? 1 : 0;</div>
@@ -622,8 +622,8 @@ template&lt;typename <a class="el" href="examplePlaneProbingParallelepipedEstima
 <div class="line"><span class="lineno">  237</span>               &lt;&lt; <span class="stringliteral">&quot; v^u = &quot;</span> &lt;&lt; a0 &lt;&lt; <span class="stringliteral">&quot; == +/- 1 &quot;</span> &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  238</span>  <span class="comment">// (A+v).N    &lt;= c , (A+v).N2   &lt;= c2, (A+v+u).N2 &gt;  c2.</span></div>
 <div class="line"><span class="lineno">  239</span>  <span class="comment">// Integer a1 = ic.dotProduct( A+v, N );</span></div>
-<div class="line"><span class="lineno">  240</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> a2 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>( <a class="code hl_class" href="structA.html">A</a>+v, N2 );</div>
-<div class="line"><span class="lineno">  241</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> a3 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>( <a class="code hl_class" href="structA.html">A</a>+v+u, N2 );</div>
+<div class="line"><span class="lineno">  240</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> a2 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>( A+v, N2 );</div>
+<div class="line"><span class="lineno">  241</span>  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> a3 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>( A+v+u, N2 );</div>
 <div class="line"><span class="lineno">  242</span>  <span class="comment">// nbok += a1 &lt;= c ? 1 : 0;</span></div>
 <div class="line"><span class="lineno">  243</span>  <span class="comment">// ++nb;</span></div>
 <div class="line"><span class="lineno">  244</span>  <span class="comment">// trace.info() &lt;&lt; &quot;(&quot; &lt;&lt; nbok &lt;&lt; &quot;/&quot; &lt;&lt; nb &lt;&lt; &quot;) &quot;</span></div>
@@ -646,7 +646,6 @@ template&lt;typename <a class="el" href="examplePlaneProbingParallelepipedEstima
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html_a6206f64800b3e27c8ac541389fde7f96"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html#a6206f64800b3e27c8ac541389fde7f96">DGtal::IntegerComputer::reduce</a></div><div class="ttdeci">void reduce(Vector2I &amp;p) const</div></div>
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html_a632e61a858627e68917bb905b09d60e2"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html#a632e61a858627e68917bb905b09d60e2">DGtal::IntegerComputer::Vector2I</a></div><div class="ttdeci">SpaceND&lt; 2, Integer &gt;::Vector Vector2I</div><div class="ttdef"><b>Definition</b> <a href="IntegerComputer_8h_source.html#l00094">IntegerComputer.h:94</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html_ab02b4afda409afffbc41c39a018304dc"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html#ab02b4afda409afffbc41c39a018304dc">DGtal::IntegerComputer::getValidBezout</a></div><div class="ttdeci">void getValidBezout(Vector2I &amp;v, const Point2I &amp;A, const Vector2I &amp;u, const Vector2I &amp;N, IntegerParamType c, const Vector2I &amp;N2, IntegerParamType c2, bool compute_v=true) const</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="classDGtal_1_1IntegerComputer.html#a51ab86734119bf41fba58a69ca5360f3">DGtal::IntegerComputer&lt; TInteger &gt;::abs()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#a239b474bd9f3fd2a7cbb6093281320d3">DGtal::IntegerComputer&lt; TInteger &gt;::crossProduct()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">DGtal::IntegerComputer&lt; TInteger &gt;::dotProduct()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#ab02b4afda409afffbc41c39a018304dc">DGtal::IntegerComputer&lt; TInteger &gt;::getValidBezout()</a>, <a class="el" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">DGtal::Trace::info()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#a6206f64800b3e27c8ac541389fde7f96">DGtal::IntegerComputer&lt; TInteger &gt;::reduce()</a>, and <a class="el" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a>.</p>
 
@@ -660,7 +659,7 @@ template&lt;typename <a class="el" href="examplePlaneProbingParallelepipedEstima
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_23a5132b2719f1ede5eb4c3c9c25bf7e.html">arithmetic</a></li><li class="navelem"><a class="el" href="testIntegerComputer_8cpp.html">testIntegerComputer.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:41 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:12 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

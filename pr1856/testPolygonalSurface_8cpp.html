@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -134,7 +134,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2017/02/06</dd></dl>
@@ -294,14 +294,14 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  149</span>    THEN( <span class="stringliteral">&quot;The face along (1,3) is a quadrangle (1,3,7,5)&quot;</span> ) {</div>
 <div class="line"><span class="lineno">  150</span>      Arc  a13      = polymesh.arc( 1, 3 );</div>
 <div class="line"><span class="lineno">  151</span>      <a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a> f        = polymesh.faceAroundArc( a13 );</div>
-<div class="line"><span class="lineno">  152</span>      <a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#ad03c498d78a6dd75a1c7991201fe8606">ArcRange</a>    <a class="code hl_class" href="structA.html">A</a> = polymesh.arcsAroundFace( f );</div>
+<div class="line"><span class="lineno">  152</span>      <a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#ad03c498d78a6dd75a1c7991201fe8606">ArcRange</a>    A = polymesh.arcsAroundFace( f );</div>
 <div class="line"><span class="lineno">  153</span>      <a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#a36c0bda5e047365ae72e11a1d75d082b">VertexRange</a> T = polymesh.verticesAroundFace( f );</div>
-<div class="line"><span class="lineno">  154</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( <a class="code hl_class" href="structA.html">A</a>.size() == 4 );</div>
+<div class="line"><span class="lineno">  154</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( A.size() == 4 );</div>
 <div class="line"><span class="lineno">  155</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( T.size() == 4 );</div>
-<div class="line"><span class="lineno">  156</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( <a class="code hl_class" href="structA.html">A</a>[ 0 ] ) == T[ 0 ] );</div>
-<div class="line"><span class="lineno">  157</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( <a class="code hl_class" href="structA.html">A</a>[ 1 ] ) == T[ 1 ] );</div>
-<div class="line"><span class="lineno">  158</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( <a class="code hl_class" href="structA.html">A</a>[ 2 ] ) == T[ 2 ] );</div>
-<div class="line"><span class="lineno">  159</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( <a class="code hl_class" href="structA.html">A</a>[ 3 ] ) == T[ 3 ] );</div>
+<div class="line"><span class="lineno">  156</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( A[ 0 ] ) == T[ 0 ] );</div>
+<div class="line"><span class="lineno">  157</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( A[ 1 ] ) == T[ 1 ] );</div>
+<div class="line"><span class="lineno">  158</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( A[ 2 ] ) == T[ 2 ] );</div>
+<div class="line"><span class="lineno">  159</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( polymesh.head( A[ 3 ] ) == T[ 3 ] );</div>
 <div class="line"><span class="lineno">  160</span>      std::sort( T.begin(), T.end() );</div>
 <div class="line"><span class="lineno">  161</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( T[ 0 ] == 1 );</div>
 <div class="line"><span class="lineno">  162</span>      <a class="code hl_function" href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a>( T[ 1 ] == 3 );</div>
@@ -358,7 +358,6 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassDGtal_1_1Mesh_html_a2ee374247e92f475edc66095a00da6b5"><div class="ttname"><a href="classDGtal_1_1Mesh.html#a2ee374247e92f475edc66095a00da6b5">DGtal::Mesh::nbFaces</a></div><div class="ttdeci">Size nbFaces() const</div></div>
 <div class="ttc" id="aclassDGtal_1_1Mesh_html_a4821def11a95945a44646beacf9f9c9c"><div class="ttname"><a href="classDGtal_1_1Mesh.html#a4821def11a95945a44646beacf9f9c9c">DGtal::Mesh::nbVertex</a></div><div class="ttdeci">Size nbVertex() const</div></div>
 <div class="ttc" id="anamespaceboost_html_a9b4917fc7850f916bcbfec9ab2572fe9"><div class="ttname"><a href="namespaceboost.html#a9b4917fc7850f916bcbfec9ab2572fe9">boost::vertices</a></div><div class="ttdeci">std::pair&lt; typename graph_traits&lt; DGtal::DigitalSurface&lt; TDigitalSurfaceContainer &gt; &gt;::vertex_iterator, typename graph_traits&lt; DGtal::DigitalSurface&lt; TDigitalSurfaceContainer &gt; &gt;::vertex_iterator &gt; vertices(const DGtal::DigitalSurface&lt; TDigitalSurfaceContainer &gt; &amp;digSurf)</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="atestCubicalComplex_8cpp_html_aceb279843a36c0d5d27663b8d479fcb9"><div class="ttname"><a href="testCubicalComplex_8cpp.html#aceb279843a36c0d5d27663b8d479fcb9">GIVEN</a></div><div class="ttdeci">GIVEN(&quot;A cubical complex with random 3-cells&quot;)</div><div class="ttdef"><b>Definition</b> <a href="testCubicalComplex_8cpp_source.html#l00070">testCubicalComplex.cpp:70</a></div></div>
 <div class="ttc" id="atestPolygonalSurface_8cpp_html_a19af59bb208c94ad7a7b65ae5b8a7ab6"><div class="ttname"><a href="testPolygonalSurface_8cpp.html#a19af59bb208c94ad7a7b65ae5b8a7ab6">makeBox</a></div><div class="ttdeci">PolygonalSurface&lt; PointVector&lt; 3, double &gt; &gt; makeBox()</div><div class="ttdef"><b>Definition</b> <a href="testPolygonalSurface_8cpp_source.html#l00053">testPolygonalSurface.cpp:53</a></div></div>
 <div class="ttc" id="atestSimpleRandomAccessRangeFromPoint_8cpp_html_ad8a25b2bbbbdb64c30a5442284db5bfb"><div class="ttname"><a href="testSimpleRandomAccessRangeFromPoint_8cpp.html#ad8a25b2bbbbdb64c30a5442284db5bfb">REQUIRE</a></div><div class="ttdeci">REQUIRE(domain.isInside(aPoint))</div></div>
@@ -414,7 +413,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_971d08a51fa8a98684efecda11079482.html">shapes</a></li><li class="navelem"><a class="el" href="testPolygonalSurface_8cpp.html">testPolygonalSurface.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:42 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:13 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

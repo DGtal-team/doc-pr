@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -307,7 +307,7 @@ Protected Attributes</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TDomain, typename TValue, typename THashKey = typename DGtal::uint64_t&gt;<br />
 class DGtal::experimental::ImageContainerByHashTree&lt; TDomain, TValue, THashKey &gt;</div><p>Model of CImageContainer implementing the association key&lt;-&gt;Value using a hash tree. This class provides a built-in iterator. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1experimental_1_1ImageContainerByHashTree.html" title="Model of CImageContainer implementing the association key&lt;-&gt;Value using a hash tree....">ImageContainerByHashTree</a>' </p>
-<p>The <a class="el" href="classDGtal_1_1experimental_1_1ImageContainerByHashTree.html" title="Model of CImageContainer implementing the association key&lt;-&gt;Value using a hash tree....">ImageContainerByHashTree</a> relies on a tree model implemented using a hash table based on <a class="el" href="classDGtal_1_1Morton.html" title="Aim: Implements the binary Morton code construction in nD.">Morton</a> Codes. <a class="el" href="structA.html">A</a> <a class="el" href="classDGtal_1_1Morton.html" title="Aim: Implements the binary Morton code construction in nD.">Morton</a> hash key is obtained from coordinates by interleaving the binary representations of the coordinate values. This means the coordinates have to be of integer type for the morton code to be valid.</p>
+<p>The <a class="el" href="classDGtal_1_1experimental_1_1ImageContainerByHashTree.html" title="Model of CImageContainer implementing the association key&lt;-&gt;Value using a hash tree....">ImageContainerByHashTree</a> relies on a tree model implemented using a hash table based on <a class="el" href="classDGtal_1_1Morton.html" title="Aim: Implements the binary Morton code construction in nD.">Morton</a> Codes. A <a class="el" href="classDGtal_1_1Morton.html" title="Aim: Implements the binary Morton code construction in nD.">Morton</a> hash key is obtained from coordinates by interleaving the binary representations of the coordinate values. This means the coordinates have to be of integer type for the morton code to be valid.</p>
 <p>The data can be accessed using keys, coordinates or Iterators provided by the container.</p>
 <p>The parent of a given key can be found by simply shifting to the left the key's bits by it's dimension. examples: for an octree (N = 3) the parent key of the key 1110100001 is 1110100. for a quadtree (N = 2) the parent key of the key 10010111 is 100101.</p>
 <p>It is then easy to determine, for a N-Dimmensionnal container, all the children keys of a given key, by concatenating any combination of N bits at the right side of the key (least important bits). example: for a quadtree (N = 2) 1010100, 1010101, 1010110 and 1010111 are the children of 10101.</p>
@@ -618,7 +618,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
 <p>The constructor from a <em>hashKeySize</em>, a <em>depth</em> and a <em>defaultValue</em>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. <a class="el" href="structA.html">A</a> value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here.</td></tr>
+    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. A value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here.</td></tr>
     <tr><td class="paramname">depth</td><td>Determines the maximum depth of the tree and thus qthe "size" of the image. Each span then extends from 0 to 2^depth.</td></tr>
     <tr><td class="paramname">defaultValue</td><td>In order for the tree to be valid it needs a default value at the root (key = 1) </td></tr>
   </table>
@@ -669,7 +669,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
 <p>The constructor from a <em>hashKeySize</em>, a <em>defaultValue</em> and a pair of points. In this case, the depth of the tree is given by the logarithm of the domain size defined by the two points.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. <a class="el" href="structA.html">A</a> value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here.</td></tr>
+    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. A value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here.</td></tr>
     <tr><td class="paramname">p1</td><td>First point of the image bounding box. </td></tr>
     <tr><td class="paramname">p2</td><td>Second point of the image bounding box.</td></tr>
     <tr><td class="paramname">defaultValue</td><td>In order for the tree to be valid it needs a default value at the root (key = 1) </td></tr>
@@ -716,7 +716,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">aDomain</td><td>the image domain </td></tr>
-    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. <a class="el" href="structA.html">A</a> value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here (default: 3).</td></tr>
+    <tr><td class="paramname">hashKeySize</td><td>Number of bit of the hash key. This parameter is important as it influences the amount of collisions in the hash table. A value K creates an array of length 2^K with potential unused cells so a compromise between speed and memory usage is to be done here (default: 3).</td></tr>
     <tr><td class="paramname">defaultValue</td><td>In order for the tree to be valid it needs a default value at the root (key = 1) </td></tr>
   </table>
   </dd>
@@ -1112,7 +1112,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Checks recursively that the sub-tree starting with key is valid. <a class="el" href="structA.html">A</a> tree is valid if there's one (and only one) leaf for each position at maximal depth. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Checks recursively that the sub-tree starting with key is valid. A tree is valid if there's one (and only one) leaf for each position at maximal depth. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>the key </td></tr>
     <tr><td class="paramname">leafAbove</td><td>leafAbove ( </td></tr>
@@ -1753,7 +1753,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns true if the key is valid. <a class="el" href="structA.html">A</a> key is valid if the the most important bit that is equal to 1 is at a position of the type dim*k with dim the dimension of the container (template parameter) and k a strictly positive integer. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Returns true if the key is valid. A key is valid if the the most important bit that is equal to 1 is at a position of the type dim*k with dim the dimension of the container (template parameter) and k a strictly positive integer. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>the key </td></tr>
   </table>
@@ -2184,7 +2184,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
         </tr>
       </table>
 </div><div class="memdoc">
-<p><a class="el" href="structA.html">A</a> attempt to do the same thing as get(HashKey) but looking for deeper leafs in the first place instead of doing this in the second place. It hasn't show better results so far. </p><dl class="params"><dt>Parameters</dt><dd>
+<p>A attempt to do the same thing as get(HashKey) but looking for deeper leafs in the first place instead of doing this in the second place. It hasn't show better results so far. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key. </td></tr>
   </table>
@@ -2611,7 +2611,7 @@ template&lt;typename TDomain , typename TValue , typename THashKey  = typename D
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="namespaceDGtal_1_1experimental.html">experimental</a></li><li class="navelem"><a class="el" href="classDGtal_1_1experimental_1_1ImageContainerByHashTree.html">ImageContainerByHashTree</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:55 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:27 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -160,7 +160,7 @@ Regularized digital surface (trivial normal vectors).</div></div>
 <div class="line">    <span class="keyword">auto</span> original  = regul.getOriginalPositions();</div>
 </div><!-- fragment --></dd></dl>
 <dl class="section warning"><dt>Warning</dt><dd>At this point, the digital surface must be closed.</dd></dl>
-<p><a class="el" href="structA.html">A</a> key ingredient of the approach is to be able to change the input normal bundle. One can consider normal vectors from <a class="el" href="moduleIntegralInvariant.html">Integral invariant curvature estimator 2D/3D</a>. Normal vectors can be attached using either a functor, a function or a lambda. For example, using <a class="el" href="moduleShortcuts.html">Shortcuts</a></p>
+<p>A key ingredient of the approach is to be able to change the input normal bundle. One can consider normal vectors from <a class="el" href="moduleIntegralInvariant.html">Integral invariant curvature estimator 2D/3D</a>. Normal vectors can be attached using either a functor, a function or a lambda. For example, using <a class="el" href="moduleShortcuts.html">Shortcuts</a></p>
 <div class="fragment"><div class="line">    <span class="keyword">auto</span> ii_normals = SHG3::getIINormalVectors(digitized_shape, surfels, params);</div>
 <div class="line">    DigitalSurfaceRegularization&lt;SH3::DigitalSurface&gt; regul(<a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>);</div>
 <div class="line">    regul.init();</div>
@@ -197,7 +197,7 @@ Regularization with local data attachment weight.</div></div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

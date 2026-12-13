@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -121,7 +121,7 @@ Introduction to voxel complexes</h1>
 <p>This is an implementation of the Critical Kernel framework based on M.Couprie and G.Bertrand articles:</p><ul>
 <li>Asymmetric parallel 3D thinning scheme and algorithms based on isthmuses: <a href="https://hal.archives-ouvertes.fr/hal-01217974/document">https://hal.archives-ouvertes.fr/hal-01217974/document</a></li>
 <li>Powerful Parallel and Symmetric 3D Thinning Schemes Based on Critical Kernels: <a href="https://hal.archives-ouvertes.fr/hal-00828450/">https://hal.archives-ouvertes.fr/hal-00828450/</a></li>
-<li><a class="el" href="structA.html">A</a> 3D Sequential Thinning Scheme Based on Critical Kernels: <a href="https://hal.archives-ouvertes.fr/hal-01217952/file/Critical3Dseq.pdf">https://hal.archives-ouvertes.fr/hal-01217952/file/Critical3Dseq.pdf</a></li>
+<li>A 3D Sequential Thinning Scheme Based on Critical Kernels: <a href="https://hal.archives-ouvertes.fr/hal-01217952/file/Critical3Dseq.pdf">https://hal.archives-ouvertes.fr/hal-01217952/file/Critical3Dseq.pdf</a></li>
 </ul>
 <p>DGtalTools has an associated command line interface executable: criticalKernelsThinning3D.</p>
 <h1><a class="anchor" id="dgtal_vcomplex_sec2"></a>
@@ -159,7 +159,7 @@ a curve (resp. a surface)."</p>
 <p>If we remove simple voxels in parallel is known we may change its topology. Collapse operations used in <a class="el" href="classDGtal_1_1ParDirCollapse.html" title="Aim: Implements thinning algorithms in cubical complexes. The implementation supports any model of cu...">ParDirCollapse</a> and similar only remove voxels that keep the same topology. Here we use <em>critical</em> <em>kernels</em> to ensure the same homotopy type after thinning.</p>
 <h1><a class="anchor" id="dgtal_vcomplex_sec3"></a>
 Initializing a voxel complex.</h1>
-<p><a class="el" href="structA.html">A</a> <b>voxel</b> <b>complex</b> <em>V</em> is a <b>cubical</b> <b>complex</b> (living in a Khalimsky space).</p>
+<p>A <b>voxel</b> <b>complex</b> <em>V</em> is a <b>cubical</b> <b>complex</b> (living in a Khalimsky space).</p>
 <p>To create a <a class="el" href="classDGtal_1_1VoxelComplex.html" title="This class represents a voxel complex living in some Khalimsky space. Voxel complexes are derived fro...">VoxelComplex</a>, we need to specify in which Khalimsky space it lives and also, optionally, the type of container used for storing cells.</p>
 <div class="fragment"><div class="line"><span class="keyword">using namespace </span><a class="code hl_namespace" href="namespaceDGtal.html">DGtal</a>;</div>
 <div class="line"><span class="keyword">using </span><a class="code hl_typedef" href="testArithmeticalDSSComputerOnSurfels_8cpp.html#aebe586e91159919ccf2f565d4407fff7">KSpace</a> = <a class="code hl_typedef" href="namespaceDGtal_1_1Z3i.html#a4c1b0b50dafb838783bc2347a840147d">DGtal::Z3i::KSpace</a>;      <span class="comment">// ZxZxZ</span></div>
@@ -285,7 +285,7 @@ Persistence Scheme with one-isthmus skeleton and p=10</div></div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageTopology.html">Topology package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:44 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:15 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

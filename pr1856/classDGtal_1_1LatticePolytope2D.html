@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -240,7 +240,7 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ae68c2a8eaa4e675895f4f3b0aefac5af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae2e05bb0fc7abcdbac093a78e471748d" id="r_ae2e05bb0fc7abcdbac093a78e471748d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#a1fad49f4de7471dd4e45d7b9fdce2b5d">HalfSpace</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae2e05bb0fc7abcdbac093a78e471748d">halfSpace</a> (<a class="el" href="classDGtal_1_1LatticePolytope2D.html#a3f88676a6f665effc6e220bf5fd8a245">ConstIterator</a> it) const</td></tr>
 <tr class="separator:ae2e05bb0fc7abcdbac093a78e471748d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad2442aea864ee83a2c2295dc3624a840" id="r_ad2442aea864ee83a2c2295dc3624a840"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#a1fad49f4de7471dd4e45d7b9fdce2b5d">HalfSpace</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ad2442aea864ee83a2c2295dc3624a840">halfSpace</a> (const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;<a class="el" href="structA.html">A</a>, const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;<a class="el" href="classB.html">B</a>, const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;inP) const</td></tr>
+<tr class="memitem:ad2442aea864ee83a2c2295dc3624a840" id="r_ad2442aea864ee83a2c2295dc3624a840"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#a1fad49f4de7471dd4e45d7b9fdce2b5d">HalfSpace</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ad2442aea864ee83a2c2295dc3624a840">halfSpace</a> (const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;A, const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;B, const <a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> &amp;inP) const</td></tr>
 <tr class="separator:ad2442aea864ee83a2c2295dc3624a840"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af57670f2ccda4ff176e4f5045cd7cf97" id="r_af57670f2ccda4ff176e4f5045cd7cf97"><td class="memTemplParams" colspan="2">template&lt;typename <a class="el" href="testVoronoiMapComplete_8cpp.html#ac14360761d68859fc57ca37aea0b5c93">DigitalSet</a> &gt; </td></tr>
 <tr class="memitem:af57670f2ccda4ff176e4f5045cd7cf97"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#af57670f2ccda4ff176e4f5045cd7cf97">getIncludedDigitalPoints</a> (<a class="el" href="testVoronoiMapComplete_8cpp.html#ac14360761d68859fc57ca37aea0b5c93">DigitalSet</a> &amp;aSet) const</td></tr>
@@ -1607,11 +1607,11 @@ template&lt;typename TSpace , typename TSequence  = std::list&lt; typename TSpac
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Computes the constraint of the form N.P&lt;=c whose supporting line passes through <a class="el" href="structA.html">A</a> and <a class="el" href="classB.html">B</a> such that the point <em>inP</em> satisfies the constraint.</p>
+<p>Computes the constraint of the form N.P&lt;=c whose supporting line passes through A and B such that the point <em>inP</em> satisfies the constraint.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname"><a class="el" href="structA.html">A</a></td><td>any point. </td></tr>
-    <tr><td class="paramname"><a class="el" href="classB.html">B</a></td><td>any point different from <a class="el" href="structA.html">A</a>. </td></tr>
+    <tr><td class="paramname">A</td><td>any point. </td></tr>
+    <tr><td class="paramname">B</td><td>any point different from A. </td></tr>
     <tr><td class="paramname">inP</td><td>any point not on the straight line (AB). </td></tr>
   </table>
   </dd>
@@ -2086,7 +2086,7 @@ template&lt;typename TSpace , typename TSequence  = std::list&lt; typename TSpac
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> <a class="el" href="classDGtal_1_1LatticePolytope2D.html">DGtal::LatticePolytope2D</a>&lt; TSpace, TSequence &gt;::_A</td>
+          <td class="memname"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> <a class="el" href="classDGtal_1_1LatticePolytope2D.html">DGtal::LatticePolytope2D</a>&lt; TSpace, TSequence &gt;<a class="el" href="struct__A.html">::_A</a></td>
         </tr>
       </table>
   </td>
@@ -2190,7 +2190,7 @@ template&lt;typename TSpace , typename TSequence  = std::list&lt; typename TSpac
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> <a class="el" href="classDGtal_1_1LatticePolytope2D.html">DGtal::LatticePolytope2D</a>&lt; TSpace, TSequence &gt;::_B</td>
+          <td class="memname"><a class="el" href="classDGtal_1_1LatticePolytope2D.html#ae8922d236427e834f85fa1196a7f07d2">Point</a> <a class="el" href="classDGtal_1_1LatticePolytope2D.html">DGtal::LatticePolytope2D</a>&lt; TSpace, TSequence &gt;<a class="el" href="class__B.html">::_B</a></td>
         </tr>
       </table>
   </td>
@@ -2485,7 +2485,7 @@ template&lt;typename TSpace , typename TSequence  = std::list&lt; typename TSpac
   </tr>
 </table>
 </div><div class="memdoc">
-<p><a class="el" href="structA.html">A</a> utility object to perform computation on integers. Need not to be copied when cloning this object. Avoids many dynamic allocations when using big integers. </p>
+<p>A utility object to perform computation on integers. Need not to be copied when cloning this object. Avoids many dynamic allocations when using big integers. </p>
 
 <p class="definition">Definition at line <a class="el" href="LatticePolytope2D_8h_source.html#l00534">534</a> of file <a class="el" href="LatticePolytope2D_8h_source.html">LatticePolytope2D.h</a>.</p>
 
@@ -2656,7 +2656,7 @@ template&lt;typename TSpace , typename TSequence  = std::list&lt; typename TSpac
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1LatticePolytope2D.html">LatticePolytope2D</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:50 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:22 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

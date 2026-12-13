@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -164,7 +164,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Tristan Roussillon (<code><a href="#" onclick="location.href='mai'+'lto:'+'tri'+'st'+'an.'+'ro'+'uss'+'il'+'lon'+'@l'+'iri'+'s.'+'cnr'+'s.'+'fr'; return false;">trist<span class="obfuscator">.nosp@m.</span>an.r<span class="obfuscator">.nosp@m.</span>oussi<span class="obfuscator">.nosp@m.</span>llon<span class="obfuscator">.nosp@m.</span>@liri<span class="obfuscator">.nosp@m.</span>s.cn<span class="obfuscator">.nosp@m.</span>rs.fr</a></code> ) Laboratoire d'InfoRmatique en Image et Systèmes d'information - LIRIS (CNRS, UMR 5205), CNRS, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2013/06/28</dd></dl>
@@ -1508,18 +1508,18 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="line"><span class="lineno"> 1192</span>                       y3 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a5b0f11c961ed24f3a2f280a80dc977d9">ceilDiv</a>(a*x3+mu,b);  y4 = ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a5b0f11c961ed24f3a2f280a80dc977d9">ceilDiv</a>(a*x4+mu,b);</div>
 <div class="line"><span class="lineno"> 1193</span>                    }</div>
 <div class="line"><span class="lineno"> 1194</span> </div>
-<div class="line"><span class="lineno"> 1195</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>,<a class="code hl_class" href="classB.html">B</a>,C,D;</div>
+<div class="line"><span class="lineno"> 1195</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> A,B,C,D;</div>
 <div class="line"><span class="lineno"> 1196</span>                  DSL aDSL(baseDSL);</div>
 <div class="line"><span class="lineno"> 1197</span>                  <span class="comment">//Randomly switch a and b to cover cases where |a| &gt; |b|</span></div>
 <div class="line"><span class="lineno"> 1198</span>                  <span class="keywordflow">if</span>(rand()%2)</div>
 <div class="line"><span class="lineno"> 1199</span>                    {</div>
 <div class="line"><span class="lineno"> 1200</span>                      aDSL = DSL(b,-a,-mu);</div>
-<div class="line"><span class="lineno"> 1201</span>                      <a class="code hl_class" href="structA.html">A</a> = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y1,x1); <a class="code hl_class" href="classB.html">B</a> = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y2,x2);</div>
+<div class="line"><span class="lineno"> 1201</span>                      A = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y1,x1); B = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y2,x2);</div>
 <div class="line"><span class="lineno"> 1202</span>                      C = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y3,x3); D = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(-y4,x4);</div>
 <div class="line"><span class="lineno"> 1203</span>                    }</div>
 <div class="line"><span class="lineno"> 1204</span>                  <span class="keywordflow">else</span></div>
 <div class="line"><span class="lineno"> 1205</span>                    {</div>
-<div class="line"><span class="lineno"> 1206</span>                      <a class="code hl_class" href="structA.html">A</a> = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x1,y1); <a class="code hl_class" href="classB.html">B</a> = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x2,y2);</div>
+<div class="line"><span class="lineno"> 1206</span>                      A = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x1,y1); B = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x2,y2);</div>
 <div class="line"><span class="lineno"> 1207</span>                      C = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x3,y3); D = <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(x4,y4);</div>
 <div class="line"><span class="lineno"> 1208</span>                    }</div>
 <div class="line"><span class="lineno"> 1209</span> </div>
@@ -1527,7 +1527,7 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="line"><span class="lineno"> 1211</span>                  <span class="comment">// using the subsegment algorithm of [Roussillon,</span></div>
 <div class="line"><span class="lineno"> 1212</span>                  <span class="comment">// 2014]</span></div>
 <div class="line"><span class="lineno"> 1213</span> </div>
-<div class="line"><span class="lineno"> 1214</span>                  DSS DSS1(aDSL,<a class="code hl_class" href="structA.html">A</a>,<a class="code hl_class" href="classB.html">B</a>);</div>
+<div class="line"><span class="lineno"> 1214</span>                  DSS DSS1(aDSL,A,B);</div>
 <div class="line"><span class="lineno"> 1215</span>                  DSS DSS2(aDSL,C,D);</div>
 <div class="line"><span class="lineno"> 1216</span> </div>
 <div class="line"><span class="lineno"> 1217</span>                  nb++;</div>
@@ -1542,17 +1542,17 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="line"><span class="lineno"> 1226</span>                  <span class="keywordflow">else</span></div>
 <div class="line"><span class="lineno"> 1227</span>                    dir = <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#a23c0623485ed9af765bab12ac424843c">Vector</a>(1,0);</div>
 <div class="line"><span class="lineno"> 1228</span> </div>
-<div class="line"><span class="lineno"> 1229</span>                  <span class="keywordflow">if</span>(aDSL.beforeOrEqual(C,<a class="code hl_class" href="classB.html">B</a>) || ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>(C-<a class="code hl_class" href="classB.html">B</a>,dir)==0 ||  <a class="code hl_struct" href="structDGtal_1_1ArithmeticalDSLKernel.html">DGtal::ArithmeticalDSLKernel&lt;TCoordinate,adjacency&gt;::norm</a>((C-<a class="code hl_class" href="classB.html">B</a>)[0], (C-<a class="code hl_class" href="classB.html">B</a>)[1])&lt;=1 )</div>
+<div class="line"><span class="lineno"> 1229</span>                  <span class="keywordflow">if</span>(aDSL.beforeOrEqual(C,B) || ic.<a class="code hl_function" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">dotProduct</a>(C-B,dir)==0 ||  <a class="code hl_struct" href="structDGtal_1_1ArithmeticalDSLKernel.html">DGtal::ArithmeticalDSLKernel&lt;TCoordinate,adjacency&gt;::norm</a>((C-B)[0], (C-B)[1])&lt;=1 )</div>
 <div class="line"><span class="lineno"> 1230</span>                    {</div>
 <div class="line"><span class="lineno"> 1231</span>                      nbEasy++;</div>
 <div class="line"><span class="lineno"> 1232</span>                      <span class="comment">// Computation of DSS1 \cup DSS2 using the</span></div>
 <div class="line"><span class="lineno"> 1233</span>                      <span class="comment">// Arithmetical DSS algorithm: add points from B++</span></div>
 <div class="line"><span class="lineno"> 1234</span>                      <span class="comment">// until D</span></div>
 <div class="line"><span class="lineno"> 1235</span>                      DSS DSSGroundTruth(DSS1);</div>
-<div class="line"><span class="lineno"> 1236</span>                      <span class="keywordflow">if</span>(aDSL.before(<a class="code hl_class" href="classB.html">B</a>,D)) <span class="comment">// otherwise [CD] is included</span></div>
+<div class="line"><span class="lineno"> 1236</span>                      <span class="keywordflow">if</span>(aDSL.before(B,D)) <span class="comment">// otherwise [CD] is included</span></div>
 <div class="line"><span class="lineno"> 1237</span>                                           <span class="comment">// in [AB]</span></div>
 <div class="line"><span class="lineno"> 1238</span>                        {</div>
-<div class="line"><span class="lineno"> 1239</span>                          <span class="keyword">typename</span> DSS::ConstIterator itbegin = aDSL.begin(<a class="code hl_class" href="classB.html">B</a>);</div>
+<div class="line"><span class="lineno"> 1239</span>                          <span class="keyword">typename</span> DSS::ConstIterator itbegin = aDSL.begin(B);</div>
 <div class="line"><span class="lineno"> 1240</span>                          <span class="keyword">typename</span> DSS::ConstIterator itend = aDSL.end(D);</div>
 <div class="line"><span class="lineno"> 1241</span>                          <span class="keyword">typename</span> DSS::ConstIterator it = itbegin++;</div>
 <div class="line"><span class="lineno"> 1242</span>                          <span class="keywordflow">while</span>(it != itend)</div>
@@ -1577,13 +1577,13 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="line"><span class="lineno"> 1261</span>                    { <span class="comment">// for disconnected cases, check that all the leaning points of DSSres that are between A anb B or between C and D are in the DSL</span></div>
 <div class="line"><span class="lineno"> 1262</span> </div>
 <div class="line"><span class="lineno"> 1263</span>                      <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">error</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno"> 1264</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Uf(),<a class="code hl_class" href="classB.html">B</a>) &amp;&amp; !aDSL.isInDSL(DSSres.Uf())) || (!aDSL.before(DSSres.Uf(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Uf())))</div>
+<div class="line"><span class="lineno"> 1264</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Uf(),B) &amp;&amp; !aDSL.isInDSL(DSSres.Uf())) || (!aDSL.before(DSSres.Uf(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Uf())))</div>
 <div class="line"><span class="lineno"> 1265</span>                        <a class="code hl_variable" href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">error</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1266</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Ul(),<a class="code hl_class" href="classB.html">B</a>) &amp;&amp; !aDSL.isInDSL(DSSres.Ul())) || (!aDSL.before(DSSres.Ul(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Ul())))</div>
+<div class="line"><span class="lineno"> 1266</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Ul(),B) &amp;&amp; !aDSL.isInDSL(DSSres.Ul())) || (!aDSL.before(DSSres.Ul(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Ul())))</div>
 <div class="line"><span class="lineno"> 1267</span>                        <a class="code hl_variable" href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">error</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1268</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Lf(),<a class="code hl_class" href="classB.html">B</a>) &amp;&amp; !aDSL.isInDSL(DSSres.Lf())) || (!aDSL.before(DSSres.Lf(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Lf())))</div>
+<div class="line"><span class="lineno"> 1268</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Lf(),B) &amp;&amp; !aDSL.isInDSL(DSSres.Lf())) || (!aDSL.before(DSSres.Lf(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Lf())))</div>
 <div class="line"><span class="lineno"> 1269</span>                        <a class="code hl_variable" href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">error</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1270</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Ll(),<a class="code hl_class" href="classB.html">B</a>) &amp;&amp; !aDSL.isInDSL(DSSres.Ll())) || (!aDSL.before(DSSres.Ll(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Ll())))</div>
+<div class="line"><span class="lineno"> 1270</span>                      <span class="keywordflow">if</span>((aDSL.beforeOrEqual(DSSres.Ll(),B) &amp;&amp; !aDSL.isInDSL(DSSres.Ll())) || (!aDSL.before(DSSres.Ll(),C) &amp;&amp; !aDSL.isInDSL(DSSres.Ll())))</div>
 <div class="line"><span class="lineno"> 1271</span>                        <a class="code hl_variable" href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">error</a> = <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno"> 1272</span> </div>
 <div class="line"><span class="lineno"> 1273</span>                      <span class="keywordflow">if</span>(error || !DSSres.isValid() || DSSres==DSS(<a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(0,0)))</div>
@@ -1611,7 +1611,6 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="line"><span class="lineno"> 1295</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#afa3a2874289734884107b1ce68ccb93d">endBlock</a>();</div>
 <div class="line"><span class="lineno"> 1296</span>  <span class="keywordflow">return</span> (nb==nbok);</div>
 <div class="line"><span class="lineno"> 1297</span>}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html">DGtal::IntegerComputer</a></div><div class="ttdoc">Aim: This class gathers several types and methods to make computation with integers.</div><div class="ttdef"><b>Definition</b> <a href="IntegerComputer_8h_source.html#l00082">IntegerComputer.h:83</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html_a5b0f11c961ed24f3a2f280a80dc977d9"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html#a5b0f11c961ed24f3a2f280a80dc977d9">DGtal::IntegerComputer::ceilDiv</a></div><div class="ttdeci">Integer ceilDiv(IntegerParamType na, IntegerParamType nb) const</div></div>
 <div class="ttc" id="aclassDGtal_1_1IntegerComputer_html_a726247757b60704314b563a3ecaa04d8"><div class="ttname"><a href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">DGtal::IntegerComputer::dotProduct</a></div><div class="ttdeci">Integer dotProduct(const Vector2I &amp;u, const Vector2I &amp;v) const</div></div>
@@ -1620,7 +1619,6 @@ template&lt;typename TCoordinate , typename TInteger , unsigned short adjacency&
 <div class="ttc" id="aexamplePlaneProbingParallelepipedEstimator_8cpp_html_a23c0623485ed9af765bab12ac424843c"><div class="ttname"><a href="examplePlaneProbingParallelepipedEstimator_8cpp.html#a23c0623485ed9af765bab12ac424843c">Vector</a></div><div class="ttdeci">DigitalPlane::Point Vector</div><div class="ttdef"><b>Definition</b> <a href="examplePlaneProbingParallelepipedEstimator_8cpp_source.html#l00045">examplePlaneProbingParallelepipedEstimator.cpp:45</a></div></div>
 <div class="ttc" id="anamespaceDGtal_1_1functions_html_af95dcf36f806f7fc15626ca6b1c27d22"><div class="ttname"><a href="namespaceDGtal_1_1functions.html#af95dcf36f806f7fc15626ca6b1c27d22">DGtal::functions::abs</a></div><div class="ttdeci">T abs(const T &amp;a)</div><div class="ttdef"><b>Definition</b> <a href="BasicMathFunctions_8h_source.html#l00116">BasicMathFunctions.h:116</a></div></div>
 <div class="ttc" id="anamespaceLibBoard_html_a7230298bf18922cfa1097dba489d87de"><div class="ttname"><a href="namespaceLibBoard.html#a7230298bf18922cfa1097dba489d87de">LibBoard::error</a></div><div class="ttdeci">MessageStream error</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="astructDGtal_1_1ArithmeticalDSLKernel_html"><div class="ttname"><a href="structDGtal_1_1ArithmeticalDSLKernel.html">DGtal::ArithmeticalDSLKernel</a></div><div class="ttdoc">Aim: Small class that contains the code that depends on the arithmetical thickness (either naive or s...</div><div class="ttdef"><b>Definition</b> <a href="ArithmeticalDSLKernel_8h_source.html#l00091">ArithmeticalDSLKernel.h:92</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="classDGtal_1_1Trace.html#a352b7160bf722e2f0bcbee5d0bad6ef3">DGtal::Trace::beginBlock()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#a5b0f11c961ed24f3a2f280a80dc977d9">DGtal::IntegerComputer&lt; TInteger &gt;::ceilDiv()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#a726247757b60704314b563a3ecaa04d8">DGtal::IntegerComputer&lt; TInteger &gt;::dotProduct()</a>, <a class="el" href="classDGtal_1_1Trace.html#a7b7f597bc580e5280b488adac50d9693">DGtal::Trace::emphase()</a>, <a class="el" href="classDGtal_1_1Trace.html#afa3a2874289734884107b1ce68ccb93d">DGtal::Trace::endBlock()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#afdc53f491a43ffb962e8ca9b403f9a6f">DGtal::IntegerComputer&lt; TInteger &gt;::floorDiv()</a>, <a class="el" href="classDGtal_1_1IntegerComputer.html#ae5af156009b4e1154c4b789952b71160">DGtal::IntegerComputer&lt; TInteger &gt;::gcd()</a>, <a class="el" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">DGtal::Trace::info()</a>, and <a class="el" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a>.</p>
@@ -2141,7 +2139,7 @@ template&lt;typename DSS &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_2751d6f01b35f5fec7131f6adf42b522.html">geometry</a></li><li class="navelem"><a class="el" href="dir_b86e4cf1834dd6c00dc083be87b942a3.html">curves</a></li><li class="navelem"><a class="el" href="testArithmeticalDSS_8cpp.html">testArithmeticalDSS.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:42 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:13 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

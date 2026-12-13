@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -135,7 +135,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2021/10/25</dd></dl>
@@ -200,7 +200,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  182</span>  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1Shortcuts.html">Shortcuts&lt; KSpace &gt;</a>          SH;</div>
 <div class="line"><span class="lineno">  183</span>  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1ShortcutsGeometry.html">ShortcutsGeometry&lt; KSpace &gt;</a> SHG;</div>
 <div class="line"><span class="lineno">  185</span>  std::string  poly = argv[ 1 ]; <span class="comment">// polynomial</span></div>
-<div class="line"><span class="lineno">  186</span>  <span class="keyword">const</span> <span class="keywordtype">double</span>    <a class="code hl_class" href="classB.html">B</a> = argc &gt; 2 ? atof( argv[ 2 ] ) : 1.0; <span class="comment">// max ||_oo bbox</span></div>
+<div class="line"><span class="lineno">  186</span>  <span class="keyword">const</span> <span class="keywordtype">double</span>    B = argc &gt; 2 ? atof( argv[ 2 ] ) : 1.0; <span class="comment">// max ||_oo bbox</span></div>
 <div class="line"><span class="lineno">  187</span>  <span class="keyword">const</span> <span class="keywordtype">double</span>    h = argc &gt; 3 ? atof( argv[ 3 ] ) : 1.0; <span class="comment">// gridstep</span></div>
 <div class="line"><span class="lineno">  188</span>  <span class="keyword">const</span> <span class="keywordtype">double</span>    R = argc &gt; 4 ? atof( argv[ 4 ] ) : 2.0; <span class="comment">// radius of measuring ball</span></div>
 <div class="line"><span class="lineno">  189</span>  std::string  mode = argc &gt; 5 ? argv[ 5 ] : <span class="stringliteral">&quot;Const&quot;</span>; <span class="comment">// either Const or Interp</span></div>
@@ -213,7 +213,7 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  197</span>  <span class="keyword">auto</span> params = SH::defaultParameters() | SHG::defaultParameters();</div>
 <div class="line"><span class="lineno">  198</span>  params( <span class="stringliteral">&quot;t-ring&quot;</span>, 3 )( <span class="stringliteral">&quot;surfaceTraversal&quot;</span>, <span class="stringliteral">&quot;Default&quot;</span> );</div>
 <div class="line"><span class="lineno">  199</span>  params( <span class="stringliteral">&quot;polynomial&quot;</span>, poly )( <span class="stringliteral">&quot;gridstep&quot;</span>, h );</div>
-<div class="line"><span class="lineno">  200</span>  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -<a class="code hl_class" href="classB.html">B</a> )( <span class="stringliteral">&quot;maxAABB&quot;</span>, <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">  200</span>  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -B )( <span class="stringliteral">&quot;maxAABB&quot;</span>, B );</div>
 <div class="line"><span class="lineno">  201</span>  params( <span class="stringliteral">&quot;offset&quot;</span>, 3.0 );</div>
 <div class="line"><span class="lineno">  202</span>  <span class="keyword">auto</span> shape       = SH::makeImplicitShape3D( params );</div>
 <div class="line"><span class="lineno">  203</span>  <span class="keyword">auto</span> <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>           = SH::getKSpace( params );</div>
@@ -349,7 +349,6 @@ Functions</h2></td></tr>
 <div class="line"><span class="lineno">  345</span>                          SH::Color::Black, SH::Color(128, 0,128 ) );</div>
 <div class="line"><span class="lineno">  347</span>  <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  348</span>}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1ShortcutsGeometry_html"><div class="ttname"><a href="classDGtal_1_1ShortcutsGeometry.html">DGtal::ShortcutsGeometry</a></div><div class="ttdoc">Aim: This class is used to simplify shape and surface creation. With it, you can create new shapes an...</div><div class="ttdef"><b>Definition</b> <a href="ShortcutsGeometry_8h_source.html#l00082">ShortcutsGeometry.h:83</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Shortcuts_html"><div class="ttname"><a href="classDGtal_1_1Shortcuts.html">DGtal::Shortcuts</a></div><div class="ttdoc">Aim: This class is used to simplify shape and surface creation. With it, you can create new shapes an...</div><div class="ttdef"><b>Definition</b> <a href="Shortcuts_8h_source.html#l00101">Shortcuts.h:102</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Trace_html_a7fc3d7aa5e75357287452e5689e03efa"><div class="ttname"><a href="classDGtal_1_1Trace.html#a7fc3d7aa5e75357287452e5689e03efa">DGtal::Trace::error</a></div><div class="ttdeci">std::ostream &amp; error()</div></div>
@@ -476,7 +475,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_d28a4824dc47e487b107a5db32ef43c4.html">examples</a></li><li class="navelem"><a class="el" href="dir_bbc6006c4fa8019b84b7adc573485eac.html">geometry</a></li><li class="navelem"><a class="el" href="dir_689ab43df5a8bbd3cf22c0464a261c93.html">meshes</a></li><li class="navelem"><a class="el" href="digpoly-curvature-measures-cnc-XY-3d_8cpp.html">digpoly-curvature-measures-cnc-XY-3d.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:40 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:11 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

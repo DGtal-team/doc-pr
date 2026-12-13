@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -597,14 +597,14 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00502" name="l00502"></a><span class="lineno">  502</span>  <span class="keyword">typedef</span> <a class="code hl_typedef" href="namespaceDGtal.html#a45f076335dc184c6b7267b006362f5aa">int64_t</a>     <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a>;</div>
 <div class="line"><a id="l00503" name="l00503"></a><span class="lineno">  503</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a352b7160bf722e2f0bcbee5d0bad6ef3">beginBlock</a>( <span class="stringliteral">&quot;Test LLL-reduction on matrices.&quot;</span> );</div>
 <div class="line"><a id="l00504" name="l00504"></a><span class="lineno">  504</span>  {</div>
-<div class="line"><a id="l00505" name="l00505"></a><span class="lineno">  505</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; <a class="code hl_class" href="classB.html">B</a> = {</div>
+<div class="line"><a id="l00505" name="l00505"></a><span class="lineno">  505</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; B = {</div>
 <div class="line"><a id="l00506" name="l00506"></a><span class="lineno">  506</span>      {73,-127,63},</div>
 <div class="line"><a id="l00507" name="l00507"></a><span class="lineno">  507</span>      {99,-12,-14},</div>
 <div class="line"><a id="l00508" name="l00508"></a><span class="lineno">  508</span>      {17,-26,14}</div>
 <div class="line"><a id="l00509" name="l00509"></a><span class="lineno">  509</span>    };</div>
-<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.75 );</div>
-<div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.99 );</div>
-<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a></div>
+<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.75 );</div>
+<div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.99 );</div>
+<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; B</div>
 <div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.75\n&quot;</span> &lt;&lt; L1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
 <div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.99\n&quot;</span> &lt;&lt; L2 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span> </div>
@@ -616,14 +616,14 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;(&quot;</span> &lt;&lt; nbok &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; nb &lt;&lt; <span class="stringliteral">&quot;) &quot;</span> &lt;&lt; (nbok == nb ? <span class="stringliteral">&quot;PASSED\n&quot;</span> : <span class="stringliteral">&quot;ERROR\n&quot;</span>);</div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span>  }</div>
 <div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span>  {</div>
-<div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; <a class="code hl_class" href="classB.html">B</a> = {</div>
+<div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; B = {</div>
 <div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>      {118, 113,  90,  78},</div>
 <div class="line"><a id="l00526" name="l00526"></a><span class="lineno">  526</span>      {187, 229,  12, 109},</div>
 <div class="line"><a id="l00527" name="l00527"></a><span class="lineno">  527</span>      { 26, 163, 223,  21}</div>
 <div class="line"><a id="l00528" name="l00528"></a><span class="lineno">  528</span>    };</div>
-<div class="line"><a id="l00529" name="l00529"></a><span class="lineno">  529</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.75 );</div>
-<div class="line"><a id="l00530" name="l00530"></a><span class="lineno">  530</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.99 );</div>
-<div class="line"><a id="l00531" name="l00531"></a><span class="lineno">  531</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a></div>
+<div class="line"><a id="l00529" name="l00529"></a><span class="lineno">  529</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.75 );</div>
+<div class="line"><a id="l00530" name="l00530"></a><span class="lineno">  530</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.99 );</div>
+<div class="line"><a id="l00531" name="l00531"></a><span class="lineno">  531</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; B</div>
 <div class="line"><a id="l00532" name="l00532"></a><span class="lineno">  532</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.75\n&quot;</span> &lt;&lt; L1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
 <div class="line"><a id="l00533" name="l00533"></a><span class="lineno">  533</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.99\n&quot;</span> &lt;&lt; L2 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a id="l00534" name="l00534"></a><span class="lineno">  534</span> </div>
@@ -644,16 +644,16 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;(&quot;</span> &lt;&lt; nbok &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; nb &lt;&lt; <span class="stringliteral">&quot;) &quot;</span> &lt;&lt; (nbok == nb ? <span class="stringliteral">&quot;PASSED\n&quot;</span> : <span class="stringliteral">&quot;ERROR\n&quot;</span>);</div>
 <div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>  }</div>
 <div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>  {</div>
-<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; <a class="code hl_class" href="classB.html">B</a> = {</div>
+<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; B = {</div>
 <div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>      {16,16,11,13,31,25,21, 9},</div>
 <div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>      {31, 3, 2,18,11,31,30, 2},</div>
 <div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>      { 4,25,11,18, 8,20,13,10},</div>
 <div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>      {16,21, 9, 2,10,23, 7,27},</div>
 <div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>      {28,12,26, 1, 2,18, 4,19}</div>
 <div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>    };</div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.75 );</div>
-<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.99 );</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a></div>
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>    <span class="keyword">auto</span> L1 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.75 );</div>
+<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.99 );</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; B</div>
 <div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.75\n&quot;</span> &lt;&lt; L1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
 <div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.99\n&quot;</span> &lt;&lt; L2 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span> </div>
@@ -679,7 +679,7 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>  }</div>
 <div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>  {</div>
 <div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>    <span class="comment">// when the matrix is unimodular, outputs canonic vectors.</span></div>
-<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; <a class="code hl_class" href="classB.html">B</a> = {</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>    std::vector&lt; std::vector&lt; Integer &gt; &gt; B = {</div>
 <div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>      {   -3,   10,   47,   61,  -53, -126,  713,  601,-1476, 1569},</div>
 <div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>      {    2,   -7,  -33,  -43,   37,   89, -502, -425, 1047,-1103},</div>
 <div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>      {   -3,   11,   53,   69,  -59, -142,  800,  677,-1663, 1764},</div>
@@ -691,11 +691,11 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>      {    2,  -10,  -44,  -65,   42,  137, -699, -659, 1713,-1489},</div>
 <div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>      {    1,   -5,  -23,  -27,   33,   64, -405, -315,  784, -868}</div>
 <div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>    };</div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( <a class="code hl_class" href="classB.html">B</a>, 0.99 );</div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>    <span class="keyword">auto</span> L2 = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aad4913367298c2c3cb0d08057142af01">DGtal::functions::computeLLLBasis</a>( B, 0.99 );</div>
 <div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>    <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> d, d2;</div>
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>    <a class="code hl_function" href="namespaceDGtal_1_1functions.html#ad54876a0a2fddc6d6ff16e3d16a1573a">DGtal::functions::getDeterminantBareiss</a>( d,  <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>    <a class="code hl_function" href="namespaceDGtal_1_1functions.html#ad54876a0a2fddc6d6ff16e3d16a1573a">DGtal::functions::getDeterminantBareiss</a>( d,  B );</div>
 <div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>    <a class="code hl_function" href="namespaceDGtal_1_1functions.html#ad54876a0a2fddc6d6ff16e3d16a1573a">DGtal::functions::getDeterminantBareiss</a>( d2, L2 );</div>
-<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a></div>
+<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Init base: \n&quot;</span> &lt;&lt; B</div>
 <div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>              &lt;&lt; <span class="stringliteral">&quot;\nLLL base: delta=0.99\n&quot;</span> &lt;&lt; L2 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span></div>
 <div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>              &lt;&lt; <span class="stringliteral">&quot;det(B)=&quot;</span> &lt;&lt; d &lt;&lt; <span class="stringliteral">&quot; det(L)=&quot;</span> &lt;&lt; d2 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>    nbok += d  == 1 ? 1 : 0;</div>
@@ -705,7 +705,7 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;(&quot;</span> &lt;&lt; nbok &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; nb &lt;&lt; <span class="stringliteral">&quot;) &quot;</span></div>
 <div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>              &lt;&lt; <span class="stringliteral">&quot;When input matrix is unimodular, output matrix L is unimodular: &quot;</span></div>
 <div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>              &lt;&lt; (nbok == nb ? <span class="stringliteral">&quot;PASSED\n&quot;</span> : <span class="stringliteral">&quot;ERROR\n&quot;</span>);</div>
-<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>    <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_class" href="classB.html">B</a>.size(); i++ )</div>
+<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>    <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; B.size(); i++ )</div>
 <div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>      {</div>
 <div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>        nbok += <a class="code hl_function" href="namespaceDGtal_1_1functions.html#aefc16f92a029ae72b37d1ab3edba87ae">DGtal::functions::normL1</a>( L2[ i ] ) == 1 ? 1 : 0;</div>
 <div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>        nb++;</div>
@@ -714,8 +714,8 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>              &lt;&lt; <span class="stringliteral">&quot;The output matrix is then canonic: &quot;</span></div>
 <div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>              &lt;&lt; (nbok == nb ? <span class="stringliteral">&quot;PASSED\n&quot;</span> : <span class="stringliteral">&quot;ERROR\n&quot;</span>);</div>
 <div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>    <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a352b7160bf722e2f0bcbee5d0bad6ef3">beginBlock</a>( <span class="stringliteral">&quot;Shorten B&quot;</span> );</div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    <span class="keyword">auto</span> nbs = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a6d0dcd27a6ff2d2d7a7861958d7ae635">functions::shortenBasis</a>( <a class="code hl_class" href="classB.html">B</a> );</div>
-<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Shorten base: \n&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a> &lt;&lt; <span class="stringliteral">&quot;#nb shortening=&quot;</span> &lt;&lt; nbs &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    <span class="keyword">auto</span> nbs = <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a6d0dcd27a6ff2d2d7a7861958d7ae635">functions::shortenBasis</a>( B );</div>
+<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Shorten base: \n&quot;</span> &lt;&lt; B &lt;&lt; <span class="stringliteral">&quot;#nb shortening=&quot;</span> &lt;&lt; nbs &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>    <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#afa3a2874289734884107b1ce68ccb93d">endBlock</a>();</div>
 <div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span>  }</div>
 <div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#afa3a2874289734884107b1ce68ccb93d">endBlock</a>();</div>
@@ -827,7 +827,6 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="line"><a id="l00729" name="l00729"></a><span class="lineno">  729</span>}</div>
 </div>
 <div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span><span class="comment">//                                                                           //</span></div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1PointVector_html"><div class="ttname"><a href="classDGtal_1_1PointVector.html">DGtal::PointVector</a></div><div class="ttdoc">Aim: Implements basic operations that will be used in Point and Vector classes.</div><div class="ttdef"><b>Definition</b> <a href="PointVector_8h_source.html#l00592">PointVector.h:593</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html">DGtal::SimpleMatrix</a></div><div class="ttdoc">Aim: implements basic MxN Matrix services (M,N&gt;=1).</div><div class="ttdef"><b>Definition</b> <a href="SimpleMatrix_8h_source.html#l00075">SimpleMatrix.h:76</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html_a2c6b2757c60665a9f4f0e76d90bd47cb"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html#a2c6b2757c60665a9f4f0e76d90bd47cb">DGtal::SimpleMatrix::determinant</a></div><div class="ttdeci">Component determinant() const</div></div>
@@ -855,7 +854,7 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
 <div class="ttc" id="anamespaceDGtal_html_a45f076335dc184c6b7267b006362f5aa"><div class="ttname"><a href="namespaceDGtal.html#a45f076335dc184c6b7267b006362f5aa">DGtal::int64_t</a></div><div class="ttdeci">std::int64_t int64_t</div><div class="ttdoc">signed 94-bit integer.</div><div class="ttdef"><b>Definition</b> <a href="BasicTypes_8h_source.html#l00073">BasicTypes.h:73</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html_a66aca9ad97cfa71ddd5b1333a392d50d"><div class="ttname"><a href="http://dgtal.org/doc/tools/nightly/namespaceDGtal.html#a66aca9ad97cfa71ddd5b1333a392d50d">DGtal::operator&lt;&lt;</a></div><div class="ttdeci">std::ostream &amp; operator&lt;&lt;(std::ostream &amp;out, const ATu0v1&lt; TKSpace, TLinearAlgebra &gt; &amp;object)</div></div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html_a8fc7012708b0416880a5c8b12dfdf9dd"><div class="ttname"><a href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a></div><div class="ttdeci">Trace trace</div></div>
 <div class="ttc" id="anamespaceDGtal_html_ab1ab4623f30a6a2f84f80936b4b24e6f"><div class="ttname"><a href="namespaceDGtal.html#ab1ab4623f30a6a2f84f80936b4b24e6f">DGtal::BigInteger</a></div><div class="ttdeci">boost::multiprecision::number&lt; boost::multiprecision::cpp_int_backend&lt;&gt;, boost::multiprecision::et_off &gt; BigInteger</div><div class="ttdef"><b>Definition</b> <a href="BasicTypes_8h_source.html#l00075">BasicTypes.h:75</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html_abb201440d2d4b97d7078c6716a8d6f49acda522d4353b166cc2dee84673307b4e"><div class="ttname"><a href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49acda522d4353b166cc2dee84673307b4e">DGtal::ProbingMode::R1</a></div><div class="ttdeci">@ R1</div></div>
@@ -887,7 +886,7 @@ $(document).ready(function(){initNavTree('testSimpleMatrix_8cpp_source.html','')
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_89a953e969bebe1af0bcb31d1e92bf3f.html">math</a></li><li class="navelem"><a class="el" href="dir_0e3f9316c17290bbc80e48a0911ddff5.html">linalg</a></li><li class="navelem"><a class="el" href="testSimpleMatrix_8cpp.html">testSimpleMatrix.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:38 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:09 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

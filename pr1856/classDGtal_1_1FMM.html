@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -245,7 +245,7 @@ Private Attributes</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TImage, typename TSet, typename TPointPredicate, typename TPointFunctor = L2FirstOrderLocalDistance&lt;TImage,TSet&gt;&gt;<br />
 class DGtal::FMM&lt; TImage, TSet, TPointPredicate, TPointFunctor &gt;</div><p>Aim: Fast Marching Method (<a class="el" href="classDGtal_1_1FMM.html" title="Aim: Fast Marching Method (FMM) for nd distance transforms.">FMM</a>) for nd distance transforms. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1FMM.html" title="Aim: Fast Marching Method (FMM) for nd distance transforms.">FMM</a>' </p>
-<p>In this approach, a signed distance function is computed at each digital point by marching out from an initial set of points, for which the values of the signed distance are known. This set is an initialization of the so-called <em>accepted</em> <em>point</em> <em>set</em>. Each digital point adjacent to one of the accepted points is put into the so-called <em>candidate</em> <em>point</em> <em>set</em>. <a class="el" href="structA.html">A</a> tentative value is computed for its signed distance, using only the values of the accepted points lying in its neighborhood. This task is delegated to an instance of a point functor, which is defined as <a class="el" href="classDGtal_1_1L2FirstOrderLocalDistance.html" title="Aim: Class for the computation of the Euclidean distance at some point p, from the available distance...">L2FirstOrderLocalDistance</a> by default. However, you are free to use <a class="el" href="classDGtal_1_1L2SecondOrderLocalDistance.html" title="Aim: Class for the computation of the Euclidean distance at some point p, from the available distance...">L2SecondOrderLocalDistance</a>, which provides more accurate distance values, <a class="el" href="classDGtal_1_1L1LocalDistance.html" title="Aim: Class for the computation of the L1-distance at some point p, from the available distance values...">L1LocalDistance</a> and <a class="el" href="classDGtal_1_1LInfLocalDistance.html" title="Aim: Class for the computation of the LInf-distance at some point p, from the available distance valu...">LInfLocalDistance</a> for other norms.</p>
+<p>In this approach, a signed distance function is computed at each digital point by marching out from an initial set of points, for which the values of the signed distance are known. This set is an initialization of the so-called <em>accepted</em> <em>point</em> <em>set</em>. Each digital point adjacent to one of the accepted points is put into the so-called <em>candidate</em> <em>point</em> <em>set</em>. A tentative value is computed for its signed distance, using only the values of the accepted points lying in its neighborhood. This task is delegated to an instance of a point functor, which is defined as <a class="el" href="classDGtal_1_1L2FirstOrderLocalDistance.html" title="Aim: Class for the computation of the Euclidean distance at some point p, from the available distance...">L2FirstOrderLocalDistance</a> by default. However, you are free to use <a class="el" href="classDGtal_1_1L2SecondOrderLocalDistance.html" title="Aim: Class for the computation of the Euclidean distance at some point p, from the available distance...">L2SecondOrderLocalDistance</a>, which provides more accurate distance values, <a class="el" href="classDGtal_1_1L1LocalDistance.html" title="Aim: Class for the computation of the L1-distance at some point p, from the available distance values...">L1LocalDistance</a> and <a class="el" href="classDGtal_1_1LInfLocalDistance.html" title="Aim: Class for the computation of the LInf-distance at some point p, from the available distance valu...">LInfLocalDistance</a> for other norms.</p>
 <p>Then the point of smallest tentative value is added to the set of accepted points. The tentative values of the candidates adjacent to the newly added point are updated using the distance value of the newly added point. The search of the point of smallest tentative value is accelerated using a STL set of pairs (point, tentative value).</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -1866,7 +1866,7 @@ template&lt;typename TImage , typename TSet , typename TPointPredicate , typenam
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1FMM.html">FMM</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:48 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:20 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

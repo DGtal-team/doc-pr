@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -182,7 +182,7 @@ Disambiguating parameter passing</h2>
 </dd></dl>
 <h2><a class="anchor" id="moduleCloneAndReference_sec22"></a>
 User passing an argument to a Clone parameter</h2>
-<p><a class="el" href="structA.html">A</a> parameter <code>( <a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T</code>, <code>T*</code>, <a class="el" href="classDGtal_1_1CowPtr.html">CowPtr&lt;T&gt;</a>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
+<p>A parameter <code>( <a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T</code>, <code>T*</code>, <a class="el" href="classDGtal_1_1CowPtr.html">CowPtr&lt;T&gt;</a>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Argument type:   </th><th class="markdownTableHeadNone"><code>const</code> <code>T&amp;</code>   </th><th class="markdownTableHeadNone"><code>T*</code>   </th><th class="markdownTableHeadNone"><code>CountedPtr&lt;T&gt;</code>   </th><th class="markdownTableHeadNone"><code>CowPtr&lt;T&gt;</code>   </th><th class="markdownTableHeadNone"><code>T&amp;&amp;</code> (c++11)    </th></tr>
@@ -200,7 +200,7 @@ User passing an argument to a Clone parameter</h2>
 <li><b>Move</b>. The object is moved into the new object. This is generally much faster than copy. This is true for instance for all classical STL containers. You can also write a specific <code>move</code> constructor for your class.</li>
 </ul>
 <p>It is clear that worst case is duplication while sometimes <a class="el" href="classDGtal_1_1Clone.html">Clone</a> is constant time (while guaranteeing object invariance and life-time).</p>
-<dl class="section note"><dt>Note</dt><dd><a class="el" href="structA.html">A</a> conversion to <code>T*</code> means pointer acquisition. Hence the programmer should take care of deletion of the object. Otherwise, deletion is automatic for <code>T</code> or <code>CowPtr&lt;T&gt;</code> member. Furthermore, a conversion to a <code>T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>A conversion to <code>T*</code> means pointer acquisition. Hence the programmer should take care of deletion of the object. Otherwise, deletion is automatic for <code>T</code> or <code>CowPtr&lt;T&gt;</code> member. Furthermore, a conversion to a <code>T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">member type:   </th><th class="markdownTableHeadNone"><code>T</code>   </th><th class="markdownTableHeadNone"><code>T*</code>   </th><th class="markdownTableHeadNone"><code>CowPtr&lt;T&gt;</code>    </th></tr>
@@ -212,40 +212,39 @@ User passing an argument to a Clone parameter</h2>
 <dl class="section note"><dt>Note</dt><dd>When choosing a <code><a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>&lt;T&gt;</code> parameter, the <em>programmer</em> should really consider using a <code><a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a>&lt;T&gt;</code> member to store it, since it is the most versatile and optimizable variant. The only advantage of the two others storing methods (<code>T</code> and <code>T*</code>) is that there is one less indirection.</dd></dl>
 <div class="fragment"><div class="line"><span class="keyword">struct </span>BigFatA { ... };</div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">struct </span><a class="code hl_class" href="classB.html">B</a> {</div>
+<div class="line"><span class="keyword">struct </span>B {</div>
 <div class="line">  <span class="comment">// versatile constructor. Accepts 5 different versions.</span></div>
-<div class="line">  <a class="code hl_class" href="classB.html">B</a>( Clone&lt;BigFatA&gt; a ) : myOwnFat( a ) {}</div>
+<div class="line">  B( Clone&lt;BigFatA&gt; a ) : myOwnFat( a ) {}</div>
 <div class="line">  <span class="keywordtype">void</span> f() { myOwnFat-&gt;do(); }</div>
 <div class="line">  CowPtr&lt;BigFatA&gt; myOwnFat;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">BigFatA a1;</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b1( a1 ); <span class="comment">// cloned</span></div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b2( <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> ) ); <span class="comment">// acquired</span></div>
+<div class="line">B b1( a1 ); <span class="comment">// cloned</span></div>
+<div class="line">B b2( <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> ) ); <span class="comment">// acquired</span></div>
 <div class="line">CountedPtr&lt;BigFatA&gt; counted_ptr = <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the other one&quot;</span> );</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b3( counted_ptr ); <span class="comment">// O(1) since lazy duplication (waiting for a write).</span></div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b4( BigFatA( <span class="stringliteral">&quot;Moving one&quot;</span> ) ); <span class="comment">// this one is created directly in b4 (with c++11).</span></div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
+<div class="line">B b3( counted_ptr ); <span class="comment">// O(1) since lazy duplication (waiting for a write).</span></div>
+<div class="line">B b4( BigFatA( <span class="stringliteral">&quot;Moving one&quot;</span> ) ); <span class="comment">// this one is created directly in b4 (with c++11).</span></div>
 </div><!-- fragment --><p>This version acquires the given argument. Note the use of the address operator <code>operator&amp;</code> and the <code>delete</code> in the destructor.</p>
 <div class="fragment"><div class="line"><span class="keyword">struct </span>BigFatA { ... };</div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">struct </span><a class="code hl_class" href="classB.html">B</a> {</div>
+<div class="line"><span class="keyword">struct </span>B {</div>
 <div class="line">  <span class="comment">// versatile constructor. Accepts 5 different versions.</span></div>
-<div class="line">  <a class="code hl_class" href="classB.html">B</a>( Clone&lt;BigFatA&gt; a ) : myAcquiredFat( &amp;a ) {} <span class="comment">// note the address operator</span></div>
-<div class="line">  <a class="code hl_class" href="classB.html">~B</a>() { <span class="keyword">delete</span> myAcquiredFat; }                 <span class="comment">// required because of pointer acquisition</span></div>
+<div class="line">  B( Clone&lt;BigFatA&gt; a ) : myAcquiredFat( &amp;a ) {} <span class="comment">// note the address operator</span></div>
+<div class="line">  ~B() { <span class="keyword">delete</span> myAcquiredFat; }                 <span class="comment">// required because of pointer acquisition</span></div>
 <div class="line">  <span class="keywordtype">void</span> f() { myOwnFat-&gt;do(); }</div>
 <div class="line">  BigFatA* myAcquiredFat;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">BigFatA a1;</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b1( a1 ); <span class="comment">// cloned</span></div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b2( <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> ) ); <span class="comment">// acquired</span></div>
+<div class="line">B b1( a1 ); <span class="comment">// cloned</span></div>
+<div class="line">B b2( <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> ) ); <span class="comment">// acquired</span></div>
 <div class="line">CountedPtr&lt;BigFatA&gt; counted_ptr = <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the other one&quot;</span> );</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b3( counted_ptr ); <span class="comment">// duplicated</span></div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b4( BigFatA( <span class="stringliteral">&quot;Moving one&quot;</span> ) ); <span class="comment">// this one is created directly in b4 (with c++11).</span></div>
+<div class="line">B b3( counted_ptr ); <span class="comment">// duplicated</span></div>
+<div class="line">B b4( BigFatA( <span class="stringliteral">&quot;Moving one&quot;</span> ) ); <span class="comment">// this one is created directly in b4 (with c++11).</span></div>
 </div><!-- fragment --><h2><a class="anchor" id="moduleCloneAndReference_sec23"></a>
 User passing an argument to an Alias parameter</h2>
-<p><a class="el" href="structA.html">A</a> parameter <code>( <a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T&amp;</code>, <code>T*</code>, <code>CountedPtrOrPtr&lt;T&gt;</code>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
+<p>A parameter <code>( <a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T&amp;</code>, <code>T*</code>, <code>CountedPtrOrPtr&lt;T&gt;</code>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Argument type   </th><th class="markdownTableHeadNone"><code>T&amp;</code>   </th><th class="markdownTableHeadNone"><code>T*</code>   </th><th class="markdownTableHeadNone"><code>CountedPtr&lt;T&gt;</code>   </th><th class="markdownTableHeadNone"><code>CountedPtrOrPtr&lt;T&gt;</code>    </th></tr>
@@ -258,7 +257,7 @@ User passing an argument to an Alias parameter</h2>
 </table>
 <dl class="section note"><dt>Note</dt><dd>When choosing an <code><a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a>&lt;T&gt;</code> parameter, the <em>programmer</em> should really consider using a <code><a class="el" href="classDGtal_1_1CountedPtrOrPtr.html" title="Aim: Smart or simple pointer on T. It can be a smart pointer based on reference counts or a simple po...">CountedPtrOrPtr</a>&lt;T&gt;</code> member to store it, since it is the most secure-able variant. The only advantage of the two others storing methods (<code>T&amp;</code> and <code>T*</code>) is that there is one less boolean test and indirection.</dd>
 <dd>
-<a class="el" href="structA.html">A</a> conversion to a <code>T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
+A conversion to a <code>T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1Alias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">Alias</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">member type:   </th><th class="markdownTableHeadNone"><code>T&amp;</code>   </th><th class="markdownTableHeadNone"><code>T*</code>   </th><th class="markdownTableHeadNone"><code>CountedPtrOrPtr&lt;T&gt;</code>    </th></tr>
@@ -268,24 +267,24 @@ User passing an argument to an Alias parameter</h2>
 <dl class="section user"><dt>Advanced: </dt><dd>As one can see, if the <em>programmer</em> has chosen a <code><a class="el" href="classDGtal_1_1CountedPtrOrPtr.html" title="Aim: Smart or simple pointer on T. It can be a smart pointer based on reference counts or a simple po...">CountedPtrOrPtr</a>&lt;T&gt;</code> for storing the alias, the <em>user</em> can choose between a <b>secure</b> <b>long-term</b> <b>aliasing</b> (with a <code><a class="el" href="classDGtal_1_1CountedPtr.html" title="Aim: Smart pointer based on reference counts.">CountedPtr</a>&lt;T&gt;</code> or <code><a class="el" href="classDGtal_1_1CountedPtrOrPtr.html" title="Aim: Smart or simple pointer on T. It can be a smart pointer based on reference counts or a simple po...">CountedPtrOrPtr</a>&lt;T&gt;</code> argument) or <b>non</b> <b>secure</b> <b>long-term</b> <b>aliasing</b> (with a <code>T&amp;</code> or <code>T*</code> argument).</dd></dl>
 <div class="fragment"><div class="line"><span class="keyword">struct </span>BigFatA { ... };</div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">struct </span><a class="code hl_class" href="classB.html">B</a> {</div>
+<div class="line"><span class="keyword">struct </span>B {</div>
 <div class="line">  <span class="comment">// versatile constructor. Accepts 4 different versions.</span></div>
-<div class="line">  <a class="code hl_class" href="classB.html">B</a>( Alias&lt;BigFatA&gt; a ) : mySharedFat( a ) {}</div>
+<div class="line">  B( Alias&lt;BigFatA&gt; a ) : mySharedFat( a ) {}</div>
 <div class="line">  <span class="keywordtype">void</span> f() { mySharedFat-&gt;do(); }</div>
 <div class="line">  CountedPtrOrPtr&lt;BigFatA&gt; mySharedFat;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">BigFatA a1;</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b1( a1 ); <span class="comment">// aliased (insecure)</span></div>
+<div class="line">B b1( a1 ); <span class="comment">// aliased (insecure)</span></div>
 <div class="line">BigFatA adr = <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> )</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b2( adr ); <span class="comment">// aliased</span></div>
+<div class="line">B b2( adr ); <span class="comment">// aliased</span></div>
 <div class="line">CountedPtr&lt;BigFatA&gt; counted_ptr = new BigFatA( &quot;I am the other one&quot; );</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b3( counted_ptr ); <span class="comment">// secure aliased</span></div>
+<div class="line">B b3( counted_ptr ); <span class="comment">// secure aliased</span></div>
 <div class="line">delete counted_ptr; <span class="comment">// b3 is still fine.</span></div>
 <div class="line">delete adr;</div>
 </div><!-- fragment --><h2><a class="anchor" id="moduleCloneAndReference_sec24"></a>
 User passing an argument to a ConstAlias parameter</h2>
-<p><a class="el" href="structA.html">A</a> parameter <code>( <a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T&amp;</code>, <code>T*</code>, <code>CowPtr&lt;T&gt;</code>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
+<p>A parameter <code>( <a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a>&lt;T&gt; cT )</code> accepts several types of arguments constructed from <code>T</code>. The true behavior of <code><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a></code> depends also on the way the <em>programmer</em> uses the object <code>cT</code> in the function/method. The object <code>cT</code> may be used to initialize 3 different types of object (often a data member): <code>T&amp;</code>, <code>T*</code>, <code>CowPtr&lt;T&gt;</code>. The following table sums up the different conversions <em>Argument</em> toward <em>member</em>.</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Argument   </th><th class="markdownTableHeadNone"><code>const</code> <code>T&amp;</code>   </th><th class="markdownTableHeadNone"><code>const</code> <code>T*</code>   </th><th class="markdownTableHeadNone"><code>CountedPtr&lt;T&gt;</code>   </th><th class="markdownTableHeadNone"><code>CountedPtrOrPtr&lt;T&gt;</code>   </th><th class="markdownTableHeadNone"><code>CountedConstPtrOrConstPtr&lt;T&gt;</code>    </th></tr>
@@ -298,7 +297,7 @@ User passing an argument to a ConstAlias parameter</h2>
 </table>
 <dl class="section note"><dt>Note</dt><dd>When choosing a <code><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a>&lt;T&gt;</code> parameter, the <em>programmer</em> should really consider using a <code><a class="el" href="classDGtal_1_1CountedConstPtrOrConstPtr.html" title="Aim: Smart or simple const pointer on T. It can be a smart pointer based on reference counts or a sim...">CountedConstPtrOrConstPtr</a>&lt;T&gt;</code> member to store it, since it is the most secure-able variant. The only advantage of the two others storing methods (<code>const</code> <code>T&amp;</code> and <code>const</code> <code>T*</code>) is that there is one less boolean test and indirection.</dd>
 <dd>
-<a class="el" href="structA.html">A</a> conversion to a <code>const T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
+A conversion to a <code>const T*</code> requires the use of the address operator (<code>operator&amp;</code>) by the <em>developer</em>. If argument is <code><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a>&lt;T&gt; a</code>, and member name is <code>b</code>:</dd></dl>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">member type:   </th><th class="markdownTableHeadNone"><code>const</code> <code>T&amp;</code>   </th><th class="markdownTableHeadNone"><code>const</code> <code>T*</code>   </th><th class="markdownTableHeadNone"><code>CountedConstPtrOrConstPtr&lt;T&gt;</code>    </th></tr>
@@ -308,19 +307,19 @@ User passing an argument to a ConstAlias parameter</h2>
 <dl class="section user"><dt>Advanced: </dt><dd>As one can see, if the <em>programmer</em> has chosen a <code><a class="el" href="classDGtal_1_1CountedConstPtrOrConstPtr.html" title="Aim: Smart or simple const pointer on T. It can be a smart pointer based on reference counts or a sim...">CountedConstPtrOrConstPtr</a>&lt;T&gt;</code> for storing the const alias, the <em>user</em> can choose between a <b>secure</b> <b>long-term</b> <b>const-aliasing</b> (with a <code><a class="el" href="classDGtal_1_1CountedPtr.html" title="Aim: Smart pointer based on reference counts.">CountedPtr</a>&lt;T&gt;</code> or <code><a class="el" href="classDGtal_1_1CountedPtrOrPtr.html" title="Aim: Smart or simple pointer on T. It can be a smart pointer based on reference counts or a simple po...">CountedPtrOrPtr</a>&lt;T&gt;</code> or <code><a class="el" href="classDGtal_1_1CountedConstPtrOrConstPtr.html" title="Aim: Smart or simple const pointer on T. It can be a smart pointer based on reference counts or a sim...">CountedConstPtrOrConstPtr</a>&lt;T&gt;</code> argument) or <b>non</b> <b>secure</b> <b>long-term</b> <b>const-aliasing</b> (with a <code>T&amp;</code> or <code>T*</code> argument).</dd></dl>
 <div class="fragment"><div class="line"><span class="keyword">struct </span>BigFatA { ... };</div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">struct </span><a class="code hl_class" href="classB.html">B</a> {</div>
+<div class="line"><span class="keyword">struct </span>B {</div>
 <div class="line">  <span class="comment">// versatile constructor. Accepts 5 different versions.</span></div>
-<div class="line">  <a class="code hl_class" href="classB.html">B</a>( ConstAlias&lt;BigFatA&gt; a ) : myConstSharedFat( a ) {}</div>
+<div class="line">  B( ConstAlias&lt;BigFatA&gt; a ) : myConstSharedFat( a ) {}</div>
 <div class="line">  <span class="keywordtype">void</span> f()<span class="keyword"> const </span>{ myConstSharedFat-&gt;do(); } <span class="comment">// const method</span></div>
 <div class="line">  CountedConstPtrOrConstPtr&lt;BigFatA&gt; myConstSharedFat;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line">BigFatA a1;</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b1( a1 ); <span class="comment">// const-aliased (insecure)</span></div>
+<div class="line">B b1( a1 ); <span class="comment">// const-aliased (insecure)</span></div>
 <div class="line">BigFatA adr = <span class="keyword">new</span> BigFatA( <span class="stringliteral">&quot;I am the one &quot;</span> )</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b2( adr ); <span class="comment">// aliased</span></div>
+<div class="line">B b2( adr ); <span class="comment">// aliased</span></div>
 <div class="line">CountedPtr&lt;BigFatA&gt; counted_ptr = new BigFatA( &quot;I am the other one&quot; );</div>
-<div class="line"><a class="code hl_class" href="classB.html">B</a> b3( counted_ptr ); <span class="comment">// secure aliased</span></div>
+<div class="line">B b3( counted_ptr ); <span class="comment">// secure aliased</span></div>
 <div class="line">delete counted_ptr; <span class="comment">// b3 is still fine.</span></div>
 <div class="line">delete adr;</div>
 </div><!-- fragment --> </div></div><!-- contents -->
@@ -330,7 +329,7 @@ User passing an argument to a ConstAlias parameter</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageBase.html">Base package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:42 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:13 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -157,17 +157,17 @@ struct DGtal::concepts::CLinearAlgebraSolver&lt; S, V, M &gt;</div><p>Aim: Descr
 <h1><a class="anchor" id="autotoc_md633"></a>
 Refinement of</h1>
 <ul>
-<li>boost::DefaultConstructible&lt;S&gt;</li>
-<li>CLinearAlgebra&lt;V, M&gt;</li>
+<li>boost::DefaultConstructible&lt; S &gt;</li>
+<li>CLinearAlgebra&lt; V, M &gt;</li>
 </ul>
 <h1><a class="anchor" id="autotoc_md634"></a>
 Associated types</h1>
 <h1><a class="anchor" id="autotoc_md635"></a>
 Notation</h1>
 <ul>
-<li><code>Solver</code> : <a class="el" href="structA.html">A</a> type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CLinearAlgebraSolver.html" title="Aim: Describe a linear solver defined over a linear algebra. Problems are of the form:">CLinearAlgebraSolver</a></li>
-<li><code>Vector</code> : <a class="el" href="structA.html">A</a> type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CVector.html" title="Aim: Represent any static or dynamic sized column vector having sparse or dense representation.">CVector</a></li>
-<li><code>Matrix</code> : <a class="el" href="structA.html">A</a> type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CMatrix.html" title="Aim: Represent any static or dynamic sized matrix having sparse or dense representation.">CMatrix</a></li>
+<li><code>Solver</code> : A type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CLinearAlgebraSolver.html" title="Aim: Describe a linear solver defined over a linear algebra. Problems are of the form:">CLinearAlgebraSolver</a></li>
+<li><code>Vector</code> : A type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CVector.html" title="Aim: Represent any static or dynamic sized column vector having sparse or dense representation.">CVector</a></li>
+<li><code>Matrix</code> : A type that is a model of <a class="el" href="structDGtal_1_1concepts_1_1CMatrix.html" title="Aim: Represent any static or dynamic sized matrix having sparse or dense representation.">CMatrix</a></li>
 <li><code>Info</code> : The type returned by solver.status(), problem solved successfully if true when compared to 0</li>
 <li><em>y</em> : object of type <code>Vector</code>, input of the linear problem</li>
 <li><em>x</em> : object of type <code>Vector</code>, solution of the linear problem</li>
@@ -182,7 +182,7 @@ Valid expressions and semantics</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Name   </th><th class="markdownTableHeadNone">Expression   </th><th class="markdownTableHeadNone">Type requirements   </th><th class="markdownTableHeadNone">Return type   </th><th class="markdownTableHeadNone">Precondition   </th><th class="markdownTableHeadNone">Semantics   </th><th class="markdownTableHeadNone">Post condition   </th><th class="markdownTableHeadNone">Complexity    </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Problem factorization / matrix input   </td><td class="markdownTableBodyNone">solver.compute(<em>a</em>)   </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">return *this.   </td><td class="markdownTableBodyNone"></td></tr>
+<td class="markdownTableBodyNone">Problem factorization / matrix input   </td><td class="markdownTableBodyNone">solver.compute(<em>a</em>)   </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">return *this   </td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Problem resolution / vector input   </td><td class="markdownTableBodyNone">x = solver.solve(<em>y</em>)   </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"><code>Vector</code>   </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td></tr>
 <tr class="markdownTableRowOdd">
@@ -196,7 +196,7 @@ Models</h1>
 Notes</h1>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">S</td><td>the type that should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CLinearAlgebraSolver.html" title="Aim: Describe a linear solver defined over a linear algebra. Problems are of the form:">CLinearAlgebraSolver</a>. </td></tr>
+    <tr><td class="paramname">S</td><td>the type that should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CLinearAlgebraSolver.html" title="Aim: Describe a linear solver defined over a linear algebra. Problems are of the form:">CLinearAlgebraSolver</a> </td></tr>
     <tr><td class="paramname">V</td><td>the type that should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CVector.html" title="Aim: Represent any static or dynamic sized column vector having sparse or dense representation.">CVector</a> </td></tr>
     <tr><td class="paramname">M</td><td>the type that should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CMatrix.html" title="Aim: Represent any static or dynamic sized matrix having sparse or dense representation.">CMatrix</a> </td></tr>
   </table>
@@ -501,7 +501,7 @@ template&lt;typename S , typename V , typename M &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="namespaceDGtal_1_1concepts.html">concepts</a></li><li class="navelem"><a class="el" href="structDGtal_1_1concepts_1_1CLinearAlgebraSolver.html">CLinearAlgebraSolver</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:54 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:26 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

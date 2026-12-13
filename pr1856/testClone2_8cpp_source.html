@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -557,16 +557,16 @@ $(document).ready(function(){initNavTree('testClone2_8cpp_source.html',''); init
 <div class="line"><a id="l00426" name="l00426"></a><span class="lineno"><a class="line" href="testClone2_8cpp.html#acaddbd339d7321b6e82846cb93f8a135">  426</a></span><a class="code hl_function" href="testClone2_8cpp.html#acaddbd339d7321b6e82846cb93f8a135">computeTriangles</a>( <span class="keywordtype">int</span> size )</div>
 <div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>{</div>
 <div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>  <span class="keywordtype">double</span> total = 0.0;</div>
-<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>( 0, 0 );</div>
+<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> A( 0, 0 );</div>
 <div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>  <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> yb = 0; yb &lt; size; ++yb )</div>
 <div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>    <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> xb = 0; xb &lt; size; ++xb )</div>
 <div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>      {</div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>        <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="classB.html">B</a>( xb, yb );</div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>        <a class="code hl_class" href="classMyPointD.html">Point</a> B( xb, yb );</div>
 <div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>        <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> yc = 0; yc &lt; size; ++yc )</div>
 <div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>          <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> xc = 0; xc &lt; size; ++xc )</div>
 <div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>            {</div>
 <div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>              <a class="code hl_class" href="classMyPointD.html">Point</a> C( xc, yc );</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>              <a class="code hl_struct" href="structDGtal_1_1HalfEdgeDataStructure_1_1Triangle.html">Triangle</a> T( <a class="code hl_class" href="structA.html">A</a>, <a class="code hl_class" href="classB.html">B</a>, C );</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>              <a class="code hl_struct" href="structDGtal_1_1HalfEdgeDataStructure_1_1Triangle.html">Triangle</a> T( A, B, C );</div>
 <div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>              total += T.perimeter();</div>
 <div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>            }</div>
 <div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>      }</div>
@@ -580,16 +580,16 @@ $(document).ready(function(){initNavTree('testClone2_8cpp_source.html',''); init
 <div class="line"><a id="l00447" name="l00447"></a><span class="lineno"><a class="line" href="testClone2_8cpp.html#ae218b9522cb184b3d07bf9a1f5cd4f28">  447</a></span><a class="code hl_function" href="testClone2_8cpp.html#ae218b9522cb184b3d07bf9a1f5cd4f28">computeTrianglesByCowPtr</a>( <span class="keywordtype">int</span> size )</div>
 <div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>{</div>
 <div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>  <span class="keywordtype">double</span> total = 0.0;</div>
-<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>  <a class="code hl_class" href="classDGtal_1_1CowPtr.html">CowPtr&lt;Point&gt;</a> <a class="code hl_class" href="structA.html">A</a>( <span class="keyword">new</span> <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( 0, 0 ) );</div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>  <a class="code hl_class" href="classDGtal_1_1CowPtr.html">CowPtr&lt;Point&gt;</a> A( <span class="keyword">new</span> <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( 0, 0 ) );</div>
 <div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>  <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> yb = 0; yb &lt; size; ++yb )</div>
 <div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>    <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> xb = 0; xb &lt; size; ++xb )</div>
 <div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>      {</div>
-<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>        <a class="code hl_class" href="classDGtal_1_1CowPtr.html">CowPtr&lt;Point&gt;</a> <a class="code hl_class" href="classB.html">B</a>( <span class="keyword">new</span> <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( xb, yb ) );</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>        <a class="code hl_class" href="classDGtal_1_1CowPtr.html">CowPtr&lt;Point&gt;</a> B( <span class="keyword">new</span> <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( xb, yb ) );</div>
 <div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>        <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> yc = 0; yc &lt; size; ++yc )</div>
 <div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>          <span class="keywordflow">for</span> ( <span class="keywordtype">int</span> xc = 0; xc &lt; size; ++xc )</div>
 <div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>            {</div>
 <div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>              <a class="code hl_class" href="classDGtal_1_1CowPtr.html">CowPtr&lt;Point&gt;</a> C( <span class="keyword">new</span> <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( xc, yc ) );</div>
-<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>              <a class="code hl_struct" href="structDGtal_1_1HalfEdgeDataStructure_1_1Triangle.html">Triangle</a> T( <a class="code hl_class" href="structA.html">A</a>, <a class="code hl_class" href="classB.html">B</a>, C );</div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>              <a class="code hl_struct" href="structDGtal_1_1HalfEdgeDataStructure_1_1Triangle.html">Triangle</a> T( A, B, C );</div>
 <div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>              total += T.perimeter();</div>
 <div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>            }</div>
 <div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>      }</div>
@@ -1060,7 +1060,6 @@ $(document).ready(function(){initNavTree('testClone2_8cpp_source.html',''); init
 <div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>  <span class="keywordflow">return</span> ok ? 0 : 1;</div>
 <div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>}</div>
 </div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Alias_html"><div class="ttname"><a href="classDGtal_1_1Alias.html">DGtal::Alias</a></div><div class="ttdoc">Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...</div><div class="ttdef"><b>Definition</b> <a href="Alias_8h_source.html#l00182">Alias.h:183</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Clone_html"><div class="ttname"><a href="classDGtal_1_1Clone.html">DGtal::Clone</a></div><div class="ttdoc">Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...</div><div class="ttdef"><b>Definition</b> <a href="Clone_8h_source.html#l00265">Clone.h:266</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1ConstAlias_html"><div class="ttname"><a href="classDGtal_1_1ConstAlias.html">DGtal::ConstAlias</a></div><div class="ttdoc">Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...</div><div class="ttdef"><b>Definition</b> <a href="ConstAlias_8h_source.html#l00186">ConstAlias.h:187</a></div></div>
@@ -1107,7 +1106,6 @@ $(document).ready(function(){initNavTree('testClone2_8cpp_source.html',''); init
 <div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
 <div class="ttc" id="anamespaceDGtal_html_a8fc7012708b0416880a5c8b12dfdf9dd"><div class="ttname"><a href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a></div><div class="ttdeci">Trace trace</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="astructAliasToConstRefMember_html"><div class="ttname"><a href="structAliasToConstRefMember.html">AliasToConstRefMember</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00282">testClone2.cpp:282</a></div></div>
 <div class="ttc" id="astructAliasToConstRefMember_html_a312277b32501d54ff46ad0f694fb61d5"><div class="ttname"><a href="structAliasToConstRefMember.html#a312277b32501d54ff46ad0f694fb61d5">AliasToConstRefMember::value</a></div><div class="ttdeci">int value() const</div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00284">testClone2.cpp:284</a></div></div>
 <div class="ttc" id="astructAliasToConstRefMember_html_a9ea9c58adc813337b36b2ebadb51142c"><div class="ttname"><a href="structAliasToConstRefMember.html#a9ea9c58adc813337b36b2ebadb51142c">AliasToConstRefMember::myDummyTbl</a></div><div class="ttdeci">const DummyTbl &amp; myDummyTbl</div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00285">testClone2.cpp:285</a></div></div>
@@ -1212,7 +1210,7 @@ $(document).ready(function(){initNavTree('testClone2_8cpp_source.html',''); init
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_a49f9b051925a4cbbe82ac92a0123656.html">base</a></li><li class="navelem"><a class="el" href="testClone2_8cpp.html">testClone2.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:32 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:03 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

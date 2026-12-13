@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -141,7 +141,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a41d3752288faa56270ba5395ed392f61"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="testLightSternBrocot_8cpp.html#a41d3752288faa56270ba5395ed392f61">testStandardDSLQ0</a> ()</td></tr>
 <tr class="separator:a41d3752288faa56270ba5395ed392f61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26c60fdbc00de8a23ce49a1eb781650a" id="r_a26c60fdbc00de8a23ce49a1eb781650a"><td class="memTemplParams" colspan="2">template&lt;typename DSL &gt; </td></tr>
-<tr class="memitem:a26c60fdbc00de8a23ce49a1eb781650a"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="testLightSternBrocot_8cpp.html#a26c60fdbc00de8a23ce49a1eb781650a">checkSubStandardDSLQ0</a> (const DSL &amp;D, const typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">DSL::Point</a> &amp;<a class="el" href="structA.html">A</a>, const typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">DSL::Point</a> &amp;<a class="el" href="classB.html">B</a>)</td></tr>
+<tr class="memitem:a26c60fdbc00de8a23ce49a1eb781650a"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="testLightSternBrocot_8cpp.html#a26c60fdbc00de8a23ce49a1eb781650a">checkSubStandardDSLQ0</a> (const DSL &amp;D, const typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">DSL::Point</a> &amp;A, const typename <a class="el" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">DSL::Point</a> &amp;B)</td></tr>
 <tr class="separator:a26c60fdbc00de8a23ce49a1eb781650a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a00279bb754d01996326da7552b31221c" id="r_a00279bb754d01996326da7552b31221c"><td class="memTemplParams" colspan="2">template&lt;typename Fraction &gt; </td></tr>
 <tr class="memitem:a00279bb754d01996326da7552b31221c"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="testLightSternBrocot_8cpp.html#a00279bb754d01996326da7552b31221c">testSubStandardDSLQ0</a> ()</td></tr>
@@ -156,7 +156,7 @@ Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This program is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.</p>
-<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR <a class="el" href="structA.html">A</a> PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
+<p>This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.</p>
 <p>You should have received a copy of the GNU General Public License along with this program. If not, see <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>.</p>
 <dl class="section author"><dt>Author</dt><dd>Jacques-Olivier Lachaud (<code><a href="#" onclick="location.href='mai'+'lto:'+'jac'+'qu'+'es-'+'ol'+'ivi'+'er'+'.la'+'ch'+'aud'+'@u'+'niv'+'-s'+'avo'+'ie'+'.fr'; return false;">jacqu<span class="obfuscator">.nosp@m.</span>es-o<span class="obfuscator">.nosp@m.</span>livie<span class="obfuscator">.nosp@m.</span>r.la<span class="obfuscator">.nosp@m.</span>chaud<span class="obfuscator">.nosp@m.</span>@uni<span class="obfuscator">.nosp@m.</span>v-sav<span class="obfuscator">.nosp@m.</span>oie.<span class="obfuscator">.nosp@m.</span>fr</a></code> ) Laboratory of Mathematics (CNRS, UMR 5127), University of Savoie, France</dd></dl>
 <dl class="section date"><dt>Date</dt><dd>2012/03/05</dd></dl>
@@ -205,9 +205,9 @@ template&lt;typename DSL &gt; </div>
 <div class="line"><span class="lineno">  621</span>  <span class="keyword">typedef</span> <span class="keyword">typename</span> DSL::ConstIterator <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a>;</div>
 <div class="line"><span class="lineno">  622</span>  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1ArithmeticalDSSComputer.html">ArithmeticalDSSComputer&lt;ConstIterator, Integer, 4&gt;</a> ADSS;</div>
 <div class="line"><span class="lineno">  623</span> </div>
-<div class="line"><span class="lineno">  624</span>  DSL S = D.reversedSmartDSS( <a class="code hl_class" href="structA.html">A</a>, <a class="code hl_class" href="classB.html">B</a> );</div>
-<div class="line"><span class="lineno">  625</span>  <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = D.<a class="code hl_function" href="classDGtal_1_1ArithmeticalDSSComputer.html#ae348de684636eec784457e9bd44ad32b">begin</a>( <a class="code hl_class" href="structA.html">A</a> );</div>
-<div class="line"><span class="lineno">  626</span>  <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it_end = D.end( <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line"><span class="lineno">  624</span>  DSL S = D.reversedSmartDSS( A, B );</div>
+<div class="line"><span class="lineno">  625</span>  <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = D.<a class="code hl_function" href="classDGtal_1_1ArithmeticalDSSComputer.html#ae348de684636eec784457e9bd44ad32b">begin</a>( A );</div>
+<div class="line"><span class="lineno">  626</span>  <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it_end = D.end( B );</div>
 <div class="line"><span class="lineno">  627</span>  ADSS dss;</div>
 <div class="line"><span class="lineno">  628</span>  dss.init( it );</div>
 <div class="line"><span class="lineno">  629</span>  <span class="keywordflow">while</span> ( ( dss.end() != it_end )</div>
@@ -221,7 +221,7 @@ template&lt;typename DSL &gt; </div>
 <div class="line"><span class="lineno">  637</span>                   &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  638</span>      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;D = &quot;</span> &lt;&lt; D <span class="comment">// &lt;&lt; &quot; U1=&quot; &lt;&lt; U1 &lt;&lt; &quot; U2=&quot; &lt;&lt; U2</span></div>
 <div class="line"><span class="lineno">  639</span>                   &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; D.pattern().rE() &lt;&lt; endl;</div>
-<div class="line"><span class="lineno">  640</span>      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;S(&quot;</span> &lt;&lt; <a class="code hl_class" href="structA.html">A</a> &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; <a class="code hl_class" href="classB.html">B</a> &lt;&lt; <span class="stringliteral">&quot;) = &quot;</span></div>
+<div class="line"><span class="lineno">  640</span>      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;S(&quot;</span> &lt;&lt; A &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; B &lt;&lt; <span class="stringliteral">&quot;) = &quot;</span></div>
 <div class="line"><span class="lineno">  641</span>                   &lt;&lt; S &lt;&lt; <span class="stringliteral">&quot; &quot;</span> &lt;&lt; S.pattern() &lt;&lt; endl;</div>
 <div class="line"><span class="lineno">  642</span>      <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;ArithDSS = &quot;</span> &lt;&lt; dss &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  643</span>    }</div>
@@ -232,14 +232,12 @@ template&lt;typename DSL &gt; </div>
 <div class="line"><span class="lineno">  648</span>  <span class="comment">// std::cerr &lt;&lt; std::endl;</span></div>
 <div class="line"><span class="lineno">  649</span>  <span class="keywordflow">return</span> ok;</div>
 <div class="line"><span class="lineno">  650</span>}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1ArithmeticalDSSComputer_html"><div class="ttname"><a href="classDGtal_1_1ArithmeticalDSSComputer.html">DGtal::ArithmeticalDSSComputer</a></div><div class="ttdoc">Aim: This class is a wrapper around ArithmeticalDSS that is devoted to the dynamic recognition of dig...</div><div class="ttdef"><b>Definition</b> <a href="ArithmeticalDSSComputer_8h_source.html#l00086">ArithmeticalDSSComputer.h:87</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1ArithmeticalDSSComputer_html_ae348de684636eec784457e9bd44ad32b"><div class="ttname"><a href="classDGtal_1_1ArithmeticalDSSComputer.html#ae348de684636eec784457e9bd44ad32b">DGtal::ArithmeticalDSSComputer::begin</a></div><div class="ttdeci">ConstIterator begin() const</div></div>
 <div class="ttc" id="aclassDGtal_1_1Trace_html_a9b36f5ab76b1945c8156cb4dba780bfb"><div class="ttname"><a href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">DGtal::Trace::info</a></div><div class="ttdeci">std::ostream &amp; info()</div></div>
 <div class="ttc" id="aexamplePlaneProbingParallelepipedEstimator_8cpp_html_ad31c3eca44cf6770809bc47f2b456212"><div class="ttname"><a href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a></div><div class="ttdeci">Point::Coordinate Integer</div><div class="ttdef"><b>Definition</b> <a href="examplePlaneProbingParallelepipedEstimator_8cpp_source.html#l00044">examplePlaneProbingParallelepipedEstimator.cpp:44</a></div></div>
 <div class="ttc" id="agreedy-plane-segmentation-ex2_8cpp_html_a6d06fad433cff067dfcbbbf16d6e2dbf"><div class="ttname"><a href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a></div><div class="ttdeci">MyDigitalSurface::ConstIterator ConstIterator</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00090">greedy-plane-segmentation-ex2.cpp:90</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html_a8fc7012708b0416880a5c8b12dfdf9dd"><div class="ttname"><a href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a></div><div class="ttdeci">Trace trace</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="classDGtal_1_1ArithmeticalDSSComputer.html#ae348de684636eec784457e9bd44ad32b">DGtal::ArithmeticalDSSComputer&lt; TIterator, TInteger, adjacency &gt;::begin()</a>, <a class="el" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">DGtal::Trace::info()</a>, and <a class="el" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a>.</p>
 
@@ -379,11 +377,11 @@ template&lt;typename SB &gt; </div>
 <div class="line"><span class="lineno">  748</span>  DSL D(1077,1495,6081);</div>
 <div class="line"><span class="lineno">  749</span> </div>
 <div class="line"><span class="lineno">  750</span>  <span class="comment">// Definition du sous-segment [AB] et calcul des caractéristiques</span></div>
-<div class="line"><span class="lineno">  751</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>(3,-3);</div>
-<div class="line"><span class="lineno">  752</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="classB.html">B</a>(4,-2);</div>
-<div class="line"><span class="lineno">  753</span>  ASSERT( D( <a class="code hl_class" href="structA.html">A</a> ) &amp;&amp; <span class="stringliteral">&quot;Point A belongs to D.&quot;</span> );</div>
-<div class="line"><span class="lineno">  754</span>  ASSERT( D( <a class="code hl_class" href="classB.html">B</a> ) &amp;&amp; <span class="stringliteral">&quot;Point A belongs to D.&quot;</span> );</div>
-<div class="line"><span class="lineno">  755</span>  DSL D1 = D.reversedSmartDSS(<a class="code hl_class" href="structA.html">A</a>,<a class="code hl_class" href="classB.html">B</a>); <span class="comment">// may raise an assert.</span></div>
+<div class="line"><span class="lineno">  751</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> A(3,-3);</div>
+<div class="line"><span class="lineno">  752</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> B(4,-2);</div>
+<div class="line"><span class="lineno">  753</span>  ASSERT( D( A ) &amp;&amp; <span class="stringliteral">&quot;Point A belongs to D.&quot;</span> );</div>
+<div class="line"><span class="lineno">  754</span>  ASSERT( D( B ) &amp;&amp; <span class="stringliteral">&quot;Point A belongs to D.&quot;</span> );</div>
+<div class="line"><span class="lineno">  755</span>  DSL D1 = D.reversedSmartDSS(A,B); <span class="comment">// may raise an assert.</span></div>
 <div class="line"><span class="lineno">  756</span>  std::cerr &lt;&lt; D1 &lt;&lt; std::endl;</div>
 <div class="line"><span class="lineno">  757</span>  <span class="keywordflow">return</span> D1.slope() == Fraction( 1, 1 );</div>
 <div class="line"><span class="lineno">  758</span>}</div>
@@ -1123,9 +1121,9 @@ template&lt;typename Fraction &gt; </div>
 <div class="line"><span class="lineno">  676</span>                {</div>
 <div class="line"><span class="lineno">  677</span>                  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> x1 = rand() % 1000;</div>
 <div class="line"><span class="lineno">  678</span>                  <a class="code hl_typedef" href="examplePlaneProbingParallelepipedEstimator_8cpp.html#ad31c3eca44cf6770809bc47f2b456212">Integer</a> x2 = x1 + 1 + ( rand() % 1000 );</div>
-<div class="line"><span class="lineno">  679</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a> = D.lowestY( x1 );</div>
-<div class="line"><span class="lineno">  680</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="classB.html">B</a> = D.lowestY( x2 );</div>
-<div class="line"><span class="lineno">  681</span>                  ++nb; nbok += checkSubStandardDSLQ0&lt;DSL&gt;( D, <a class="code hl_class" href="structA.html">A</a>, <a class="code hl_class" href="classB.html">B</a> ) ? 1 : 0;</div>
+<div class="line"><span class="lineno">  679</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> A = D.lowestY( x1 );</div>
+<div class="line"><span class="lineno">  680</span>                  <a class="code hl_class" href="classMyPointD.html">Point</a> B = D.lowestY( x2 );</div>
+<div class="line"><span class="lineno">  681</span>                  ++nb; nbok += checkSubStandardDSLQ0&lt;DSL&gt;( D, A, B ) ? 1 : 0;</div>
 <div class="line"><span class="lineno">  682</span>                  <span class="keywordflow">if</span> ( nb != nbok )</div>
 <div class="line"><span class="lineno">  683</span>                    <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;(&quot;</span> &lt;&lt; nbok &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; nb &lt;&lt; <span class="stringliteral">&quot;) correct reversedSmartDSS.&quot;</span></div>
 <div class="line"><span class="lineno">  684</span>                                 &lt;&lt; std::endl;</div>
@@ -1150,7 +1148,7 @@ template&lt;typename Fraction &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_23a5132b2719f1ede5eb4c3c9c25bf7e.html">arithmetic</a></li><li class="navelem"><a class="el" href="testLightSternBrocot_8cpp.html">testLightSternBrocot.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:41 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:12 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

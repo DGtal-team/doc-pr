@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -124,7 +124,7 @@ $(document).ready(function(){initNavTree('moduleSurfaceMesh.html',''); initResiz
 <div class="line"><span class="preprocessor">#include &quot;DGtal/io/readers/SurfaceMeshWriter.h&quot;</span> <span class="comment">// output to OBJ file</span></div>
 </div><!-- fragment --><h1><a class="anchor" id="SurfMesh_sec1"></a>
 Creating a surface mesh</h1>
-<p><a class="el" href="structA.html">A</a> surface mesh (class <a class="el" href="structDGtal_1_1SurfaceMesh.html">SurfaceMesh</a>) is a template class parameterized by the types chosen for 3D points and 3D vectors. <a class="el" href="structA.html">A</a> common choice is <code><a class="el" href="classDGtal_1_1PointVector.html" title="Aim: Implements basic operations that will be used in Point and Vector classes.">PointVector</a>&lt; double, 3 &gt;</code> for both, or equivalently <code><a class="el" href="namespaceDGtal_1_1Z3i.html#a5f087066515ecd33cefd7bd080ef8114">Z3i::RealPoint</a></code> and <code><a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13483060ec716f17bf6d81d">Z3i::RealVector</a></code>. Although the topological part of the class does not impose a 3D embedding, the class <a class="el" href="structDGtal_1_1SurfaceMesh.html" title="Aim: Represents an embedded mesh as faces and a list of vertices. Vertices may be shared among faces ...">SurfaceMesh</a> imposes it since its target is 3D geometry processing. Indeed some geometric operations like computing normals from positions or i/o to OBJ format have meaning only in 3D.</p>
+<p>A surface mesh (class <a class="el" href="structDGtal_1_1SurfaceMesh.html">SurfaceMesh</a>) is a template class parameterized by the types chosen for 3D points and 3D vectors. A common choice is <code><a class="el" href="classDGtal_1_1PointVector.html" title="Aim: Implements basic operations that will be used in Point and Vector classes.">PointVector</a>&lt; double, 3 &gt;</code> for both, or equivalently <code><a class="el" href="namespaceDGtal_1_1Z3i.html#a5f087066515ecd33cefd7bd080ef8114">Z3i::RealPoint</a></code> and <code><a class="el" href="namespaceDGtal_1_1Z3i.html#a5576ca14b13483060ec716f17bf6d81d">Z3i::RealVector</a></code>. Although the topological part of the class does not impose a 3D embedding, the class <a class="el" href="structDGtal_1_1SurfaceMesh.html" title="Aim: Represents an embedded mesh as faces and a list of vertices. Vertices may be shared among faces ...">SurfaceMesh</a> imposes it since its target is 3D geometry processing. Indeed some geometric operations like computing normals from positions or i/o to OBJ format have meaning only in 3D.</p>
 <p>First, write the following typedefs:</p>
 <div class="fragment"><div class="line">  <span class="comment">// The following typedefs are useful</span></div>
 <div class="line">  <span class="keyword">typedef</span> SurfaceMesh&lt; RealPoint, RealVector &gt;       <a class="code hl_typedef" href="dgtalCalculus-bunny_8cpp.html#a0da7de0f9d769404c143f3d032eaa496">SurfMesh</a>;</div>
@@ -360,7 +360,7 @@ Schwarz lantern after flip: a nicer cylinder</div></div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageShapes.html">Shapes package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:44 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:15 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

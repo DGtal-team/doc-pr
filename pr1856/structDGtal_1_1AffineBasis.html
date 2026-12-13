@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -250,9 +250,8 @@ struct DGtal::AffineBasis&lt; TPoint &gt;</div><p>Aim: Utility class to determin
 <div class="line"><span class="keyword">typedef</span> <a class="code hl_struct" href="structDGtal_1_1AffineBasis.html">AffineBasis&lt; Point &gt;</a>            <a class="code hl_typedef" href="structDGtal_1_1AffineBasis.html#a3223a57feb35f8cf31fcd9bc2229bae4">Affine</a>;</div>
 <div class="line">std::vector&lt;Point&gt; X = { <a class="code hl_typedef" href="structDGtal_1_1AffineBasis.html#a1464de2a7a045192409a59624adb0575">Point</a>{1, 0, 0}, <a class="code hl_class" href="classMyPointD.html">Point</a>{2, 1, 0}, <a class="code hl_class" href="classMyPointD.html">Point</a>{3, 2, 0}, <a class="code hl_class" href="classMyPointD.html">Point</a>{3, 1, 1}, <a class="code hl_class" href="classMyPointD.html">Point</a>{5, 2, 2}, <a class="code hl_class" href="classMyPointD.html">Point</a>{4, 2, 1} };</div>
 <div class="line"><span class="keyword">auto</span> I = <a class="code hl_function" href="structDGtal_1_1AffineGeometry.html#afefa5251791364012e4679866fb03060">Affine::affineSubset</a>( X ); </div>
-<div class="line"><span class="keyword">auto</span> <a class="code hl_class" href="classB.html">B</a> = <a class="code hl_function" href="structDGtal_1_1AffineGeometry.html#af2d8922e8978e1d10393d5f977cb0ce9">Affine::affineBasis</a>( X ); </div>
+<div class="line"><span class="keyword">auto</span> B = <a class="code hl_function" href="structDGtal_1_1AffineGeometry.html#af2d8922e8978e1d10393d5f977cb0ce9">Affine::affineBasis</a>( X ); </div>
 <div class="line"><span class="keyword">auto</span> d = <a class="code hl_function" href="structDGtal_1_1AffineGeometry.html#a8da2acf0dee5d99380c711b9ff8d3857">Affine::affineDimension</a>( X ); </div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SpaceND_html"><div class="ttname"><a href="classDGtal_1_1SpaceND.html">DGtal::SpaceND</a></div><div class="ttdef"><b>Definition</b> <a href="SpaceND_8h_source.html#l00095">SpaceND.h:96</a></div></div>
 <div class="ttc" id="aclassMyPointD_html"><div class="ttname"><a href="classMyPointD.html">MyPointD</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00346">testClone2.cpp:346</a></div></div>
 <div class="ttc" id="astructDGtal_1_1AffineBasis_html"><div class="ttname"><a href="structDGtal_1_1AffineBasis.html">DGtal::AffineBasis</a></div><div class="ttdoc">Aim: Utility class to determine the affine geometry of an input set of points. It provides exact resu...</div><div class="ttdef"><b>Definition</b> <a href="AffineBasis_8h_source.html#l00111">AffineBasis.h:112</a></div></div>
@@ -265,9 +264,9 @@ struct DGtal::AffineBasis&lt; TPoint &gt;</div><p>Aim: Utility class to determin
 </div><!-- fragment --><dl class="section see"><dt>See also</dt><dd><a class="el" href="testAffineBasis_8cpp.html">testAffineBasis.cpp</a></dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Affine basis can be computed in several forms, which are more or less suited according to the targeted use:</dd></dl>
 <ul>
-<li>ECHELON_REDUCED: the basis <a class="el" href="structA.html">A</a> is in row echelon form, useful for solving systems of the form Ax=b. <a class="el" href="structA.html">A</a> drawback is that component values may increase quickly if we ask for integers.</li>
-<li>SHORTEST_ECHELON_REDUCED: the basis <a class="el" href="structA.html">A</a> is in row echelon form, but the computation first sorts the input vector from the shortest to the longest vectors before Gauss elimination. It is useful for solving systems of the form Ax=b. <a class="el" href="structA.html">A</a> drawback is also that component values may increase quickly if we ask for integers.</li>
-<li>LLL_REDUCED (specific to lattice vectors): the basis <a class="el" href="structA.html">A</a> is not</li>
+<li>ECHELON_REDUCED: the basis A is in row echelon form, useful for solving systems of the form Ax=b. A drawback is that component values may increase quickly if we ask for integers.</li>
+<li>SHORTEST_ECHELON_REDUCED: the basis A is in row echelon form, but the computation first sorts the input vector from the shortest to the longest vectors before Gauss elimination. It is useful for solving systems of the form Ax=b. A drawback is also that component values may increase quickly if we ask for integers.</li>
+<li>LLL_REDUCED (specific to lattice vectors): the basis A is not</li>
 <li>in row echelon form but is made of almost the shortest</li>
 <li>possible lattice vectors. It is implemented with the LLL</li>
 <li>algorithm (see &lt;a</li>
@@ -775,7 +774,7 @@ template&lt;typename TPoint &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Decompose p as <code>d * (p - o) = l[0]b[0] + ... l[i]b[i] + r</code>, where r is independent from this basis <a class="el" href="classB.html">B</a>=(b[0],...,b[i]).</p>
+<p>Decompose p as <code>d * (p - o) = l[0]b[0] + ... l[i]b[i] + r</code>, where r is independent from this basis B=(b[0],...,b[i]).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">p</td><td>any point.</td></tr>
@@ -821,7 +820,7 @@ template&lt;typename TPoint &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Decompose w as <code>d * w = l[0]b[0] + ... l[i]b[i] + r</code>, where r is independent from <a class="el" href="classB.html">B</a>=(b[0],...,b[i]).</p>
+<p>Decompose w as <code>d * w = l[0]b[0] + ... l[i]b[i] + r</code>, where r is independent from B=(b[0],...,b[i]).</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">w</td><td>any vector.</td></tr>
@@ -1449,7 +1448,7 @@ template&lt;typename ProjectedPoint &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Projects the range of points <em>input</em> onto the affine basis and outputs it in <em>result</em>. <a class="el" href="structA.html">A</a> consistent choice for ProjectedPoint is to match the affine dimension.</p>
+<p>Projects the range of points <em>input</em> onto the affine basis and outputs it in <em>result</em>. A consistent choice for ProjectedPoint is to match the affine dimension.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">ProjectedPoint</td><td>a type of point that matches the affine dimension.</td></tr>
@@ -1582,11 +1581,11 @@ template&lt;typename TPoint &gt; </div>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>the common denominator that defines the rational coordinates with <em>lambda</em>.</td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">lambda</td><td>the numerators that defines the rational coordinates with <em>d</em>.</td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>the remainder vector (r is independent from this basis <a class="el" href="classB.html">B</a>=(b[0],...,b[i])), which represents the displacement from p to this affine space.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>the remainder vector (r is independent from this basis B=(b[0],...,b[i])), which represents the displacement from p to this affine space.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>the point <code>p</code> such that <code>d * (p - o) = <a class="el" href="classB.html">B</a> lambda + r</code>, for <code><a class="el" href="classB.html">B</a></code> the vectors of this basis (arranged as rows in matrix) and <code>o</code> its origin. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the point <code>p</code> such that <code>d * (p - o) = B lambda + r</code>, for <code>B</code> the vectors of this basis (arranged as rows in matrix) and <code>o</code> its origin. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="AffineBasis_8h_source.html#l00360">360</a> of file <a class="el" href="AffineBasis_8h_source.html">AffineBasis.h</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  362</span>    {</div>
@@ -1644,11 +1643,11 @@ template&lt;typename TPoint &gt; </div>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">d</td><td>the common denominator that defines the rational coordinates with <em>lambda</em>.</td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">lambda</td><td>the numerators that defines the rational coordinates with <em>d</em>.</td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>the remainder vector (r is independent from this basis <a class="el" href="classB.html">B</a>=(b[0],...,b[i])), which represents the displacement vector to this vector space.</td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">r</td><td>the remainder vector (r is independent from this basis B=(b[0],...,b[i])), which represents the displacement vector to this vector space.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>the point <code>p</code> such that <code>d * w = <a class="el" href="classB.html">B</a> lambda + r</code>, for <code><a class="el" href="classB.html">B</a></code> the vectors of this basis (arranged as rows in matrix) and <code>o</code> its origin. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the point <code>p</code> such that <code>d * w = B lambda + r</code>, for <code>B</code> the vectors of this basis (arranged as rows in matrix) and <code>o</code> its origin. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="AffineBasis_8h_source.html#l00384">384</a> of file <a class="el" href="AffineBasis_8h_source.html">AffineBasis.h</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  386</span>    {</div>
@@ -1793,7 +1792,7 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  591</span>      <a class="code hl_function" href="structDGtal_1_1AffineBasis.html#a7d42353c2571673647be9385d6c7d9a0">orderEchelonBasis</a>();</div>
 <div class="line"><span class="lineno">  592</span>      <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a1c01dd0221e6c1bf33319167a61ecbc6">_type</a> = type;</div>
 <div class="line"><span class="lineno">  593</span>    }</div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 <div class="ttc" id="astructDGtal_1_1AffineBasis_html_a461c317b23e41450938e6995675e4e9f"><div class="ttname"><a href="structDGtal_1_1AffineBasis.html#a461c317b23e41450938e6995675e4e9f">DGtal::AffineBasis::Points</a></div><div class="ttdeci">std::vector&lt; Point &gt; Points</div><div class="ttdef"><b>Definition</b> <a href="AffineBasis_8h_source.html#l00116">AffineBasis.h:116</a></div></div>
 <div class="ttc" id="astructDGtal_1_1AffineBasis_html_a7d42353c2571673647be9385d6c7d9a0"><div class="ttname"><a href="structDGtal_1_1AffineBasis.html#a7d42353c2571673647be9385d6c7d9a0">DGtal::AffineBasis::orderEchelonBasis</a></div><div class="ttdeci">void orderEchelonBasis()</div><div class="ttdoc">Guarantees that the basis is in echelon form.</div><div class="ttdef"><b>Definition</b> <a href="AffineBasis_8h_source.html#l00596">AffineBasis.h:596</a></div></div>
 <div class="ttc" id="astructDGtal_1_1AffineBasis_html_a9abada6df491d5968ed0eacd88951fbf"><div class="ttname"><a href="structDGtal_1_1AffineBasis.html#a9abada6df491d5968ed0eacd88951fbf">DGtal::AffineBasis::findIndexWithSmallestNonNullComponent</a></div><div class="ttdeci">std::size_t findIndexWithSmallestNonNullComponent(Dimension k, std::size_t i, const std::vector&lt; Point &gt; &amp;basis)</div><div class="ttdef"><b>Definition</b> <a href="AffineBasis_8h_source.html#l00708">AffineBasis.h:708</a></div></div>
@@ -1860,20 +1859,20 @@ template&lt;typename TPoint &gt; </div>
 <div class="line"><span class="lineno">  630</span>        }</div>
 <div class="line"><span class="lineno">  631</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span>&amp; v : <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a> )</div>
 <div class="line"><span class="lineno">  632</span>        v = <a class="code hl_typedef" href="structDGtal_1_1AffineBasis.html#a3223a57feb35f8cf31fcd9bc2229bae4">Affine</a>::simplifiedVector( v );</div>
-<div class="line"><span class="lineno">  633</span>      std::vector&lt; std::vector&lt; Scalar &gt; &gt; <a class="code hl_class" href="classB.html">B</a>( <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>.size() );</div>
+<div class="line"><span class="lineno">  633</span>      std::vector&lt; std::vector&lt; Scalar &gt; &gt; B( <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>.size() );</div>
 <div class="line"><span class="lineno">  634</span>      <span class="keywordflow">for</span> ( <span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>.size(); i++ )</div>
 <div class="line"><span class="lineno">  635</span>        {</div>
-<div class="line"><span class="lineno">  636</span>          <a class="code hl_class" href="classB.html">B</a>[ i ] = std::vector&lt; Scalar &gt;( Point::dimension );</div>
+<div class="line"><span class="lineno">  636</span>          B[ i ] = std::vector&lt; Scalar &gt;( Point::dimension );</div>
 <div class="line"><span class="lineno">  637</span>          <span class="keywordflow">for</span> ( <span class="keyword">auto</span> j = 0; j &lt; Point::dimension; j++ )</div>
-<div class="line"><span class="lineno">  638</span>            <a class="code hl_class" href="classB.html">B</a>[ i ][ j ] = <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>[ i ][ j ];</div>
+<div class="line"><span class="lineno">  638</span>            B[ i ][ j ] = <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>[ i ][ j ];</div>
 <div class="line"><span class="lineno">  639</span>        }</div>
-<div class="line"><span class="lineno">  640</span>      <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a3802e14e412c8a814c59d2fc72f86366">functions::reduceBasisWithLLL</a>( <a class="code hl_class" href="classB.html">B</a>, delta );</div>
+<div class="line"><span class="lineno">  640</span>      <a class="code hl_function" href="namespaceDGtal_1_1functions.html#a3802e14e412c8a814c59d2fc72f86366">functions::reduceBasisWithLLL</a>( B, delta );</div>
 <div class="line"><span class="lineno">  642</span>      <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>.clear();</div>
-<div class="line"><span class="lineno">  643</span>      <span class="keywordflow">for</span> ( std::size_t i = 0; i &lt; <a class="code hl_class" href="classB.html">B</a>.size(); i++ )</div>
+<div class="line"><span class="lineno">  643</span>      <span class="keywordflow">for</span> ( std::size_t i = 0; i &lt; B.size(); i++ )</div>
 <div class="line"><span class="lineno">  644</span>        {</div>
 <div class="line"><span class="lineno">  645</span>          <a class="code hl_class" href="classMyPointD.html">Point</a> b;</div>
 <div class="line"><span class="lineno">  646</span>          <span class="keywordflow">for</span> ( <span class="keyword">auto</span> j = 0; j &lt; Point::dimension; j++ )</div>
-<div class="line"><span class="lineno">  647</span>            b[ j ] = <a class="code hl_class" href="classB.html">B</a>[ i ][ j ];</div>
+<div class="line"><span class="lineno">  647</span>            b[ j ] = B[ i ][ j ];</div>
 <div class="line"><span class="lineno">  648</span>          <span class="keywordflow">if</span> ( b != Point::zero )</div>
 <div class="line"><span class="lineno">  649</span>            <a class="code hl_variable" href="structDGtal_1_1AffineBasis.html#a34cbdcf9caa9ca74cb6caf16b598c8a4">second</a>.push_back( <a class="code hl_function" href="structDGtal_1_1AffineGeometry.html#accebfe1d45c06eb31bbb93492be59cfb">Affine::simplifiedVector</a>( b ) );</div>
 <div class="line"><span class="lineno">  650</span>        }</div>
@@ -2193,7 +2192,7 @@ template&lt;typename TPoint &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="structDGtal_1_1AffineBasis.html">AffineBasis</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:44 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:16 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -159,7 +159,7 @@ Private Member Functions</h2></td></tr>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TProfile&gt;<br />
 class DGtal::MeaningfulScaleAnalysis&lt; TProfile &gt;</div><p>Aim: This class implements different methods used to define the meaningful scale analysis as proposed in <a class="el" href="citelist.html#CITEREF_kerautret_meaningful_2012">[68]</a> . In particular, it uses the <a class="el" href="classDGtal_1_1Profile.html" title="Aim: This class can be used to represent a profile (PX, PY) defined from an input set of samples (Xi,...">Profile</a> class to represent a multi-scale profile and to compute a meaningful scale. It also permits to get a noise estimation from the given profile. </p>
 <p>Description of class '<a class="el" href="classDGtal_1_1MeaningfulScaleAnalysis.html" title="Aim: This class implements different methods used to define the meaningful scale analysis as proposed...">MeaningfulScaleAnalysis</a>' </p>
-<p><a class="el" href="structA.html">A</a> typical example is for instance the length of maximal segments obtained at different scales.</p>
+<p>A typical example is for instance the length of maximal segments obtained at different scales.</p>
 <p>First we construct a <a class="el" href="classDGtal_1_1Profile.html" title="Aim: This class can be used to represent a profile (PX, PY) defined from an input set of samples (Xi,...">Profile</a>: </p><div class="fragment"><div class="line"><span class="comment">// we need to have the Profile header:</span></div>
 <div class="line"><span class="preprocessor">#include &quot;DGtal/math/Profile.h&quot;</span></div>
 <div class="line"> </div>
@@ -359,7 +359,7 @@ template&lt;typename TProfile &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p><a class="el" href="structA.html">A</a> meaningful scale is an interval of scales of length no smaller than [min_width] and in which the profile has slopes below [max_slope] and above [min_slope]. This method computes the sequence of meaningful scales for surfel [idx].</p>
+<p>A meaningful scale is an interval of scales of length no smaller than [min_width] and in which the profile has slopes below [max_slope] and above [min_slope]. This method computes the sequence of meaningful scales for surfel [idx].</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">intervals</td><td>(returns) a list of meaningful scales. </td></tr>
@@ -487,7 +487,7 @@ template&lt;typename TProfile &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>The noise level is the first scale of the first meaningful scale. <a class="el" href="structA.html">A</a> meaningful scale is an interval of scales of length no smaller than [minWidth] and in which the profile has slopes below [maxSlope]. The lower bounded noise level also requires minimum lengths for different scales. Therefore the profile must be greater that [lower_bound_at_scale_1]+[lower_bound_slope]*scale.</p>
+<p>The noise level is the first scale of the first meaningful scale. A meaningful scale is an interval of scales of length no smaller than [minWidth] and in which the profile has slopes below [maxSlope]. The lower bounded noise level also requires minimum lengths for different scales. Therefore the profile must be greater that [lower_bound_at_scale_1]+[lower_bound_slope]*scale.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">minSize</td><td>the minimum length for the meaningful scales. </td></tr>
@@ -538,7 +538,7 @@ template&lt;typename TProfile &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>The noise level is the first scale of the first meaningful scale. <a class="el" href="structA.html">A</a> meaningful scale is an interval of scales of length no smaller than [min_width] and in which the profile has slopes below [max_slope].</p>
+<p>The noise level is the first scale of the first meaningful scale. A meaningful scale is an interval of scales of length no smaller than [min_width] and in which the profile has slopes below [max_slope].</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">minSize</td><td>the minimum length for the meaningful scales. </td></tr>
@@ -651,7 +651,7 @@ template&lt;typename TProfile &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1MeaningfulScaleAnalysis.html">MeaningfulScaleAnalysis</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:51 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:22 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

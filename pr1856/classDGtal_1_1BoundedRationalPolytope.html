@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -109,7 +109,7 @@ $(document).ready(function(){initNavTree('classDGtal_1_1BoundedRationalPolytope.
 </div><!--header-->
 <div class="contents">
 
-<p>Aim: Represents an nD rational polytope, i.e. a convex polyhedron bounded by vertices with rational coordinates, as a set of inequalities. Otherwise said, it is a H-representation of a polytope (as an intersection of half-spaces). <a class="el" href="structA.html">A</a> limitation is that we model only bounded polytopes, i.e. polytopes that can be included in a finite bounding box.  
+<p>Aim: Represents an nD rational polytope, i.e. a convex polyhedron bounded by vertices with rational coordinates, as a set of inequalities. Otherwise said, it is a H-representation of a polytope (as an intersection of half-spaces). A limitation is that we model only bounded polytopes, i.e. polytopes that can be included in a finite bounding box.  
  <a href="classDGtal_1_1BoundedRationalPolytope.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="BoundedRationalPolytope_8h_source.html">DGtal/geometry/volumes/BoundedRationalPolytope.h</a>&gt;</code></p>
@@ -296,7 +296,7 @@ Private Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TSpace&gt;<br />
-class DGtal::BoundedRationalPolytope&lt; TSpace &gt;</div><p>Aim: Represents an nD rational polytope, i.e. a convex polyhedron bounded by vertices with rational coordinates, as a set of inequalities. Otherwise said, it is a H-representation of a polytope (as an intersection of half-spaces). <a class="el" href="structA.html">A</a> limitation is that we model only bounded polytopes, i.e. polytopes that can be included in a finite bounding box. </p>
+class DGtal::BoundedRationalPolytope&lt; TSpace &gt;</div><p>Aim: Represents an nD rational polytope, i.e. a convex polyhedron bounded by vertices with rational coordinates, as a set of inequalities. Otherwise said, it is a H-representation of a polytope (as an intersection of half-spaces). A limitation is that we model only bounded polytopes, i.e. polytopes that can be included in a finite bounding box. </p>
 <p>Description of template class '<a class="el" href="classDGtal_1_1BoundedRationalPolytope.html" title="Aim: Represents an nD rational polytope, i.e. a convex polyhedron bounded by vertices with rational c...">BoundedRationalPolytope</a>' </p>
 <p>It is a model of <a class="el" href="structboost_1_1CopyConstructible.html" title="Go to http://www.sgi.com/tech/stl/CopyConstructible.html.">boost::CopyConstructible</a>, <a class="el" href="structboost_1_1DefaultConstructible.html" title="Go to http://www.sgi.com/tech/stl/DefaultConstructible.html.">boost::DefaultConstructible</a>, <a class="el" href="structboost_1_1Assignable.html" title="Go to http://www.sgi.com/tech/stl/Assignable.html.">boost::Assignable</a>.</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
@@ -724,7 +724,7 @@ template&lt;typename HalfSpaceIterator &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>Asumme your real domain is <code>{ (-2.25,-1), (3.75, 4.25) }</code> and real halfspaces are &lsquo;{ (1.5*x+2.5*y &lt;= 3), (0.5*x-1.25*y &lt;= 2.5) }. Then for denominator 'd = 4&rsquo;, you must pass <code>domain={ (-9,-4), (15,17) }</code>, and <code>[itB,itE) = { (6*x+10*y &lt;= 12), (2*x-5*y &lt;= 10) }</code>. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Asumme your real domain is <code>{ (-2.25,-1), (3.75, 4.25) }</code> and real halfspaces are <code>{ (1.5*x+2.5*y &lt;= 3), (0.5*x-1.25*y &lt;= 2.5) }</code>. Then for denominator 'd = 4', you must pass <code>domain={ (-9,-4), (15,17) }</code>, and <code>[itB,itE) = { (6*x+10*y &lt;= 12), (2*x-5*y &lt;= 10) }</code>. </dd></dl>
 
 </div>
 </div>
@@ -1220,7 +1220,7 @@ template&lt;typename TSpace &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>the matrix <a class="el" href="structA.html">A</a> in the polytope representation \( Ax \le B \). </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the matrix A in the polytope representation \( Ax \le B \). </dd></dl>
 
 </div>
 </div>
@@ -1247,7 +1247,7 @@ template&lt;typename TSpace &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>the normal vector of the <em>i-th</em> half space constraint (i.e. <code><a class="el" href="structA.html">A</a></code> in constraint <code>Ax &lt;= b</code>). </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the normal vector of the <em>i-th</em> half space constraint (i.e. <code>A</code> in constraint <code>Ax &lt;= b</code>). </dd></dl>
 
 </div>
 </div>
@@ -1267,7 +1267,7 @@ template&lt;typename TSpace &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="section return"><dt>Returns</dt><dd>the vector <a class="el" href="classB.html">B</a> in the polytope representation \( Ax \le B \). </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>the vector B in the polytope representation \( Ax \le B \). </dd></dl>
 
 </div>
 </div>
@@ -1542,7 +1542,7 @@ template&lt;typename HalfSpaceIterator &gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>Note</dt><dd>Asumme your real domain is <code>{ (-2.25,-1), (3.75, 4.25) }</code> and real halfspaces are &lsquo;{ (1.5*x+2.5*y &lt;= 3), (0.5*x-1.25*y &lt;= 2.5) }. Then for denominator 'd = 4&rsquo;, you must pass <code>domain={ (-9,-4), (15,17) }</code>, and <code>[itB,itE) = { (6*x+10*y &lt;= 12), (2*x-5*y &lt;= 10) }</code>. </dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Asumme your real domain is <code>{ (-2.25,-1), (3.75, 4.25) }</code> and real halfspaces are <code>{ (1.5*x+2.5*y &lt;= 3), (0.5*x-1.25*y &lt;= 2.5) }</code>. Then for denominator 'd = 4', you must pass <code>domain={ (-9,-4), (15,17) }</code>, and <code>[itB,itE) = { (6*x+10*y &lt;= 12), (2*x-5*y &lt;= 10) }</code>. </dd></dl>
 
 </div>
 </div>
@@ -2185,7 +2185,7 @@ template&lt;typename TSpace &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classDGtal_1_1BoundedRationalPolytope.html#aef5df1ebc184fe948290927894acf0a6">InequalityMatrix</a> <a class="el" href="classDGtal_1_1BoundedRationalPolytope.html">DGtal::BoundedRationalPolytope</a>&lt; TSpace &gt;<a class="el" href="structA.html">::A</a></td>
+          <td class="memname"><a class="el" href="classDGtal_1_1BoundedRationalPolytope.html#aef5df1ebc184fe948290927894acf0a6">InequalityMatrix</a> <a class="el" href="classDGtal_1_1BoundedRationalPolytope.html">DGtal::BoundedRationalPolytope</a>&lt; TSpace &gt;::A</td>
         </tr>
       </table>
   </td>
@@ -2211,7 +2211,7 @@ template&lt;typename TSpace &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classDGtal_1_1BoundedRationalPolytope.html#acc297972d5fb3f0c081e0b17d58addd1">InequalityVector</a> <a class="el" href="classDGtal_1_1BoundedRationalPolytope.html">DGtal::BoundedRationalPolytope</a>&lt; TSpace &gt;<a class="el" href="classB.html">::B</a></td>
+          <td class="memname"><a class="el" href="classDGtal_1_1BoundedRationalPolytope.html#acc297972d5fb3f0c081e0b17d58addd1">InequalityVector</a> <a class="el" href="classDGtal_1_1BoundedRationalPolytope.html">DGtal::BoundedRationalPolytope</a>&lt; TSpace &gt;::B</td>
         </tr>
       </table>
   </td>
@@ -2390,7 +2390,7 @@ template&lt;typename TSpace &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1BoundedRationalPolytope.html">BoundedRationalPolytope</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:45 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:16 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

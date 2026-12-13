@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -112,6 +112,18 @@ $(document).ready(function(){initNavTree('moduleIteratorsRanges.html',''); initR
 <li class="level2"><a href="#subsecIteratorRangesAdaptersCirculators">Circulators</a></li>
 </ul>
 </li>
+<li class="level1"><a href="#secIteratorRangesUtils">Iterator Utilities</a><ul><li class="level2"><a href="#subsecIteratorRangesUtilsFuns">Useful functions</a></li>
+<li class="level2"><a href="#subsecIteratorRangesUtilsTags">Categories and other associated types</a></li>
+<li class="level2"><a href="#subsecIteratorRangesUtilsTagsDispatching">For developers: Tag dispatching</a></li>
+<li class="level2"><a href="#subsecIteratorRangesUtilsTagsNew">For developers: How to create new iterators ?</a></li>
+<li class="level2"><a href="#subsecIteratorRangeUtilsIteratorCompletion">For developers: interface completion for classes with random-access iterators over points</a></li>
+<li class="level2"><a href="#subsecIteratorRangesUtilsConcepts">Concepts checking</a></li>
+</ul>
+</li>
+<li class="level1"><a href="#secIteratorRangesApps">Applications</a><ul><li class="level2"><a href="#secIteratorRangesAppsGeometry">Iterators and ranges in the Geometry package</a></li>
+<li class="level2"><a href="#secIteratorRangesAppsImage">Iterators and ranges in the Image package</a></li>
+</ul>
+</li>
 </ul>
 </div>
 <div class="textblock"><dl class="section user"><dt>Author(s) of this documentation: </dt><dd>Tristan Roussillon</dd></dl>
@@ -138,9 +150,9 @@ Introduction to iterators</h1>
 <iframe scrolling="no" frameborder="0" src="dot_inline_dotgraph_2.svg" width="1083" height="570"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <h1><a class="anchor" id="secIteratorRangesRanges"></a>
 Introduction to ranges</h1>
-<p><a class="el" href="structA.html">A</a> <em>range</em> of elements stored in a data structure (container) may be implicitly described by a well-chosen pair of iterators. Any pair does not define a valid range, even with iterators having nonsingular values. An iterator <code>j</code> is reachable from an iterator <code>i</code> if and only if <code>i</code> can be made equal to <code>j</code> with finitely many applications of the increment operator. If <code>j</code> is reachable from <code>i</code>, one can iterate over the range bounded by <code>i</code> and <code>j</code>, from the one pointed to by <code>i</code> and up to, but not including, the one pointed to by <code>j</code>. Such a range is valid and is denoted by [<code>i,j</code>).</p>
+<p>A <em>range</em> of elements stored in a data structure (container) may be implicitly described by a well-chosen pair of iterators. Any pair does not define a valid range, even with iterators having nonsingular values. An iterator <code>j</code> is reachable from an iterator <code>i</code> if and only if <code>i</code> can be made equal to <code>j</code> with finitely many applications of the increment operator. If <code>j</code> is reachable from <code>i</code>, one can iterate over the range bounded by <code>i</code> and <code>j</code>, from the one pointed to by <code>i</code> and up to, but not including, the one pointed to by <code>j</code>. Such a range is valid and is denoted by [<code>i,j</code>).</p>
 <p>In linear data structures, any iterator pointing to the last element is incremented so that it points to the <em>past-the-end</em> element, ie. it points past the last element (just as a regular pointer to an array guarantees that there is a pointer value pointing past the last element of the array).</p>
-<p>If an iterator <code>begin</code> points to the first element of a data structure and an iterator <code>end</code> points to the past-the-end element, iterating over the range [<code>begin,end</code>) is a way of iterating over all the elements of the underlying data structure. Note that if the underlying data structure is empty, it only has a past-the-end element. As a consequence, a range [<code>i,i</code>) denotes an empty range. <a class="el" href="structA.html">A</a> range of a linear data structure is illustrated below (normal values are depicted with a small straight segment, whereas the past-the-end value is depicted with a cross). In this example, [<code>i,j</code>) is not a valid range because <code>j</code> cannot be reached from <code>i</code> and the whole range may be denoted by [<code>begin,end</code>).</p>
+<p>If an iterator <code>begin</code> points to the first element of a data structure and an iterator <code>end</code> points to the past-the-end element, iterating over the range [<code>begin,end</code>) is a way of iterating over all the elements of the underlying data structure. Note that if the underlying data structure is empty, it only has a past-the-end element. As a consequence, a range [<code>i,i</code>) denotes an empty range. A range of a linear data structure is illustrated below (normal values are depicted with a small straight segment, whereas the past-the-end value is depicted with a cross). In this example, [<code>i,j</code>) is not a valid range because <code>j</code> cannot be reached from <code>i</code> and the whole range may be denoted by [<code>begin,end</code>).</p>
 <div class="image">
 <img src="linearRange.png" alt=""/>
 <div class="caption">
@@ -207,7 +219,7 @@ On-line transformations</h2>
 Circulators</h2>
 <p>Like <a href="http://www.cgal.org/" title="CGAL">Cgal</a>, <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> extends the concept of iterator to circular data structures by defining the concept of circular iterator or <em>circulator</em> for short.</p>
 <p>The class <a class="el" href="classDGtal_1_1Circulator.html" title="Aim: Provides an adapter for classical iterators that can iterate through the underlying data structu...">Circulator</a> is an adapter that creates a circulator from a classic iterator.</p>
-<p>In circular data structures, any pairs of iterators [<code>i,j</code>) always describes a valid range (ie. <code>j</code> is always reachable from <code>i</code>) and there is no past-the-end element. <a class="el" href="structA.html">A</a> range of a circular data structure is illustrated below. In this example, [<code>i,j</code>) is of course a valid range.</p>
+<p>In circular data structures, any pairs of iterators [<code>i,j</code>) always describes a valid range (ie. <code>j</code> is always reachable from <code>i</code>) and there is no past-the-end element. A range of a circular data structure is illustrated below. In this example, [<code>i,j</code>) is of course a valid range.</p>
 <div class="image">
 <img src="circularRange.png" alt=""/>
 <div class="caption">
@@ -247,14 +259,100 @@ Circular range</div></div>
 <div class="line">      }</div>
 <div class="line">  }</div>
 <div class="ttc" id="anamespaceDGtal_html_a6f1b22211474c60437654c3a0decb8ef"><div class="ttname"><a href="namespaceDGtal.html#a6f1b22211474c60437654c3a0decb8ef">DGtal::isNotEmpty</a></div><div class="ttdeci">bool isNotEmpty(const IC &amp;itb, const IC &amp;ite)</div></div>
-</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- fragment --><h1><a class="anchor" id="secIteratorRangesUtils"></a>
+Iterator Utilities</h1>
+<p>To ease the use of iterators and circulators, several tools are available.</p>
+<h2><a class="anchor" id="subsecIteratorRangesUtilsFuns"></a>
+Useful functions</h2>
+<p>In the file <a class="el" href="IteratorFunctions_8h_source.html">DGtal/base/IteratorFunctions.h</a>, there are several functions, like the <code><a class="el" href="namespaceDGtal.html#a6f1b22211474c60437654c3a0decb8ef">isNotEmpty()</a></code> function used above, that are specialized with respect to the type and category of iterators.</p>
+<p>Here is the list of available functions:</p><ul>
+<li><code><a class="el" href="namespaceDGtal.html#a6b49e997d09ccb163eb82529e8970996">isEmpty()</a></code>, <code><a class="el" href="namespaceDGtal.html#a6f1b22211474c60437654c3a0decb8ef">isNotEmpty()</a></code>: check if a (whole) range is empty.</li>
+<li><code><a class="el" href="namespaceDGtal.html#ac30d89880d1c9d74deadc8f199e4051b">advanceIterator()</a></code>: increments a given iterator <code>n</code> times.</li>
+<li><code><a class="el" href="namespaceDGtal.html#ae302d399955acd12014e6abbdc23b3d9">subRangeSize()</a></code>, <code><a class="el" href="namespaceDGtal.html#a61b94e6d76131d7d6a3af4b8c3608a3b">rangeSize()</a></code>: return the size of a given range, described by a pair of iterators.</li>
+<li><code><a class="el" href="namespaceDGtal.html#a66b5d1c71b11470ae43ced01591c326d">subRangeMiddle()</a></code>, <code><a class="el" href="namespaceDGtal.html#a7cb96c2af7c44c9d1b5f6690317c8530">rangeMiddle()</a></code>: return the iterator lying in the middle of a given range, described by a pair of iterators.</li>
+</ul>
+<p>Note that in the <code>rangeXXX()</code> methods, the range given as input argument is assumed to be the whole range of elements stored in a container possibly empty, whereas in the <code>subRangeXXX()</code> methods, the range given as input argument is assumed to be any subrange of an existing and not empty container. This distinction is only relevant for circulators and the <code>subRangeXXX()</code> functions are perfectly equivalent to the <code>rangeXXX()</code> functions for classic iterators.</p>
+<h2><a class="anchor" id="subsecIteratorRangesUtilsTags"></a>
+Categories and other associated types</h2>
+<p>Sometimes, we need information about iterators. Is it a circulator ? What is its traversal category ? What is the type of the data ? In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, the traits class <a class="el" href="structDGtal_1_1IteratorCirculatorTraits.html" title="Aim: Provides nested types for both iterators and circulators: Type, Category, Value,...">IteratorCirculatorTraits</a> provides this information thanks to the following nested types:</p>
+<ul>
+<li>Type: type of iterator (either <a class="el" href="structDGtal_1_1IteratorType.html">IteratorType</a> or <a class="el" href="structDGtal_1_1CirculatorType.html">CirculatorType</a>)</li>
+<li>Category: traversal category, (either <a class="el" href="structDGtal_1_1ForwardCategory.html">ForwardCategory</a>, <a class="el" href="structDGtal_1_1BidirectionalCategory.html">BidirectionalCategory</a> or <a class="el" href="structDGtal_1_1RandomAccessCategory.html">RandomAccessCategory</a>)</li>
+<li>Value: type T of the data</li>
+<li>Difference: difference between two iterators</li>
+<li>Pointer: pointer to the data (usually T*).</li>
+<li>Reference: reference to the data (usually T&amp;).</li>
+</ul>
+<p>For instance, redefining the value type is done as follows:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;DGtal/base/IteratorTraits.h&quot;</span></div>
+<div class="line">...</div>
+<div class="line">template&lt;<span class="keyword">typename</span> IC&gt;</div>
+<div class="line"><span class="keywordtype">void</span> anyProcedure(<span class="keyword">const</span> IC&amp; ic)</div>
+<div class="line">  {</div>
+<div class="line">    <span class="keyword">typedef</span> <span class="keyword">typename</span> <a class="code hl_typedef" href="structDGtal_1_1IteratorCirculatorTraits.html#a5b41c32239448b80a3252fe226dd8fa6">IteratorCirculatorTraits&lt;IC&gt;::Value</a> ValueType;</div>
+<div class="line">    ...</div>
+<div class="line">  }</div>
+<div class="ttc" id="astructDGtal_1_1IteratorCirculatorTraits_html_a5b41c32239448b80a3252fe226dd8fa6"><div class="ttname"><a href="structDGtal_1_1IteratorCirculatorTraits.html#a5b41c32239448b80a3252fe226dd8fa6">DGtal::IteratorCirculatorTraits::Value</a></div><div class="ttdeci">IC::value_type Value</div><div class="ttdef"><b>Definition</b> <a href="IteratorCirculatorTraits_8h_source.html#l00303">IteratorCirculatorTraits.h:303</a></div></div>
+</div><!-- fragment --><h2><a class="anchor" id="subsecIteratorRangesUtilsTagsDispatching"></a>
+For developers: Tag dispatching</h2>
+<p>If you want to specialize some classes or functions according to iterators tags (basically type and category), you may use function overloading. This technique is called <a href="http://www.generic-programming.org/languages/cpp/techniques.php#tag_dispatching">tag dispatching</a>. You may find examples of tag dispatching in <a class="el" href="IteratorFunctions_8h_source.html">IteratorFunctions.h</a> and <a class="el" href="IteratorFunctions_8ih_source.html">IteratorFunctions.ih</a></p>
+<h2><a class="anchor" id="subsecIteratorRangesUtilsTagsNew"></a>
+For developers: How to create new iterators ?</h2>
+<p>When you create a new iterator, you have to be sure that it contains all STL required nested types so that <a class="el" href="structDGtal_1_1IteratorCirculatorTraits.html" title="Aim: Provides nested types for both iterators and circulators: Type, Category, Value,...">IteratorCirculatorTraits</a> works fine:</p><ul>
+<li>iterator_category</li>
+<li>value_type</li>
+<li>difference_type</li>
+<li>pointer</li>
+<li>reference</li>
+</ul>
+<p>By default, the type of any new iterator is <a class="el" href="structDGtal_1_1IteratorType.html">IteratorType</a>. If you create a new circulator, you have to define a nested type called <em>Type</em> as <a class="el" href="structDGtal_1_1CirculatorType.html">CirculatorType</a>. The class <a class="el" href="classDGtal_1_1Circulator.html" title="Aim: Provides an adapter for classical iterators that can iterate through the underlying data structu...">Circulator</a> is a good example of what a circulator should look like.</p>
+<p>Moreover, you have to be sure that it implements all operators required by its category (dereference, indirection, pre- and post- incrementation, etc.). If your iterator should be readable and forward, you have to be sure that it is both a model of readable and forward iterator by concept checking.</p>
+<h2><a class="anchor" id="subsecIteratorRangeUtilsIteratorCompletion"></a>
+For developers: interface completion for classes with random-access iterators over points</h2>
+<p>When you create a class that exposes a random-access iterator related to points, <a class="el" href="classDGtal_1_1IteratorCompletion.html" title="Aim: Class that uses CRTP to add reverse iterators and ranges to a derived class.">IteratorCompletion</a> can help you to complete the iterator interface of your class: from a basic set of methods (<code>begin()</code> and <code>end()</code> returning mutable and constant iterators), <a class="el" href="classDGtal_1_1IteratorCompletion.html" title="Aim: Class that uses CRTP to add reverse iterators and ranges to a derived class.">IteratorCompletion</a> adds to your class reverse iterators and ranges, and the corresponding access methods (<code>rbegin</code>, <code>rend</code>, <code>range</code>, etc.).</p>
+<p>See the documentation of <a class="el" href="classDGtal_1_1IteratorCompletion.html" title="Aim: Class that uses CRTP to add reverse iterators and ranges to a derived class.">IteratorCompletion</a> for more details and an usage example.</p>
+<h2><a class="anchor" id="subsecIteratorRangesUtilsConcepts"></a>
+Concepts checking</h2>
+<p>The basic way of checking whether a given type is a model of a given concept or not is to use the BOOST_CONCEPT_ASSERT mechanism. In the following snippet, type <em>I</em> is expected to be a model of readable iterator and forward iterator. If it turns out that it is not a model of these concepts, a compilation error is raised. </p><div class="fragment"><div class="line"><span class="keyword">template</span>&lt;<span class="keyword">typename</span> I&gt;</div>
+<div class="line"><span class="keywordtype">void</span> anyProcedure(<span class="keyword">const</span> I&amp; i)</div>
+<div class="line">  {</div>
+<div class="line">    BOOST_CONCEPT_ASSERT(( <a class="code hl_struct" href="structboost__concepts_1_1ReadableIteratorConcept.html">boost_concepts::ReadableIteratorConcept&lt;I&gt;</a> ));</div>
+<div class="line">    BOOST_CONCEPT_ASSERT(( <a class="code hl_struct" href="structboost__concepts_1_1ForwardTraversalConcept.html">boost_concepts::ForwardTraversalConcept&lt;I&gt;</a> ));</div>
+<div class="line">    ...</div>
+<div class="line">  }</div>
+<div class="ttc" id="astructboost__concepts_1_1ForwardTraversalConcept_html"><div class="ttname"><a href="structboost__concepts_1_1ForwardTraversalConcept.html">boost_concepts::ForwardTraversalConcept</a></div><div class="ttdoc">Go to http://www.boost.org/doc/libs/1_52_0/libs/iterator/doc/ForwardTraversal.html.</div><div class="ttdef"><b>Definition</b> <a href="BoostConcepts_8dox_source.html#l00047">BoostConcepts.dox:47</a></div></div>
+<div class="ttc" id="astructboost__concepts_1_1ReadableIteratorConcept_html"><div class="ttname"><a href="structboost__concepts_1_1ReadableIteratorConcept.html">boost_concepts::ReadableIteratorConcept</a></div><div class="ttdoc">Go to http://www.boost.org/doc/libs/1_52_0/libs/iterator/doc/ReadableIterator.html.</div><div class="ttdef"><b>Definition</b> <a href="BoostConcepts_8dox_source.html#l00029">BoostConcepts.dox:29</a></div></div>
+</div><!-- fragment --><h1><a class="anchor" id="secIteratorRangesApps"></a>
+Applications</h1>
+<p>In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, iterators and ranges are heavily used in several packages. We detail below their use in two packages: Geometry and <a class="el" href="classDGtal_1_1Image.html" title="Aim: implements association between points lying in a digital domain and values.">Image</a>.</p>
+<h2><a class="anchor" id="secIteratorRangesAppsGeometry"></a>
+Iterators and ranges in the Geometry package</h2>
+<p>One module of the geometry package is the analysis of one-dimensional discrete structures. This is a (not exhaustive) list of such structures used in digital geometry:</p>
+<ul>
+<li>digital curves<ul>
+<li>2d, 3d, nd</li>
+<li>4-connected, 8-connected, disconnected</li>
+<li>interpixels, pixels</li>
+<li>open, closed</li>
+</ul>
+</li>
+<li>chaincodes</li>
+</ul>
+<p>Since these structures are one-dimensional, discrete and finite, they can be viewed as linear or circular range of elements. Segmentation algorithms extract from the whole range of elements, possibly overlapping subranges called <em>segments</em>.</p>
+<p>See <a class="el" href="moduleGridCurveAnalysis.html">Analysis of one-dimensional discrete structures</a> for further details.</p>
+<h2><a class="anchor" id="secIteratorRangesAppsImage"></a>
+Iterators and ranges in the Image package</h2>
+<p>The concept of image is a refinement of the concept of <em>point functor</em>, which describes a mapping between the points of a digital space and a set of values. In addition, an image is bounded by a domain, ie. a finite and constant set of digital points.</p>
+<p>All images provide an access to its domain (<code><a class="el" href="testProjection_8cpp.html#a1f1a69f8d8b037b72c2160ed12b3ef51">domain()</a></code> method), which is a range of digital points, as well as an access to a range of values (<code>constRange() or range()</code> methods).</p>
+<p>See <a class="el" href="moduleSpacePointVectorDomain.html">Digital Spaces, Points, Vectors and Domains</a> and <a class="el" href="moduleImages.html">Images</a> for further details. </p>
+</div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageBase.html">Base package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

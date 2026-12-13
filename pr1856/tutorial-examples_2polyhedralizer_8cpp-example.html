@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -174,7 +174,7 @@ The polyhedral surface approaching Al Capone digital object, for width=3/1.</div
 <div class="line">{</div>
 <div class="line">  <span class="keyword">typedef</span> <span class="keyword">typename</span> RealVector::Component Component;</div>
 <div class="line">  <span class="keyword">typedef</span> <a id="_a10" name="_a10"></a><a class="code hl_class" href="classDGtal_1_1SimpleMatrix.html">SimpleMatrix&lt;Component,3,3&gt;</a> Matrix;</div>
-<div class="line">  Matrix <a id="_a11" name="_a11"></a><a class="code hl_class" href="structA.html">A</a>; <a class="code hl_class" href="structA.html">A</a>.clear();</div>
+<div class="line">  Matrix A; A.<a id="a11" name="a11"></a><a class="code hl_function" href="classDGtal_1_1SimpleMatrix.html#a3caa17eb0ff9fa9464f6591b5e596d3c">clear</a>();</div>
 <div class="line">  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> nb = 0;</div>
 <div class="line">  RealVector G = RealVector::zero; <span class="comment">// center of gravity</span></div>
 <div class="line">  <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = itB; it != itE; ++it )</div>
@@ -189,13 +189,13 @@ The polyhedral surface approaching Al Capone digital object, for width=3/1.</div
 <div class="line">      p -= G;</div>
 <div class="line">      <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">Dimension</a> i = 0; i &lt; 3; ++i )</div>
 <div class="line">        <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">Dimension</a> j = 0; j &lt; 3; ++j )</div>
-<div class="line">          <a class="code hl_class" href="structA.html">A</a>.setComponent( i, j, <a class="code hl_class" href="structA.html">A</a>( i, j ) + p[ i ] * p[ j ] );</div>
+<div class="line">          A.setComponent( i, j, A( i, j ) + p[ i ] * p[ j ] );</div>
 <div class="line">    }</div>
 <div class="line">  <span class="comment">// A is Gram matrix. We look for V such that V^t A V / |V|^2 is</span></div>
 <div class="line">  <span class="comment">// minimal. It is thus the first eigenvalue.</span></div>
 <div class="line">  Matrix V;</div>
 <div class="line">  RealVector values;</div>
-<div class="line">  <a id="_a12" name="_a12"></a><a class="code hl_class" href="classDGtal_1_1EigenDecomposition.html">EigenDecomposition&lt;3,Component&gt;::getEigenDecomposition</a>( <a class="code hl_class" href="structA.html">A</a>, V, values );</div>
+<div class="line">  <a id="_a12" name="_a12"></a><a class="code hl_class" href="classDGtal_1_1EigenDecomposition.html">EigenDecomposition&lt;3,Component&gt;::getEigenDecomposition</a>( A, V, values );</div>
 <div class="line">  N = V.column( 0 ); <span class="comment">// first eigenvector;</span></div>
 <div class="line">  <span class="keywordtype">double</span> mu = 0.0;</div>
 <div class="line">  <span class="keywordflow">for</span> ( <a class="code hl_typedef" href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a> it = itB; it != itE; ++it )</div>
@@ -467,6 +467,7 @@ The polyhedral surface approaching Al Capone digital object, for width=3/1.</div
 <div class="ttc" id="aclassDGtal_1_1Mesh_html"><div class="ttname"><a href="classDGtal_1_1Mesh.html">DGtal::Mesh</a></div><div class="ttdoc">Aim: This class is defined to represent a surface mesh through a set of vertices and faces....</div><div class="ttdef"><b>Definition</b> <a href="Mesh_8h_source.html#l00091">Mesh.h:92</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1PolyscopeViewer_html"><div class="ttname"><a href="classDGtal_1_1PolyscopeViewer.html">DGtal::PolyscopeViewer</a></div><div class="ttdef"><b>Definition</b> <a href="PolyscopeViewer_8h_source.html#l00057">PolyscopeViewer.h:57</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html">DGtal::SimpleMatrix</a></div><div class="ttdoc">Aim: implements basic MxN Matrix services (M,N&gt;=1).</div><div class="ttdef"><b>Definition</b> <a href="SimpleMatrix_8h_source.html#l00075">SimpleMatrix.h:76</a></div></div>
+<div class="ttc" id="aclassDGtal_1_1SimpleMatrix_html_a3caa17eb0ff9fa9464f6591b5e596d3c"><div class="ttname"><a href="classDGtal_1_1SimpleMatrix.html#a3caa17eb0ff9fa9464f6591b5e596d3c">DGtal::SimpleMatrix::clear</a></div><div class="ttdeci">void clear()</div></div>
 <div class="ttc" id="aclassDGtal_1_1Surfaces_html"><div class="ttname"><a href="classDGtal_1_1Surfaces.html">DGtal::Surfaces</a></div><div class="ttdoc">Aim: A utility class for constructing surfaces (i.e. set of (n-1)-cells).</div><div class="ttdef"><b>Definition</b> <a href="Surfaces_8h_source.html#l00078">Surfaces.h:79</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1SurfelAdjacency_html"><div class="ttname"><a href="classDGtal_1_1SurfelAdjacency.html">DGtal::SurfelAdjacency</a></div><div class="ttdoc">Aim: Represent adjacencies between surfel elements, telling if it follows an interior to exterior ord...</div><div class="ttdef"><b>Definition</b> <a href="SurfelAdjacency_8h_source.html#l00065">SurfelAdjacency.h:66</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1Trace_html_a352b7160bf722e2f0bcbee5d0bad6ef3"><div class="ttname"><a href="classDGtal_1_1Trace.html#a352b7160bf722e2f0bcbee5d0bad6ef3">DGtal::Trace::beginBlock</a></div><div class="ttdeci">void beginBlock(const std::string &amp;keyword=&quot;&quot;)</div></div>
@@ -481,11 +482,10 @@ The polyhedral surface approaching Al Capone digital object, for width=3/1.</div
 <div class="ttc" id="agreedy-plane-segmentation-ex2_8cpp_html_a6d06fad433cff067dfcbbbf16d6e2dbf"><div class="ttname"><a href="greedy-plane-segmentation-ex2_8cpp.html#a6d06fad433cff067dfcbbbf16d6e2dbf">ConstIterator</a></div><div class="ttdeci">MyDigitalSurface::ConstIterator ConstIterator</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00090">greedy-plane-segmentation-ex2.cpp:90</a></div></div>
 <div class="ttc" id="agreedy-plane-segmentation-ex2_8cpp_html_ac49b0cfbe4d1466bd0b6ab2a3b2f703b"><div class="ttname"><a href="greedy-plane-segmentation-ex2_8cpp.html#ac49b0cfbe4d1466bd0b6ab2a3b2f703b">Visitor</a></div><div class="ttdeci">BreadthFirstVisitor&lt; MyDigitalSurface &gt; Visitor</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00094">greedy-plane-segmentation-ex2.cpp:94</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html_a8fc7012708b0416880a5c8b12dfdf9dd"><div class="ttname"><a href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a></div><div class="ttdeci">Trace trace</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
 <div class="ttc" id="apolyhedralizer_8cpp_html_afd3918f3eca46604e2195db2334bd800"><div class="ttname"><a href="polyhedralizer_8cpp.html#afd3918f3eca46604e2195db2334bd800">LSF</a></div><div class="ttdeci">double LSF(RealVector &amp;N, ConstIterator itB, ConstIterator itE)</div><div class="ttdef"><b>Definition</b> <a href="polyhedralizer_8cpp_source.html#l00123">polyhedralizer.cpp:123</a></div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="astructDGtal_1_1VolReader_html"><div class="ttname"><a href="structDGtal_1_1VolReader.html">DGtal::VolReader</a></div><div class="ttdoc">Aim: implements methods to read a &quot;Vol&quot; file format.</div><div class="ttdef"><b>Definition</b> <a href="VolReader_8h_source.html#l00089">VolReader.h:90</a></div></div>
 <div class="ttc" id="astructPairSorted2nd_html"><div class="ttname"><a href="structPairSorted2nd.html">PairSorted2nd</a></div><div class="ttdoc">[polyhedralizer-typedefs]</div><div class="ttdef"><b>Definition</b> <a href="polyhedralizer_8cpp_source.html#l00097">polyhedralizer.cpp:98</a></div></div>
 <div class="ttc" id="astructPairSorted2nd_html_a07f459cf0315e0cef7a0ba218befda97"><div class="ttname"><a href="structPairSorted2nd.html#a07f459cf0315e0cef7a0ba218befda97">PairSorted2nd::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const Self &amp;other) const</div><div class="ttdef"><b>Definition</b> <a href="polyhedralizer_8cpp_source.html#l00101">polyhedralizer.cpp:101</a></div></div>
@@ -509,7 +509,7 @@ The polyhedral surface approaching Al Capone digital object, for width=3/1.</div
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:11 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:15:41 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

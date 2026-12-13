@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -135,9 +135,9 @@ x^4-y^2z^2+z^4 \), etc. The number of variables is fixed at compilation time. Es
 Multivariate polynomial</h1>
 <h2><a class="anchor" id="dgtal_mpolynomial_sec1_1"></a>
 What is a multivariate polynomial ?</h2>
-<p><a class="el" href="structA.html">A</a> <em>multivariate</em> <em>monomial</em> is a product of powers of zero, one or several variables, like \( 1, x, x^2, xy, y^3, xy^2z, x^4y^4z^4
-\). Sometimes the coefficient in front of the monomial is also included in the definition of the monomial. <a class="el" href="structA.html">A</a> <em>multivariate</em> <em>polynomial</em> is a sum of products of a coefficient with a multivariate monomial.</p>
-<p><a class="el" href="structA.html">A</a> <em>polynomial</em> is a special case of multivariate polynomial where there is only one variable. The terms <em>variable</em> and <em>indeterminate</em> are synonymous. When you define a multivariate polynomial, you must precise its number of variables. The variables are numbered from 0 to <em>n</em> - 1, if <em>n</em> is the number of variables.</p>
+<p>A <em>multivariate</em> <em>monomial</em> is a product of powers of zero, one or several variables, like \( 1, x, x^2, xy, y^3, xy^2z, x^4y^4z^4
+\). Sometimes the coefficient in front of the monomial is also included in the definition of the monomial. A <em>multivariate</em> <em>polynomial</em> is a sum of products of a coefficient with a multivariate monomial.</p>
+<p>A <em>polynomial</em> is a special case of multivariate polynomial where there is only one variable. The terms <em>variable</em> and <em>indeterminate</em> are synonymous. When you define a multivariate polynomial, you must precise its number of variables. The variables are numbered from 0 to <em>n</em> - 1, if <em>n</em> is the number of variables.</p>
 <h2><a class="anchor" id="dgtal_mpolynomial_sec1_2"></a>
 The class MPolynomial</h2>
 <p>The class <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> is the base class for representing arbitrary multivariate polynomials, i.e. an element of \( K[X_0, ..., X_{-1}]
@@ -147,7 +147,7 @@ The class MPolynomial</h2>
 <div class="line">...</div>
 <div class="line">MPolynomial&lt;1,<span class="keywordtype">int</span>&gt; P1;</div>
 <div class="line">MPolynomial&lt;2,double&gt; P2;</div>
-</div><!-- fragment --><p>In fact, the complete polynomial type is <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, <a class="el" href="structA.html">A</a>&gt;, where <a class="el" href="structA.html">A</a> is an allocator for K, for example std::allocator&lt;K&gt;; this is also the default parameter. Usually this parameter does not need to be changed.</p>
+</div><!-- fragment --><p>In fact, the complete polynomial type is <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, A&gt;, where A is an allocator for K, for example std::allocator&lt;K&gt;; this is also the default parameter. Usually this parameter does not need to be changed.</p>
 <p>This is implemented recursively: <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K&gt; is a polynomial in one indeterminate with coefficients in <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n-1, K&gt;. The last instance, <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;0, K&gt;, is essentially equal to K.</p>
 <p>Generally, a multivariate polynomial is created by summing multivariate monomials and constants. The following snippet creates the 3-variate polynomial "durchblick", \( Pd(x,y,z) =
 x^3y+xz^3+y^3z+z^3+5z \). </p><div class="fragment"><div class="line">MPolynomial&lt;3, double&gt; Pd</div>
@@ -156,8 +156,8 @@ x^3y+xz^3+y^3z+z^3+5z \). </p><div class="fragment"><div class="line">MPolynomia
 <div class="line">+ mmonomial&lt;double&gt;( 0, 3, 1 )</div>
 <div class="line">+ mmonomial&lt;double&gt;( 0, 0, 3 )</div>
 <div class="line">+ 5 * mmonomial&lt;double&gt;( 0, 0, 1 );</div>
-</div><!-- fragment --><p><a class="el" href="structA.html">A</a> constant multivariate polynomial is created simply with: </p><div class="fragment"><div class="line">MPolynomial&lt;3, double&gt; Pc = 1.0;</div>
-</div><!-- fragment --><p>Creation is thus accomplished using the functions mmonomial&lt;K, <a class="el" href="structA.html">A</a>&gt;(e_0, ..., e_{n-1}), where <a class="el" href="structA.html">A</a> again is std::allocator&lt;K&gt; by default. This creates a polynomial of type <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, <a class="el" href="structA.html">A</a>&gt; which consists of exactly one monomial \( X_0^{e_0} * ... *
+</div><!-- fragment --><p>A constant multivariate polynomial is created simply with: </p><div class="fragment"><div class="line">MPolynomial&lt;3, double&gt; Pc = 1.0;</div>
+</div><!-- fragment --><p>Creation is thus accomplished using the functions mmonomial&lt;K, A&gt;(e_0, ..., e_{n-1}), where A again is std::allocator&lt;K&gt; by default. This creates a polynomial of type <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, A&gt; which consists of exactly one monomial \( X_0^{e_0} * ... *
 X_{n-1}^{e_{n-1}}\) having coefficient 1.</p>
 <p>Otherwise, polynomials are created through operations, derivations, etc.</p>
 <h2><a class="anchor" id="dgtal_mpolynomial_sec1_3"></a>
@@ -190,7 +190,7 @@ Interface of the class MPolynomial</h2>
          Q[2]         = 0
          Q[3]         = 0
          Q[4]         = 1 X_1 X_0</pre><ul>
-<li>MPolynomial::operator(): The polynomial can be evaluated using operator(). If f is of type <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, <a class="el" href="structA.html">A</a>&gt;, then f(x) with x of type S will return an object of type <a class="el" href="classDGtal_1_1MPolynomialEvaluator.html">MPolynomialEvaluator</a> &lt;n, K, <a class="el" href="structA.html">A</a>, S&gt;. This object can be casted to <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n-1, S&gt; to obtain f with the first indeterminate evaluated as x. Note that S must be a type to which elements of K can be casted. One can also continue evaluating with the <a class="el" href="classDGtal_1_1MPolynomialEvaluator.html">MPolynomialEvaluator</a> &lt;n, K, <a class="el" href="structA.html">A</a>, S&gt; object, yielding <a class="el" href="classDGtal_1_1MPolynomialEvaluatorImpl.html">MPolynomialEvaluatorImpl</a> &lt;k, K, ..., <a class="el" href="structA.html">A</a>, S&gt; objects, k &lt; n. These object hierarchy ensures that polynomial evaluation is efficient, i.e. after (good enough) optimization of the compiler, is essentially a block of code of (n-k+1) nested for-loops.</li>
+<li>MPolynomial::operator(): The polynomial can be evaluated using operator(). If f is of type <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n, K, A&gt;, then f(x) with x of type S will return an object of type <a class="el" href="classDGtal_1_1MPolynomialEvaluator.html">MPolynomialEvaluator</a> &lt;n, K, A, S&gt;. This object can be casted to <a class="el" href="classDGtal_1_1MPolynomial.html" title="Aim: Represents a multivariate polynomial, i.e. an element of , where K is some ring or field.">MPolynomial</a> &lt;n-1, S&gt; to obtain f with the first indeterminate evaluated as x. Note that S must be a type to which elements of K can be casted. One can also continue evaluating with the <a class="el" href="classDGtal_1_1MPolynomialEvaluator.html">MPolynomialEvaluator</a> &lt;n, K, A, S&gt; object, yielding <a class="el" href="classDGtal_1_1MPolynomialEvaluatorImpl.html">MPolynomialEvaluatorImpl</a> &lt;k, K, ..., A, S&gt; objects, k &lt; n. These object hierarchy ensures that polynomial evaluation is efficient, i.e. after (good enough) optimization of the compiler, is essentially a block of code of (n-k+1) nested for-loops.</li>
 </ul>
 <pre class="fragment">double v = Q(1)(2)(3); // evaluation at (x,y,z)=(1,2,3)
 </pre><ul>
@@ -358,7 +358,7 @@ Implicit polynomial surface (x^2+y^2+2*z^2-1)*(z^2x-0.1) between [-2,-2,-2] and 
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageMath.html">Mathematical package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:15 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

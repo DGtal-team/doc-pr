@@ -4,7 +4,7 @@ var searchData=
   ['name_1',['name',['../structDGtal_1_1WithQuantity.html#a3fff8087519ee99e7f477603cf7579be',1,'DGtal::WithQuantity']]],
   ['names_2',['names',['../structBenchInfo.html#ac01251c581b41994f78ded8fd0b8bc07',1,'BenchInfo']]],
   ['navy_3',['Navy',['../classDGtal_1_1Color.html#a10177101931f730aa6fb9de4a7dbcd79',1,'DGtal::Color']]],
-  ['nb_4',['nb',['../structA.html#a55a655e0cc1ef928fe8f1b578e4ba563',1,'A']]],
+  ['nb_4',['nb',['../struct__A.html#ad77f739f54ed01d1785c81666c2fbbf0',1,'_A']]],
   ['nb_5ffinite_5ffacets_5',['nb_finite_facets',['../structDGtal_1_1QuickHull.html#a529630257d2d7f984d6bf122db04ced2',1,'DGtal::QuickHull']]],
   ['nb_5fin_5fhull_6',['nb_in_hull',['../structDGtal_1_1detail_1_1GenericLatticeConvexHullComputers_3_01dim_00_01TCoordinateInteger_00_01TInternalInteger_00_011_01_4.html#ad0c0e9d3dd88b2cb7bb2c86c6103d77d',1,'DGtal::detail::GenericLatticeConvexHullComputers&lt; dim, TCoordinateInteger, TInternalInteger, 1 &gt;']]],
   ['nb_5finfinite_5ffacets_7',['nb_infinite_facets',['../structDGtal_1_1QuickHull.html#a2b2e11317b041ed145f0e770c6351832',1,'DGtal::QuickHull']]],

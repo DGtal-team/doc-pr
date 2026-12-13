@@ -15,7 +15,7 @@ var searchData=
   ['dgtal_20digital_20geometry_20tools_20and_20algorithms_20library_12',['DGtal - Digital Geometry Tools and Algorithms Library.',['../index.html',1,'']]],
   ['dgtal_20in_20my_20own_20project_13',['How to use DGtal in my own project ?',['../moduleHowToUseDGtal.html',1,'packageIntroduction']]],
   ['dgtal_20objects_14',['Display3D: a stream mechanism for displaying 3D DGtal objects',['../moduleDisplay3D.html',1,'packageIO']]],
-  ['dgtal_20python_20binding_15',['DGtal python binding',['../packagePython.html',1,'packageIntroduction']]],
+  ['dgtal_20python_20binding_15',['DGtal Python binding',['../packagePython.html',1,'index']]],
   ['dgtal_20using_20catch_16',['Unit test in DGtal using Catch',['../moduleCatch.html',1,'packageDev']]],
   ['dicom2vol_17',['dicom2vol',['http://dgtal.org/doc/tools/nightly/dicom2vol.html',1,'']]],
   ['differential_20calculus_20on_20polygonal_20surfaces_18',['Discrete differential calculus on polygonal surfaces',['../modulePolygonalCalculus.html',1,'packageDEC']]],

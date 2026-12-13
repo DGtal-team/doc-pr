@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -126,12 +126,12 @@ $(document).ready(function(){initNavTree('moduleCurvatureMeasures.html',''); ini
 <p>The following tests are related to this documentation: <a class="el" href="testCorrectedNormalCurrentComputer_8cpp.html">testCorrectedNormalCurrentComputer.cpp</a>, <a class="el" href="testNormalCycleComputer_8cpp.html">testNormalCycleComputer.cpp</a>.</p>
 <h1><a class="anchor" id="dgtal_curvature_measures_sec1"></a>
 Introduction to curvature measures</h1>
-<p>Curvature is an important geometric piece of information which has the drawback of being well defined only on smooth sets. Unfortunately, most geometric data are non-smooth (e.g. triangulated or polygonal surfaces, point clouds, polyhedra). <a class="el" href="structA.html">A</a> lot of works have thus aimed at generalizing curvatures to such sets, while guaranteeing that such definitions tend (in some sense) towards the classical smooth curvatures when working on finer and finer non smooth approximations of smooth data.</p>
+<p>Curvature is an important geometric piece of information which has the drawback of being well defined only on smooth sets. Unfortunately, most geometric data are non-smooth (e.g. triangulated or polygonal surfaces, point clouds, polyhedra). A lot of works have thus aimed at generalizing curvatures to such sets, while guaranteeing that such definitions tend (in some sense) towards the classical smooth curvatures when working on finer and finer non smooth approximations of smooth data.</p>
 <p>The seminal paper of Federer <a class="el" href="citelist.html#CITEREF_federer1959curvature">[52]</a> first defined <em>curvature</em> <em>measures</em> on sets with positive reach (which includes smooth and convex polyhedra, but not triangulated surfaces in general). Using the notion of Normal Cycle introduced by Wintgen <a class="el" href="citelist.html#CITEREF_wintgen1982normal">[122]</a>, the curvature measure principle was then extended to a wider class of objects including triangulations, digitized objects and subanalytic sets by Fu <a class="el" href="citelist.html#CITEREF_fu1994curvature">[60]</a>.</p>
 <p>The main idea of the <b>Normal</b> <b>Cycle</b> is to embed the shape into the Grassmann bundle, which encodes both positions and the normal cones. This embedding is itself piecewise smooth, and curvatures can be defined onto it by integration with the <em>invariant</em> <em>differential</em> <em>forms</em> (Lipschitz-Killing forms). This approach was used for instance by Cohen-Steiner and Morvan <a class="el" href="citelist.html#CITEREF_cohen2003restricted">[37]</a> <a class="el" href="citelist.html#CITEREF_cohen2006second">[38]</a> for triangulated surfaces, where they show stability of curvature measures for surface sampling with convergent normals. Extensions of such works to point clouds using offset surfaces were proposed by Chazal, Cohen-Steiner, Lieutier and Thibert in <a class="el" href="citelist.html#CITEREF_chazal2009stability">[25]</a>.</p>
-<p>However these methods do not provide consistent curvature estimates when the normal vector field of the discretization does not tend towards the normal vector field of the reference smooth surface. <a class="el" href="structA.html">A</a> famous example is the <a href="https://en.wikipedia.org/wiki/Schwarz_lantern">Schwarz lantern</a>. This is also the case of digital surfaces that are boundaries of pixel/voxel data in images. For these surfaces, even high resolution data implies only 4 (in 2D) or 6 (in 3D) possible normal vectors.</p>
+<p>However these methods do not provide consistent curvature estimates when the normal vector field of the discretization does not tend towards the normal vector field of the reference smooth surface. A famous example is the <a href="https://en.wikipedia.org/wiki/Schwarz_lantern">Schwarz lantern</a>. This is also the case of digital surfaces that are boundaries of pixel/voxel data in images. For these surfaces, even high resolution data implies only 4 (in 2D) or 6 (in 3D) possible normal vectors.</p>
 <p>This module therefore proposes an implementation of <b>corrected</b> <b>normal</b> <b>currents</b> to compute curvature measures onto quite general discrete surface data. The key idea is to replace the normal vector field of a surface <em>S</em> by another vector field <b>u</b> which we assume to be geometrically more meaningful. For instance if <em>S</em> is a digitization of a smooth surface <em>X</em>, one may take for <b>u</b> a local average of the naive normals of <em>X</em>.</p>
-<p>The general theory was proposed by Lachaud, Romon and Thibert in <a class="el" href="citelist.html#CITEREF_lachaud:hal-02193774">[76]</a>. It deals with piecewise \( C^{1,1} \) surfaces, with piecewise \( C^1 \) corrected normal vector field. <a class="el" href="structA.html">A</a> specialized version restricted to polygonal meshes equipped with a normal vector field defined by linear interpolation was presented in <a class="el" href="citelist.html#CITEREF_lachaud2020interpolated">[77]</a>, and leads to quite simple formulae.</p>
+<p>The general theory was proposed by Lachaud, Romon and Thibert in <a class="el" href="citelist.html#CITEREF_lachaud:hal-02193774">[76]</a>. It deals with piecewise \( C^{1,1} \) surfaces, with piecewise \( C^1 \) corrected normal vector field. A specialized version restricted to polygonal meshes equipped with a normal vector field defined by linear interpolation was presented in <a class="el" href="citelist.html#CITEREF_lachaud2020interpolated">[77]</a>, and leads to quite simple formulae.</p>
 <p>For instance, the <em>interpolated</em> <em>corrected</em> <em>curvature</em> <em>measures</em> take the following values on a triangle \( \tau_{ijk} \), with vertices <em>i</em>, <em>j</em>, <em>k:</em> </p>
 <p class="formulaDsp">
 \[
@@ -147,7 +147,7 @@ Introduction to curvature measures</h1>
 <p> where \( \langle \cdot \mid \cdot \rangle \) denotes the usual scalar product, \( \bar{\mathbf{u}}=\frac{1}{3}( \mathbf{u}_i + \mathbf{u}_j + \mathbf{u}_k )\).</p>
 <p>The measure \( \mu^{(0)} \) is the <em>corrected</em> <em>area</em> <em>density</em> of the given triangle, \( \mu^{(1)} \) is twice its <em>corrected</em> <em>mean</em> <em>curvature</em> <em>density</em>, \( \mu^{(2)} \) is its <em>corrected</em> <em>Gaussian</em> <em>curvature</em> <em>density</em>. The (anisotropic) measure \(
 \mu^{\mathbf{X},\mathbf{Y}} \) is the trace of the <em>corrected</em> <em>second</em> <em>fundamental</em> <em>form</em> along directions \( \mathbf{X} \) and \( \mathbf{Y} \). While the smooth second fundamental form is naturally a symmetric 2-tensor, there is no easy way to define tangent directions at a vertex, so the anisotropic measure depends on two 3D vectors; when \( \mathbf{X} \) and \( \mathbf{Y} \) are tangent, \( \mu^{\mathbf{X},\mathbf{Y}} \) is close to the second fundamental form applied to these vectors, while its value along normal direction tends to zero asymptotically.</p>
-<p>These measures are naturally extended to an arbitrary subset <em><a class="el" href="classB.html">B</a></em> of \( \mathbb{R}^3 \) by measuring its intersection ratio with each triangle \( \tau \) and by suming over all triangles of the mesh.</p>
+<p>These measures are naturally extended to an arbitrary subset <em>B</em> of \( \mathbb{R}^3 \) by measuring its intersection ratio with each triangle \( \tau \) and by suming over all triangles of the mesh.</p>
 <p class="formulaDsp">
 \[
 \mu^{(k)}( B ) = \sum_{\tau : \text{triangle} } \mu^{(k)}( \tau ) \frac{\mathrm{Area}( \tau \cap B )}{\mathrm{Area}(\tau)}.
@@ -199,7 +199,7 @@ Normal Cycle curvature measures</h2>
 Computed mean curvatures: min=0.189446 max=0.772277
 Expected Gaussian curvatures: min=-0.5 max=0.25
 Computed Gaussian curvatures: min=-0.682996 max=0.547296
-</pre><p><a class="el" href="structA.html">A</a> quite similar code allows you to compute anisotropic curvature measures (i.e. a kind of second fundamental form). You may extract from the returned tensor measure (using eigenvalues/eigenvectors) principal curvatures and principal directions, by using method <a class="el" href="structDGtal_1_1NormalCycleComputer.html#ac09864ae904bcbba14942ba370b5abb6">NormalCycleComputer::principalCurvatures</a>.</p>
+</pre><p>A quite similar code allows you to compute anisotropic curvature measures (i.e. a kind of second fundamental form). You may extract from the returned tensor measure (using eigenvalues/eigenvectors) principal curvatures and principal directions, by using method <a class="el" href="structDGtal_1_1NormalCycleComputer.html#ac09864ae904bcbba14942ba370b5abb6">NormalCycleComputer::principalCurvatures</a>.</p>
 <div class="fragment"><div class="line">  <span class="comment">// builds a NormalCycleComputer object onto the torus mesh</span></div>
 <div class="line">  NC nc( smesh );</div>
 <div class="line">  <span class="comment">// computes area, anisotropic XY curvature measures</span></div>
@@ -269,7 +269,7 @@ Interpolated Corrected Normal Current curvature measures</h2>
 <div class="line">  <span class="keyword">auto</span> mu0 = cnc.computeMu0();</div>
 <div class="line">  <span class="keyword">auto</span> mu1 = cnc.computeMu1();</div>
 <div class="line">  <span class="keyword">auto</span> mu2 = cnc.computeMu2();</div>
-</div><!-- fragment --><p><a class="el" href="structA.html">A</a> big advantage of (interpolated) Corrected Normal Current over Normal Cycle is that the induced mean and Gaussian curvature measures have meaning for arbitrary measuring set (even when the area of the set tends to zero. Therefore, if we wish to estimate mean and Gaussian curvatures at every face centroid (say), the following snippet shows how to do it, assuming a measuring ball radius of <code>R</code>:</p>
+</div><!-- fragment --><p>A big advantage of (interpolated) Corrected Normal Current over Normal Cycle is that the induced mean and Gaussian curvature measures have meaning for arbitrary measuring set (even when the area of the set tends to zero. Therefore, if we wish to estimate mean and Gaussian curvatures at every face centroid (say), the following snippet shows how to do it, assuming a measuring ball radius of <code>R</code>:</p>
 <div class="fragment"><div class="line">  <span class="comment">// estimates mean (H) and Gaussian (G) curvatures by measure normalization.</span></div>
 <div class="line">  std::vector&lt; double &gt; <a class="code hl_enumvalue" href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ac1d9f50f86825a1a2302ec2449c17196">H</a>( smesh.nbFaces() );</div>
 <div class="line">  std::vector&lt; double &gt; G( smesh.nbFaces() );</div>
@@ -288,7 +288,7 @@ Computed Gaussian curvatures: min=-0.5 max=0.25
 Computed mean curvatures: min=0.264763 max=0.622318
 Expected Gaussian curvatures: min=-0.5 max=0.25
 Computed Gaussian curvatures: min=-0.470473 max=0.244636
-</pre><p><a class="el" href="structA.html">A</a> quite similar code allows you to compute anisotropic curvature measures (i.e. a kind of second fundamental form). You may extract from the returned tensor measure (using eigenvalues/eigenvectors) principal curvatures and principal directions, by using method <a class="el" href="structDGtal_1_1CorrectedNormalCurrentComputer.html#ab2bc940118c947bedadb579b022779bd">CorrectedNormalCurrentComputer::principalCurvatures</a>.</p>
+</pre><p>A quite similar code allows you to compute anisotropic curvature measures (i.e. a kind of second fundamental form). You may extract from the returned tensor measure (using eigenvalues/eigenvectors) principal curvatures and principal directions, by using method <a class="el" href="structDGtal_1_1CorrectedNormalCurrentComputer.html#ab2bc940118c947bedadb579b022779bd">CorrectedNormalCurrentComputer::principalCurvatures</a>.</p>
 <div class="fragment"><div class="line">  <span class="comment">// builds a CorrectedNormalCurrentComputer object onto the mesh</span></div>
 <div class="line">  CNC cnc( smesh );</div>
 <div class="line">  <span class="comment">// computes area, anisotropic XY curvature measures</span></div>
@@ -401,7 +401,7 @@ Vertex-interpolated versus face-constant corrected normal current</h2>
 <h2><a class="anchor" id="dgtal_curvature_measures_sec24"></a>
 More on curvature measures</h2>
 <p><a class="el" href="structDGtal_1_1NormalCycleComputer.html" title="Aim: Utility class to compute curvatures measures induced by (1) the normal cycle induced by a Surfac...">NormalCycleComputer</a> and <a class="el" href="structDGtal_1_1CorrectedNormalCurrentComputer.html" title="Aim: Utility class to compute curvature measures induced by (1) a corrected normal current defined by...">CorrectedNormalCurrentComputer</a> provides methods that return measures, more precisely as <a class="el" href="structDGtal_1_1SurfaceMeshMeasure.html" title="Aim: stores an arbitrary measure on a SurfaceMesh object. The measure can be spread onto its vertices...">SurfaceMeshMeasure</a> objects. The values of measure may be arbitrary scalars, vectors or tensors. Here curvature measures are either scalars (like area, mean and Gaussian curvature measures) or tensors (anisotropic measures).</p>
-<p><a class="el" href="structA.html">A</a> <a class="el" href="structDGtal_1_1SurfaceMeshMeasure.html" title="Aim: stores an arbitrary measure on a SurfaceMesh object. The measure can be spread onto its vertices...">SurfaceMeshMeasure</a> provides several handy methods to evaluate measures wrt simple subsets of \( \mathbb{R}^3 \).</p>
+<p>A <a class="el" href="structDGtal_1_1SurfaceMeshMeasure.html" title="Aim: stores an arbitrary measure on a SurfaceMesh object. The measure can be spread onto its vertices...">SurfaceMeshMeasure</a> provides several handy methods to evaluate measures wrt simple subsets of \( \mathbb{R}^3 \).</p>
 <ul>
 <li><a class="el" href="structDGtal_1_1SurfaceMeshMeasure.html#aa1ba1f4053adfc637b5e40fde715cf49">SurfaceMeshMeasure::measure() const </a>returns the total measure, i.e. \(
   \mu(\mathbb{R^3}) \).</li>
@@ -483,7 +483,7 @@ CCNC and ICNC curvature measures on discretized polynomial surfaces</h2>
 <div class="line">  <span class="keyword">auto</span> params = SH::defaultParameters() | SHG::defaultParameters();</div>
 <div class="line">  params( <span class="stringliteral">&quot;t-ring&quot;</span>, 3 )( <span class="stringliteral">&quot;surfaceTraversal&quot;</span>, <span class="stringliteral">&quot;Default&quot;</span> );</div>
 <div class="line">  params( <span class="stringliteral">&quot;polynomial&quot;</span>, poly )( <span class="stringliteral">&quot;gridstep&quot;</span>, h );</div>
-<div class="line">  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -<a class="code hl_class" href="classB.html">B</a> )( <span class="stringliteral">&quot;maxAABB&quot;</span>, <a class="code hl_class" href="classB.html">B</a> );</div>
+<div class="line">  params( <span class="stringliteral">&quot;minAABB&quot;</span>, -B )( <span class="stringliteral">&quot;maxAABB&quot;</span>, B );</div>
 <div class="line">  params( <span class="stringliteral">&quot;offset&quot;</span>, 3.0 );</div>
 <div class="line">  <span class="keyword">auto</span> shape       = SH::makeImplicitShape3D( params );</div>
 <div class="line">  <span class="keyword">auto</span> <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>           = SH::getKSpace( params );</div>
@@ -500,7 +500,6 @@ CCNC and ICNC curvature measures on discretized polynomial surfaces</h2>
 <div class="line">  <span class="keyword">auto</span> <a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>     = SH::makeDigitalSurface( bimage, <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>, params );</div>
 <div class="line">  <span class="keyword">auto</span> surfels     = SH::getSurfelRange( <a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a>, params );</div>
 <div class="line">  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;- surface has &quot;</span> &lt;&lt; surfels.size()&lt;&lt; <span class="stringliteral">&quot; surfels.&quot;</span> &lt;&lt; std::endl;</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="adgtalCalculus-geodesic_8cpp_html_a74206273d94e57c9b5aa280170896031"><div class="ttname"><a href="dgtalCalculus-geodesic_8cpp.html#a74206273d94e57c9b5aa280170896031">surface</a></div><div class="ttdeci">CountedPtr&lt; SH3::DigitalSurface &gt; surface</div><div class="ttdef"><b>Definition</b> <a href="dgtalCalculus-geodesic_8cpp_source.html#l00066">dgtalCalculus-geodesic.cpp:66</a></div></div>
 <div class="ttc" id="atestCubicalComplex_8cpp_html_a2b87ed989d2519d025bd5d4fbcbac062"><div class="ttname"><a href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a></div><div class="ttdeci">KSpace K</div><div class="ttdef"><b>Definition</b> <a href="testCubicalComplex_8cpp_source.html#l00062">testCubicalComplex.cpp:62</a></div></div>
 </div><!-- fragment --><p>We build a <a class="el" href="structDGtal_1_1SurfaceMesh.html" title="Aim: Represents an embedded mesh as faces and a list of vertices. Vertices may be shared among faces ...">SurfaceMesh</a> object that represents exactly the digital surface.</p>
@@ -728,7 +727,7 @@ Accuracy comparison between II and interpolated CNC Gaussian curvature estimates
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

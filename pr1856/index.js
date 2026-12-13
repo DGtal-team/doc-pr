@@ -22,21 +22,6 @@ var index =
           [ "IO", "moduleIntroduction.html#dgtalintroPackagesIO", null ]
         ] ]
       ] ],
-      [ "DGtal python binding", "packagePython.html", [
-        [ "Installing and building the library", "packagePython.html#install_and_build", null ],
-        [ "Examples", "packagePython.html#code_example_python", [
-          [ "Topology example (Euler characteristics)", "packagePython.html#topology_example", null ],
-          [ "Geometrical Estimators (Curvature and normals)", "packagePython.html#shortcuts_examples_python", null ]
-        ] ],
-        [ "Documentation", "packagePython.html#documentation_python", [
-          [ "Base, Topology and Kernel", "packagePython.html#base_topology_kernel", null ],
-          [ "Python Shortcuts", "packagePython.html#shortcuts_python", [
-            [ "Classes", "packagePython.html#shortcuts_classes_python", null ],
-            [ "Functions", "packagePython.html#shortcuts_functions_python", null ],
-            [ "Helpers functions", "packagePython.html#shortcuts_helpers_python", null ]
-          ] ]
-        ] ]
-      ] ],
       [ "Building DGtal", "moduleBuildDGtal.html", [
         [ "Introduction and first build", "moduleBuildDGtal.html#intro", [
           [ "Build on Linux-based distributions", "moduleBuildDGtal.html#linux", null ],
@@ -182,6 +167,21 @@ var index =
         [ "Parameters", "moduleShortcuts.html#dgtal_shortcuts_ssec3_4", null ]
       ] ]
     ] ],
+    [ "DGtal Python binding", "packagePython.html", [
+      [ "Installing and building the library", "packagePython.html#install_and_build", null ],
+      [ "Examples", "packagePython.html#code_example_python", [
+        [ "Topology example (Euler characteristics)", "packagePython.html#topology_example", null ],
+        [ "Geometrical Estimators (Curvature and normals)", "packagePython.html#shortcuts_examples_python", null ]
+      ] ],
+      [ "Documentation", "packagePython.html#documentation_python", [
+        [ "Base, Topology and Kernel", "packagePython.html#base_topology_kernel", null ],
+        [ "Python Shortcuts", "packagePython.html#shortcuts_python", [
+          [ "Classes", "packagePython.html#shortcuts_classes_python", null ],
+          [ "Functions", "packagePython.html#shortcuts_functions_python", null ],
+          [ "Helpers functions", "packagePython.html#shortcuts_helpers_python", null ]
+        ] ]
+      ] ]
+    ] ],
     [ "Base package", "packageBase.html", [
       [ "Iterators and ranges", "moduleIteratorsRanges.html", [
         [ "Introduction to iterators", "moduleIteratorsRanges.html#secIteratorRangesIterators", null ],
@@ -192,6 +192,18 @@ var index =
           [ "Reverse iterator", "moduleIteratorsRanges.html#subsecIteratorRangesAdaptersReverse", null ],
           [ "On-line transformations", "moduleIteratorsRanges.html#subsecIteratorRangesAdaptersAdapters", null ],
           [ "Circulators", "moduleIteratorsRanges.html#subsecIteratorRangesAdaptersCirculators", null ]
+        ] ],
+        [ "Iterator Utilities", "moduleIteratorsRanges.html#secIteratorRangesUtils", [
+          [ "Useful functions", "moduleIteratorsRanges.html#subsecIteratorRangesUtilsFuns", null ],
+          [ "Categories and other associated types", "moduleIteratorsRanges.html#subsecIteratorRangesUtilsTags", null ],
+          [ "For developers: Tag dispatching", "moduleIteratorsRanges.html#subsecIteratorRangesUtilsTagsDispatching", null ],
+          [ "For developers: How to create new iterators ?", "moduleIteratorsRanges.html#subsecIteratorRangesUtilsTagsNew", null ],
+          [ "For developers: interface completion for classes with random-access iterators over points", "moduleIteratorsRanges.html#subsecIteratorRangeUtilsIteratorCompletion", null ],
+          [ "Concepts checking", "moduleIteratorsRanges.html#subsecIteratorRangesUtilsConcepts", null ]
+        ] ],
+        [ "Applications", "moduleIteratorsRanges.html#secIteratorRangesApps", [
+          [ "Iterators and ranges in the Geometry package", "moduleIteratorsRanges.html#secIteratorRangesAppsGeometry", null ],
+          [ "Iterators and ranges in the Image package", "moduleIteratorsRanges.html#secIteratorRangesAppsImage", null ]
         ] ]
       ] ],
       [ "Parameter passing, cloning and referencing", "moduleCloneAndReference.html", [

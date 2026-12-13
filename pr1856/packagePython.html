@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>DGtal: DGtal python binding</title>
+<title>DGtal: DGtal Python binding</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -99,7 +99,7 @@ $(document).ready(function(){initNavTree('packagePython.html',''); initResizable
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">DGtal python binding</div></div>
+  <div class="headertitle"><div class="title">DGtal Python binding</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="toc"><h3>Table of Contents</h3>
@@ -115,25 +115,22 @@ $(document).ready(function(){initNavTree('packagePython.html',''); initResizable
 </ul>
 </div>
 <div class="textblock"><dl class="section user"><dt>Package managers: </dt><dd>David Coeurjolly </dd></dl>
+<dl class="section user"><dt>Author(s) of this documentation: </dt><dd>Bastien Doignies, Pablo Hernandez-Cerdan, David Coeurjolly </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.2</dd></dl>
 <p><b>Package</b> <b>Overview</b> </p>
 <p>Since release 1.2, <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> has a partial python binding using <a href="https://github.com/pybind/pybind11">pybind11</a>. To install the python package, just use: </p><div class="fragment"><div class="line">pip install dgtal</div>
 </div><!-- fragment --><h1><a class="anchor" id="install_and_build"></a>
 Installing and building the library</h1>
-<p>For most use case, it is sufficient to install the library from its pypy repository.</p>
-<div class="fragment"><div class="line">pip install dgtal</div>
-</div><!-- fragment --><p>If it fails, it is also possible to build from sources. See []. In short:</p>
-<div class="fragment"><div class="line">git clone</div>
-<div class="line">cd <a class="code hl_namespace" href="namespaceDGtal.html">DGtal</a> &amp;&amp; mkdir build &amp;&amp; cd build</div>
-<div class="line">cmake .. -DDGTAL_WRAP_PYTHON=<a class="code hl_enumvalue" href="namespaceDGtal.html#a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e">ON</a></div>
-<div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
-<div class="ttc" id="anamespaceDGtal_html_a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e"><div class="ttname"><a href="namespaceDGtal.html#a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e">DGtal::ON</a></div><div class="ttdeci">@ ON</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00124">Common.h:124</a></div></div>
-</div><!-- fragment --><p>Which build the necessary shared library and copy the few plain python code; which may need to be further installed depending on your installation.</p>
+<p>For most use case, it is sufficient to install the library from its pypi repository using the <code>pip install dgtal</code>. If it fails, it is also possible to build from sources. In short, in the build folder: </p><div class="fragment"><div class="line">cmake .. -DDGTAL_WRAP_PYTHON=<a class="code hl_enumvalue" href="namespaceDGtal.html#a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e">ON</a></div>
+<div class="ttc" id="anamespaceDGtal_html_a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e"><div class="ttname"><a href="namespaceDGtal.html#a9f6cc75dc44e45506a66cd233e0deb41a7671a5416d92f37137f9999ca23dd65e">DGtal::ON</a></div><div class="ttdeci">@ ON</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00126">Common.h:126</a></div></div>
+</div><!-- fragment --><p> which build the necessary shared library and copy the few plain python code; which may need to be further installed depending on your installation.</p>
 <p>To import the module and access its functionalities:</p>
 <div class="fragment"><div class="line"><span class="keyword">import</span> dgtal</div>
 <div class="line">....</div>
-</div><!-- fragment --><h1><a class="anchor" id="code_example_python"></a>
+</div><!-- fragment --><dl class="section note"><dt>Note</dt><dd>The current Python package is only a partial binding of the C++ library. The strategy is twofold: A bottom-up approach: some fundamental classes has been ported (Domain, Point, <a class="el" href="classDGtal_1_1SpaceND.html">SpaceND</a>, <a class="el" href="classDGtal_1_1Object.html" title="Aim: An object (or digital object) represents a set in some digital space associated with a digital t...">Object</a>, Topology, Adjacency, Images ...). A top-down one: high-level functions from the <a class="el" href="classDGtal_1_1Shortcuts.html">Shortcuts</a> package are available for fast geometry processing of voxel sets and surfaces.</dd></dl>
+<h1><a class="anchor" id="code_example_python"></a>
 Examples</h1>
+<p>In this section, we provide some examples of usage of the python binding. For more examples, please refer to the <code>examples/python-examples/</code> folder in the <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> source code.</p>
 <h2><a class="anchor" id="topology_example"></a>
 Topology example (Euler characteristics)</h2>
 <div class="fragment"><div class="line"><span class="keyword">import</span> dgtal</div>
@@ -176,7 +173,7 @@ Topology example (Euler characteristics)</h2>
 <div class="ttc" id="aclassMyPointD_html"><div class="ttname"><a href="classMyPointD.html">MyPointD</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00346">testClone2.cpp:346</a></div></div>
 </div><!-- fragment --><h2><a class="anchor" id="shortcuts_examples_python"></a>
 Geometrical Estimators (Curvature and normals)</h2>
-<p>This example loads a binary image and computes integral invariant estimators and displays them within an interactive viewer. It mostly follows <a class="el" href="classDGtal_1_1Shortcuts.html" title="Aim: This class is used to simplify shape and surface creation. With it, you can create new shapes an...">Shortcuts</a> examples with a one-to-one mapping. <a class="el" href="structA.html">A</a> few other utilities are provided not to loop over elements in python.</p>
+<p>This example loads a binary image and computes integral invariant estimators and displays them within an interactive viewer. It mostly follows <a class="el" href="classDGtal_1_1Shortcuts.html" title="Aim: This class is used to simplify shape and surface creation. With it, you can create new shapes an...">Shortcuts</a> examples with a one-to-one mapping. A few other utilities are provided not to loop over elements in python.</p>
 <p>This example requires <a href="https://polyscope.run/py/">polyscope</a> to be installed</p>
 <div class="fragment"><div class="line"><span class="keyword">from</span> dgtal <span class="keyword">import</span> *</div>
 <div class="line"><span class="keyword">from</span> dgtal <span class="keyword">import</span> SH3</div>
@@ -387,8 +384,8 @@ Helpers functions</h3>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageIntroduction.html">Getting started</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

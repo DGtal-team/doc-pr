@@ -35,5 +35,5 @@ var searchData=
   ['processing_32',['Image processing',['http://dgtal.org/doc/tools/nightly/imageProcessing.html',1,'']]],
   ['project_33',['How to use DGtal in my own project ?',['../moduleHowToUseDGtal.html',1,'packageIntroduction']]],
   ['propagation_34',['Propagation',['../moduleDECPropagation.html',1,'packageDEC']]],
-  ['python_20binding_35',['DGtal python binding',['../packagePython.html',1,'packageIntroduction']]]
+  ['python_20binding_35',['DGtal Python binding',['../packagePython.html',1,'index']]]
 ];

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -523,10 +523,10 @@ $(document).ready(function(){initNavTree('testArithmeticalDSSConvexHull_8cpp_sou
 <div class="line"><a id="l00507" name="l00507"></a><span class="lineno">  507</span> </div>
 <div class="line"><a id="l00508" name="l00508"></a><span class="lineno">  508</span>  <span class="comment">//bounding DSS</span></div>
 <div class="line"><a id="l00509" name="l00509"></a><span class="lineno">  509</span>  <span class="keyword">typedef</span> <a class="code hl_class" href="classDGtal_1_1ArithmeticalDSS.html">ArithmeticalDSS&lt;Coordinate, Integer, DSL::foregroundAdjacency&gt;</a> DSS;</div>
-<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="structA.html">A</a>(0,0);</div>
+<div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> A(0,0);</div>
 <div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>  Position l = (2*aDSL.patternLength());</div>
-<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> <a class="code hl_class" href="classB.html">B</a> = aDSL.getPoint( aDSL.position(<a class="code hl_class" href="structA.html">A</a>) + l + 1 );</div>
-<div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>  DSS dss(aDSL.begin(<a class="code hl_class" href="structA.html">A</a>), aDSL.begin(<a class="code hl_class" href="classB.html">B</a>) );</div>
+<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>  <a class="code hl_class" href="classMyPointD.html">Point</a> B = aDSL.getPoint( aDSL.position(A) + l + 1 );</div>
+<div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>  DSS dss(aDSL.begin(A), aDSL.begin(B) );</div>
 <div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span> </div>
 <div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; dss &lt;&lt; std::endl;</div>
 <div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span> </div>
@@ -537,7 +537,7 @@ $(document).ready(function(){initNavTree('testArithmeticalDSSConvexHull_8cpp_sou
 <div class="line"><a id="l00521" name="l00521"></a><span class="lineno">  521</span> </div>
 <div class="line"><a id="l00522" name="l00522"></a><span class="lineno">  522</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; v &lt;&lt; lch.back() &lt;&lt; uch.back() &lt;&lt; std::endl;</div>
 <div class="line"><a id="l00523" name="l00523"></a><span class="lineno">  523</span> </div>
-<div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>  <span class="keywordflow">if</span> ( (uch.back() == <a class="code hl_class" href="structA.html">A</a>) &amp;&amp; (lch.back() == <a class="code hl_class" href="structA.html">A</a> - aDSL.shift()) )</div>
+<div class="line"><a id="l00524" name="l00524"></a><span class="lineno">  524</span>  <span class="keywordflow">if</span> ( (uch.back() == A) &amp;&amp; (lch.back() == A - aDSL.shift()) )</div>
 <div class="line"><a id="l00525" name="l00525"></a><span class="lineno">  525</span>    nbok++;</div>
 <div class="line"><a id="l00526" name="l00526"></a><span class="lineno">  526</span>  nb++;</div>
 <div class="line"><a id="l00527" name="l00527"></a><span class="lineno">  527</span>  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a9b36f5ab76b1945c8156cb4dba780bfb">info</a>() &lt;&lt; <span class="stringliteral">&quot;(&quot;</span> &lt;&lt; nbok &lt;&lt; <span class="stringliteral">&quot;/&quot;</span> &lt;&lt; nb &lt;&lt; <span class="stringliteral">&quot;) &quot;</span> &lt;&lt; std::endl;</div>
@@ -802,7 +802,6 @@ $(document).ready(function(){initNavTree('testArithmeticalDSSConvexHull_8cpp_sou
 <div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>}</div>
 </div>
 <div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span><span class="comment">//                                                                           //</span></div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1ArithmeticalDSS_html"><div class="ttname"><a href="classDGtal_1_1ArithmeticalDSS.html">DGtal::ArithmeticalDSS</a></div><div class="ttdoc">Aim: This class represents a naive (resp. standard) digital straight segment (DSS),...</div><div class="ttdef"><b>Definition</b> <a href="ArithmeticalDSS_8h_source.html#l00095">ArithmeticalDSS.h:96</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1LatticePolytope2D_html"><div class="ttname"><a href="classDGtal_1_1LatticePolytope2D.html">DGtal::LatticePolytope2D</a></div><div class="ttdoc">Aim: Represents a 2D polytope, i.e. a convex polygon, in the two-dimensional digital plane....</div><div class="ttdef"><b>Definition</b> <a href="LatticePolytope2D_8h_source.html#l00082">LatticePolytope2D.h:83</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1NaiveDSL_html"><div class="ttname"><a href="classDGtal_1_1NaiveDSL.html">DGtal::NaiveDSL</a></div><div class="ttdoc">Aim: This class is an alias of ArithmeticalDSS for naive DSL. It represents a naive digital straight ...</div><div class="ttdef"><b>Definition</b> <a href="ArithmeticalDSL_8h_source.html#l00777">ArithmeticalDSL.h:779</a></div></div>
@@ -821,7 +820,6 @@ $(document).ready(function(){initNavTree('testArithmeticalDSSConvexHull_8cpp_sou
 <div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
 <div class="ttc" id="anamespaceDGtal_html_a8fc7012708b0416880a5c8b12dfdf9dd"><div class="ttname"><a href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">DGtal::trace</a></div><div class="ttdeci">Trace trace</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="astructDGtal_1_1NumberTraits_html"><div class="ttname"><a href="structDGtal_1_1NumberTraits.html">DGtal::NumberTraits</a></div><div class="ttdoc">Aim: The traits class for all models of Cinteger.</div><div class="ttdef"><b>Definition</b> <a href="NumberTraits_8h_source.html#l00560">NumberTraits.h:562</a></div></div>
 <div class="ttc" id="atestArithmeticalDSSConvexHull_8cpp_html_a32db9e0bc5aa2d13f1d5f1fea017c3f4"><div class="ttname"><a href="testArithmeticalDSSConvexHull_8cpp.html#a32db9e0bc5aa2d13f1d5f1fea017c3f4">smartCHSubsegment</a></div><div class="ttdeci">DSL smartCHSubsegment(const DSL &amp;aDSL, typename DSL::Position x, typename DSL::Position y)</div><div class="ttdef"><b>Definition</b> <a href="testArithmeticalDSSConvexHull_8cpp_source.html#l00317">testArithmeticalDSSConvexHull.cpp:317</a></div></div>
 <div class="ttc" id="atestArithmeticalDSSConvexHull_8cpp_html_a36db8297140f416d09a47ee7ff9e87da"><div class="ttname"><a href="testArithmeticalDSSConvexHull_8cpp.html#a36db8297140f416d09a47ee7ff9e87da">comparisonLeftHull</a></div><div class="ttdeci">bool comparisonLeftHull(typename DSL::Coordinate a, typename DSL::Coordinate b)</div><div class="ttdef"><b>Definition</b> <a href="testArithmeticalDSSConvexHull_8cpp_source.html#l00195">testArithmeticalDSSConvexHull.cpp:195</a></div></div>
@@ -844,7 +842,7 @@ $(document).ready(function(){initNavTree('testArithmeticalDSSConvexHull_8cpp_sou
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a class="el" href="dir_2751d6f01b35f5fec7131f6adf42b522.html">geometry</a></li><li class="navelem"><a class="el" href="dir_b86e4cf1834dd6c00dc083be87b942a3.html">curves</a></li><li class="navelem"><a class="el" href="testArithmeticalDSSConvexHull_8cpp.html">testArithmeticalDSSConvexHull.cpp</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:33 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:04 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

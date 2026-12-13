@@ -1114,7 +1114,8 @@ var annotated_dup =
       [ "hash< DGtal::PointVector< dim, EuclideanRing, Container > >", "structstd_1_1hash_3_01DGtal_1_1PointVector_3_01dim_00_01EuclideanRing_00_01Container_01_4_01_4.html", "structstd_1_1hash_3_01DGtal_1_1PointVector_3_01dim_00_01EuclideanRing_00_01Container_01_4_01_4" ],
       [ "hash< DGtal::SignedKhalimskyCell< dim, TInteger > >", "structstd_1_1hash_3_01DGtal_1_1SignedKhalimskyCell_3_01dim_00_01TInteger_01_4_01_4.html", "structstd_1_1hash_3_01DGtal_1_1SignedKhalimskyCell_3_01dim_00_01TInteger_01_4_01_4" ]
     ] ],
-    [ "A", "structA.html", "structA" ],
+    [ "_A", "struct__A.html", "struct__A" ],
+    [ "_B", "class__B.html", "class__B" ],
     [ "A1", "structA1.html", "structA1" ],
     [ "AliasToConstRefMember", "structAliasToConstRefMember.html", "structAliasToConstRefMember" ],
     [ "AliasToCountedPtrOrPtrMember", "structAliasToCountedPtrOrPtrMember.html", "structAliasToCountedPtrOrPtrMember" ],
@@ -1126,7 +1127,6 @@ var annotated_dup =
     [ "ArrayXYOfLabelledMap", "classArrayXYOfLabelledMap.html", "classArrayXYOfLabelledMap" ],
     [ "ArrayXYOfList", "classArrayXYOfList.html", "classArrayXYOfList" ],
     [ "ArrayXYOfMap", "classArrayXYOfMap.html", "classArrayXYOfMap" ],
-    [ "B", "classB.html", "classB" ],
     [ "BallFunctor", "classBallFunctor.html", "classBallFunctor" ],
     [ "BallPredicate", "classBallPredicate.html", "classBallPredicate" ],
     [ "BenchDomain", "structBenchDomain.html", "structBenchDomain" ],

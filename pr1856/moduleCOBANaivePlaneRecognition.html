@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -128,7 +128,7 @@ What planes are recognized by the COBA algorithm ?</h1>
 <p>Instead of keeping this problem in \( R^2 \), the problem is cast in \( (hZ)^2 \), where the parameter <em>h</em> is the sampling step and is sufficiently small to capture a solution when there is one. When initializing the algorithm, the user must give the <em>diameter</em> of the set of points \( (\vec{P}_i) \) (here largest vector in \(\infty\) norm), see <a class="el" href="classDGtal_1_1COBANaivePlaneComputer.html#a17098fa05c7e9cf548d69283410c10e2">COBANaivePlaneComputer::init()</a>.</p>
 <p>It is proven that if \( 0 &lt; h &lt; 1/(2D^3) \), where <em>D</em> is the diameter, then if there is a solution, there is a rational solution with denominator less than \( 2D^3 \).</p>
 <p>The COBA algorithm uses therefore a 2D lattice polytope (a convex polygon with vertices at integer coordinates), and class <a class="el" href="classDGtal_1_1LatticePolytope2D.html" title="Aim: Represents a 2D polytope, i.e. a convex polygon, in the two-dimensional digital plane....">LatticePolytope2D</a>, to maintain the set of rational solutions. Experimentally, even for a great number of points (&lt;=100000), this convex set has generally fewer than 12 vertices (see <a class="el" href="moduleCOBANaivePlaneRecognition.html#moduleCOBANaivePlaneRecognition_sec3">Extracting plane characteristics</a>).</p>
-<p><a class="el" href="structA.html">A</a> drawback of the COBA algorithm is that it does <b>not</b> provide the <b>minimal</b> <b>characteristics</b> of the recognized plane. This is due to the sampling method. In practice, the extracted normal is close to the minimal (integer) one.</p>
+<p>A drawback of the COBA algorithm is that it does <b>not</b> provide the <b>minimal</b> <b>characteristics</b> of the recognized plane. This is due to the sampling method. In practice, the extracted normal is close to the minimal (integer) one.</p>
 <dl class="section note"><dt>Note</dt><dd>Another problem is that parameter \( \mu \) is also unknown. To cope with that problem, a given solution (the centroid) is picked up and the maximal and minimal bounds are computed from it. If for a new point the bounds are too big, then a new direction is chosen by following the gradient of the induced constraints, and the algorithm optimizes iteratively the direction so as to get a direction with feasible bounds or no solutions. All this is hidden to the user, but explains the worst-case complexity.</dd>
 <dd>
 You may have a look at <a class="el" href="packageArithmetic.html">Arithmetic package</a>, more precisely at module <a class="el" href="moduleLatticePolytope2D.html">Lattice polytopes in the digital plane ZxZ (convex polygons with vertices at integer coordinates)</a> to see how lattice polytopes are represented.</dd></dl>
@@ -183,7 +183,7 @@ Extracting plane characteristics</h1>
 Speed and computational complexity of COBA algorithm</h1>
 <p>It is not a trivial task to determine bounds on the computational complexity of this algorithm that depends only on the number of points <em>N</em>. Indeed, the determinant factor on the complexity is the number of times <em>k</em> that the plane parameters are updated. Another factor is the number of vertices <em>v</em> of the current convex set of solutions.</p>
 <ul>
-<li>The parameter <em>k</em> depends on the order of added point. It is related to the depth of bidimensional continued fraction of the plane normal (since each update corresponds to a refinement of the plane normal). <a class="el" href="structA.html">A</a> rule of thumb upper bound is some \( O(\log^2(D))
+<li>The parameter <em>k</em> depends on the order of added point. It is related to the depth of bidimensional continued fraction of the plane normal (since each update corresponds to a refinement of the plane normal). A rule of thumb upper bound is some \( O(\log^2(D))
   \), but experiments suggest a much lower bound.</li>
 <li>The parameter <em>v</em> seems mostly bounded in experiments. It is of course bounded by \( O(D^\frac{2}{3}) \), which is the 2D lattice polytope with the maximum number of sides in a D x D box. However, experiments suggest a more likely \( \log \log D \).</li>
 <li>Note also that each time a new point is inserted, we check if it has already been added. With std::set, this implies a \(O(\log N)\) cost.</li>
@@ -315,7 +315,7 @@ Application to greedy segmentation into digital planes</h1>
 <div class="ttc" id="aclassDGtal_1_1COBANaivePlaneComputer_html_af2772a864766a21ee7ab9538c6c8d66e"><div class="ttname"><a href="classDGtal_1_1COBANaivePlaneComputer.html#af2772a864766a21ee7ab9538c6c8d66e">DGtal::COBANaivePlaneComputer::extend</a></div><div class="ttdeci">bool extend(const Point &amp;p)</div></div>
 <div class="ttc" id="aclassDGtal_1_1Trace_html_ad8efd553b31277903be115e7aa256f74"><div class="ttname"><a href="classDGtal_1_1Trace.html#ad8efd553b31277903be115e7aa256f74">DGtal::Trace::progressBar</a></div><div class="ttdeci">void progressBar(const double currentValue, const double maximalValue)</div></div>
 <div class="ttc" id="aclassMyPointD_html"><div class="ttname"><a href="classMyPointD.html">MyPointD</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00346">testClone2.cpp:346</a></div></div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 <div class="ttc" id="astructSegmentedPlane_html_ad28b3aa6b5b4e66df71387b47088d6ab"><div class="ttname"><a href="structSegmentedPlane.html#ad28b3aa6b5b4e66df71387b47088d6ab">SegmentedPlane::plane</a></div><div class="ttdeci">NaivePlaneComputer plane</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00100">greedy-plane-segmentation-ex2.cpp:100</a></div></div>
 <div class="ttc" id="astructSegmentedPlane_html_ad4aa12cebcf0cd16cb8fcb6379a1bbb8"><div class="ttname"><a href="structSegmentedPlane.html#ad4aa12cebcf0cd16cb8fcb6379a1bbb8">SegmentedPlane::color</a></div><div class="ttdeci">Color color</div><div class="ttdef"><b>Definition</b> <a href="greedy-plane-segmentation-ex2_8cpp_source.html#l00101">greedy-plane-segmentation-ex2.cpp:101</a></div></div>
 </div><!-- fragment --><p>We display it using 3D viewers.</p>
@@ -354,7 +354,7 @@ What if you do not know the main axis beforehand ?</h1>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

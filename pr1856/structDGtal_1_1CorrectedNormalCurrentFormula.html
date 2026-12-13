@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -106,7 +106,7 @@ $(document).ready(function(){initNavTree('structDGtal_1_1CorrectedNormalCurrentF
 </div><!--header-->
 <div class="contents">
 
-<p>Aim: <a class="el" href="structA.html">A</a> helper class that provides static methods to compute corrected normal current formulas of curvatures.  
+<p>Aim: A helper class that provides static methods to compute corrected normal current formulas of curvatures.  
  <a href="structDGtal_1_1CorrectedNormalCurrentFormula.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="CorrectedNormalCurrentFormula_8h_source.html">DGtal/geometry/meshes/CorrectedNormalCurrentFormula.h</a>&gt;</code></p>
@@ -185,7 +185,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TRealPoint, typename TRealVector&gt;<br />
-struct DGtal::CorrectedNormalCurrentFormula&lt; TRealPoint, TRealVector &gt;</div><p>Aim: <a class="el" href="structA.html">A</a> helper class that provides static methods to compute corrected normal current formulas of curvatures. </p>
+struct DGtal::CorrectedNormalCurrentFormula&lt; TRealPoint, TRealVector &gt;</div><p>Aim: A helper class that provides static methods to compute corrected normal current formulas of curvatures. </p>
 <p>Description of class '<a class="el" href="structDGtal_1_1CorrectedNormalCurrentFormula.html" title="Aim: A helper class that provides static methods to compute corrected normal current formulas of curv...">CorrectedNormalCurrentFormula</a>' </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -194,7 +194,7 @@ struct DGtal::CorrectedNormalCurrentFormula&lt; TRealPoint, TRealVector &gt;</di
   </table>
   </dd>
 </dl>
-<p>Formula for interpolated measures on a triangle with vertices <a class="el" href="structA.html">A</a>, <a class="el" href="classB.html">B</a>, C, and normal vectors uA, uB, uC:</p>
+<p>Formula for interpolated measures on a triangle with vertices A, B, C, and normal vectors uA, uB, uC:</p>
 <p>MU0=-1/6*((uAz + uBz + uCz)*Bx - (uAz + uBz + uCz)*Cx)*Ay + 1/6*((uAz + uBz + uCz)*Ax - (uAz + uBz + uCz)*Cx)*By - 1/6*((uAz + uBz + uCz)*Ax - (uAz + uBz + uCz)*Bx)*Cy + 1/6*((uAy + uBy + uCy)*Bx - (uAy + uBy + uCy)*Cx - (uAx + uBx + uCx)*By + (uAx + uBx + uCx)*Cy)*Az - 1/6*((uAy + uBy + uCy)*Ax - (uAy + uBy + uCy)*Cx - (uAx + uBx + uCx)*Ay + (uAx + uBx + uCx)*Cy)*Bz + 1/6*((uAy + uBy + uCy)*Ax - (uAy + uBy + uCy)*Bx - (uAx + uBx + uCx)*Ay + (uAx + uBx + uCx)*By)*Cz</p>
 <p>Let UM=uA+uB+uC.</p>
 <p>MU0=-1/6*(uMz*Bx - uMz*Cx)*Ay + 1/6*(uMz*Ax - uMz*Cx)*By - 1/6*(uMz*Ax - uMz*Bx)*Cy + 1/6*(uMy*Bx - uMy*Cx - uMx*By + uMx*Cy)*Az - 1/6*(uMy*Ax - uMy*Cx - uMx*Ay + uMx*Cy)*Bz + 1/6*(uMy*Ax - uMy*Bx - uMx*Ay + uMx*By)*Cz</p>
@@ -202,8 +202,8 @@ struct DGtal::CorrectedNormalCurrentFormula&lt; TRealPoint, TRealVector &gt;</di
 <p>MU0=1/2*det( uM, B-A, C-A )</p>
 <p>MU1=1/6*((uBy - uCy)*uAz - (uAy + 2*uCy)*uBz + (uAy + 2*uBy)*uCz)*Ax + 1/6*((uBy + 2*uCy)*uAz - (uAy - uCy)*uBz - (2*uAy + uBy)*uCz)*Bx - 1/6*((2*uBy + uCy)*uAz - (2*uAy + uCy)*uBz - (uAy - uBy)*uCz)*Cx - 1/6*((uBx - uCx)*uAz - (uAx + 2*uCx)*uBz + (uAx + 2*uBx)*uCz)*Ay - 1/6*((uBx + 2*uCx)*uAz - (uAx - uCx)*uBz - (2*uAx + uBx)*uCz)*By + 1/6*((2*uBx + uCx)*uAz - (2*uAx + uCx)*uBz - (uAx - uBx)*uCz)*Cy + 1/6*((uBx - uCx)*uAy - (uAx + 2*uCx)*uBy + (uAx + 2*uBx)*uCy)*Az + 1/6*((uBx + 2*uCx)*uAy - (uAx - uCx)*uBy - (2*uAx + uBx)*uCy)*Bz - 1/6*((2*uBx + uCx)*uAy - (2*uAx + uCx)*uBy - (uAx - uBx)*uCy)*Cz</p>
 <p>This formula can also be written in a clearer form with determinants:</p>
-<p>6*MU1 = det(u_A+u_B+u_C,u_C-u_B,<a class="el" href="structA.html">A</a>) + det(u_A+u_B+u_C,u_A-u_C,<a class="el" href="classB.html">B</a>) + det(u_A+u_B+u_C,u_B-u_A,C)</p>
-<p>It follows that MU1=1/2( det(uM, u_C-u_B, <a class="el" href="structA.html">A</a>) + det(uM, u_A-u_C, <a class="el" href="classB.html">B</a>) + det(uM, u_B-u_A, C)</p>
+<p>6*MU1 = det(u_A+u_B+u_C,u_C-u_B,A) + det(u_A+u_B+u_C,u_A-u_C,B) + det(u_A+u_B+u_C,u_B-u_A,C)</p>
+<p>It follows that MU1=1/2( det(uM, u_C-u_B, A) + det(uM, u_A-u_C, B) + det(uM, u_B-u_A, C)</p>
 <p>Gaussian curvature measure is</p>
 <p>MU2=-1/2*uCx*uBy*uAz + 1/2*uBx*uCy*uAz + 1/2*uCx*uAy*uBz - 1/2*uAx*uCy*uBz - 1/2*uBx*uAy*uCz + 1/2*uAx*uBy*uCz</p>
 <p>which is simply MU2=1/2*det( uA, uB, uC )</p>
@@ -1683,7 +1683,7 @@ template&lt;typename TRealPoint , typename TRealVector &gt; </div>
 <div class="line"><span class="lineno">  526</span>          }</div>
 <div class="line"><span class="lineno">  527</span>      <span class="keywordflow">return</span> M;</div>
 <div class="line"><span class="lineno">  528</span>    }</div>
-<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00119">Common.h:119</a></div></div>
+<div class="ttc" id="anamespaceDGtal_html_a8fbe8c8d47ca5c36ced14284ac62613d"><div class="ttname"><a href="namespaceDGtal.html#a8fbe8c8d47ca5c36ced14284ac62613d">DGtal::Dimension</a></div><div class="ttdeci">DGtal::uint32_t Dimension</div><div class="ttdef"><b>Definition</b> <a href="Common_8h_source.html#l00121">Common.h:121</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="namespaceDGtal.html#a18ceabc071a958546b2e65cedb4ff342">DGtal::crossProduct()</a>.</p>
 
@@ -1908,7 +1908,7 @@ template&lt;typename TRealPoint , typename TRealVector &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="structDGtal_1_1CorrectedNormalCurrentFormula.html">CorrectedNormalCurrentFormula</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:46 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:18 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

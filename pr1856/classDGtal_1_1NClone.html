@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -140,9 +140,9 @@ Private Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
 class DGtal::NClone&lt; T &gt;</div><p>Tentative <a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a>. Performs without unnecessary duplicates "parameter -&gt; member data"</p><ul>
-<li>const <a class="el" href="structA.html">A</a> &amp; -&gt; <a class="el" href="structA.html">A</a></li>
-<li>const <a class="el" href="structA.html">A</a> &amp; -&gt; <a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a></li>
-<li><a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a> -&gt; <a class="el" href="structA.html">A</a></li>
+<li>const A &amp; -&gt; A</li>
+<li>const A &amp; -&gt; <a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a></li>
+<li><a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a> -&gt; A</li>
 <li><a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a> -&gt; <a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a> It uses an intermediate <a class="el" href="classDGtal_1_1CowPtr.html" title="Aim: Copy on write shared pointer.">CowPtr</a>, which forces dynamic allocation. This slows down too much for small objects. </li>
 </ul>
 
@@ -408,7 +408,7 @@ template&lt;typename T &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Cast operator to a T instance. This is only at this moment that the object is duplicated. This allows things like: <a class="el" href="structA.html">A</a> a2 = a1; where a1 is of type <a class="el" href="classDGtal_1_1NClone.html">NClone</a>. </p>
+<p>Cast operator to a T instance. This is only at this moment that the object is duplicated. This allows things like: A a2 = a1; where a1 is of type <a class="el" href="classDGtal_1_1NClone.html">NClone</a>. </p>
 
 <p class="definition">Definition at line <a class="el" href="testClone2_8cpp_source.html#l00100">100</a> of file <a class="el" href="testClone2_8cpp_source.html">testClone2.cpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  101</span>    { <span class="keywordflow">return</span> <a class="code hl_variable" href="classDGtal_1_1NClone.html#ac9a914c9913aa405e3807a94874a8c82">myCowPtr</a>.unique()</div>
@@ -495,7 +495,7 @@ template&lt;typename T &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1NClone.html">NClone</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:51 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:22 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

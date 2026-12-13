@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -368,7 +368,7 @@ Corrected Calculus using Estimated Normal Vectors</h1>
 </div>
    </td></tr>
 </table>
-<p>The functor <a class="el" href="structDGtal_1_1functors_1_1EmbedderFromNormalVectors.html" title="Functor that projects a face vertex of a surface mesh onto the tangent plane given by a per-face norm...">functors::EmbedderFromNormalVectors</a> can be used to implicitly project Face vertices onto the prescribed tangent plane. <a class="el" href="structA.html">A</a> classical usage is the following one:</p>
+<p>The functor <a class="el" href="structDGtal_1_1functors_1_1EmbedderFromNormalVectors.html" title="Functor that projects a face vertex of a surface mesh onto the tangent plane given by a per-face norm...">functors::EmbedderFromNormalVectors</a> can be used to implicitly project Face vertices onto the prescribed tangent plane. A classical usage is the following one:</p>
 <div class="fragment"><div class="line"><span class="comment">//A surface mesh. Eg. primal surface of a digital surface</span></div>
 <div class="line">SurfaceMesh&lt; Z3i::RealPoint, Z3i::RealVector &gt; <a class="code hl_variable" href="dgtalCalculus-bunny_8cpp.html#ae3ccdba7d575baf979261b4c02a6b9bb">surfmesh</a>(...);</div>
 <div class="line"> </div>
@@ -382,7 +382,7 @@ Corrected Calculus using Estimated Normal Vectors</h1>
 <div class="line">PolygonalCalculus&lt;Z3i::RealPoint,23i::RealVector&gt; <a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>(<a class="code hl_variable" href="dgtalCalculus-bunny_8cpp.html#ae3ccdba7d575baf979261b4c02a6b9bb">surfmesh</a>);</div>
 <div class="line"><a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>-&gt;setEmbedder( embedderFromNormals );</div>
 <div class="ttc" id="adgtalCalculus-bunny_8cpp_html_ae3ccdba7d575baf979261b4c02a6b9bb"><div class="ttname"><a href="dgtalCalculus-bunny_8cpp.html#ae3ccdba7d575baf979261b4c02a6b9bb">surfmesh</a></div><div class="ttdeci">SurfMesh surfmesh</div><div class="ttdef"><b>Definition</b> <a href="dgtalCalculus-bunny_8cpp_source.html#l00058">dgtalCalculus-bunny.cpp:58</a></div></div>
-</div><!-- fragment --><p> <a class="el" href="structA.html">A</a> complete code is given in the <a class="el" href="dgtalCalculus-geodesic_8cpp.html">dgtalCalculus-geodesic.cpp</a> example.</p>
+</div><!-- fragment --><p> A complete code is given in the <a class="el" href="dgtalCalculus-geodesic_8cpp.html">dgtalCalculus-geodesic.cpp</a> example.</p>
 <h1><a class="anchor" id="secLap"></a>
 Example: Solving a Laplace problem</h1>
 <p>Let suppose we want to solve the following Laplace problem for data interpolation:  </p><p class="formulaDsp">
@@ -488,7 +488,7 @@ Cache mechanisms and high-performance computing</h2>
 <div class="ttc" id="atestTriangulatedSurface_8cpp_html_aa7e89e659ae870a9963bb6109a53da62"><div class="ttname"><a href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a></div><div class="ttdeci">TriMesh::Face Face</div><div class="ttdef"><b>Definition</b> <a href="testTriangulatedSurface_8cpp_source.html#l00056">testTriangulatedSurface.cpp:56</a></div></div>
 </div><!-- fragment --><p> which could be time consuming as the internal operators may be computed several times.</p>
 <p>For high performance computations, we provide a generic cache mechanism to explicitly store all per face operators of a surface mesh (stored in a random access container).</p>
-<p><a class="el" href="structA.html">A</a> typical usage is </p><div class="fragment"><div class="line"><span class="keyword">auto</span> cacheSharp    = getOperatorCacheMatrix( [&amp;](<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a> f){ <span class="keywordflow">return</span>(<a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>.sharp(f);} );</div>
+<p>A typical usage is </p><div class="fragment"><div class="line"><span class="keyword">auto</span> cacheSharp    = getOperatorCacheMatrix( [&amp;](<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a> f){ <span class="keywordflow">return</span>(<a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>.sharp(f);} );</div>
 <div class="line"><span class="keyword">auto</span> cachefaceArea = getOperatorCacheMatrix( [&amp;](<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a> f){ <span class="keywordflow">return</span>(<a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>.faceArea(f);} );</div>
 <div class="line"><span class="keyword">auto</span> cacheP        = getOperatorCacheMatrix( [&amp;](<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#aa7e89e659ae870a9963bb6109a53da62">Face</a> f){ <span class="keywordflow">return</span>(<a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a>.P(f);} );</div>
 </div><!-- fragment --><p>Then, cached operators can be accessed and combined: </p><div class="fragment"><div class="line"><span class="keyword">auto</span> Mf =   cachefaceArea[f] * cacheU[f].transpose()*cacheU[f] + lambda * cacheP[f].transpose() * cacheP[f];</div>
@@ -499,7 +499,7 @@ Cache mechanisms and high-performance computing</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageDEC.html">DEC package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -135,7 +135,7 @@ Reading a grid curve from a file</h1>
 <div class="line">  inputStream.close();</div>
 </div><!-- fragment --><dl class="section note"><dt>Note</dt><dd>The coordinates of each point are assumed to be the digital coordinates of the 0-cells. These points are thus assumed to be 4-connected. The grid curve is assumed to be closed iff the first and last point are equal or 4-connected.</dd>
 <dd>
-<a class="el" href="structA.html">A</a> <a class="el" href="classDGtal_1_1IOException.html">DGtal::IOException</a> is raised in the case of IO errors and a <a class="el" href="classDGtal_1_1ConnectivityException.html">DGtal::ConnectivityException</a> is raised if the points are not 4-connected.</dd></dl>
+A <a class="el" href="classDGtal_1_1IOException.html">DGtal::IOException</a> is raised in the case of IO errors and a <a class="el" href="classDGtal_1_1ConnectivityException.html">DGtal::ConnectivityException</a> is raised if the points are not 4-connected.</dd></dl>
 <h1><a class="anchor" id="secttutofileGridCurveRanges2"></a>
 Displaying a grid curve with Board2D</h1>
 <p><a class="el" href="classDGtal_1_1Board2D.html" title="Aim: This class specializes a &#39;Board&#39; class so as to display DGtal objects more naturally (with &lt;&lt;)....">DGtal::Board2D</a> is a nice way of displaying many 2D objects. See <a class="el" href="moduleBoard2D.html">Board2D: a stream mechanism for displaying 2D digital objects</a> for further details.</p>
@@ -152,7 +152,7 @@ Displaying a grid curve with Board2D</h1>
 A small closed grid curve</div></div>
 <h1><a class="anchor" id="secttutofileGridCurveRanges3"></a>
 Ranges</h1>
-<p><a class="el" href="structA.html">A</a> same digital curve may be viewed in very different ways: either as an alternating sequence of cells, or as a sequence of points, or as a sequence of codes, and so one. Moreover, some processing algorithms require a specific type of elements: either 4-connected points, 8-connected points, grid edges, and so one. That is why the <a class="el" href="classDGtal_1_1GridCurve.html" title="Aim: describes, in a cellular space of dimension n, a closed or open sequence of signed d-cells (or d...">GridCurve</a> object provides many ranges, i.e. objects that provides services to iterate over a sequence of elements.</p>
+<p>A same digital curve may be viewed in very different ways: either as an alternating sequence of cells, or as a sequence of points, or as a sequence of codes, and so one. Moreover, some processing algorithms require a specific type of elements: either 4-connected points, 8-connected points, grid edges, and so one. That is why the <a class="el" href="classDGtal_1_1GridCurve.html" title="Aim: describes, in a cellular space of dimension n, a closed or open sequence of signed d-cells (or d...">GridCurve</a> object provides many ranges, i.e. objects that provides services to iterate over a sequence of elements.</p>
 <p>For instance, if you have to (or want to) work with 8-connected digital curves, you can get the grid curve inner points as follows:</p>
 <div class="fragment"><div class="line">  <a class="code hl_typedef" href="classDGtal_1_1GridCurve.html#a87afc16bfc83d8ac12bf20e8d864b038">Z2i::Curve::InnerPointsRange</a> r1 = c.getInnerPointsRange();</div>
 <div class="line">  aBoard &lt;&lt; r1;</div>
@@ -186,7 +186,7 @@ Required includes</h1>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageTutorials.html">Tutorials</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

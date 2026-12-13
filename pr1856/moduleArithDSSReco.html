@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -133,7 +133,7 @@ $(document).ready(function(){initNavTree('moduleArithDSSReco.html',''); initResi
 <p>Related examples are <a class="el" href="exampleArithmeticalDSL_8cpp.html">exampleArithmeticalDSL.cpp</a>, <a class="el" href="exampleArithmeticalDSS_8cpp.html">exampleArithmeticalDSS.cpp</a>, and <a class="el" href="exampleArithmeticalDSSComputer_8cpp.html">exampleArithmeticalDSSComputer.cpp</a></p>
 <h1><a class="anchor" id="moduleArithDSSReco-DSL"></a>
 Digital straight lines</h1>
-<p><a class="el" href="structA.html">A</a> <b>digital</b> <b>straight</b> <b>line</b> (DSL) of <b>slope</b> \( a/b \) (with \( a,b, \in \mathbb{Z} \), \( \gcd(a,b) = 1 \)), <b>intercept</b> \( \mu \in \mathbb{Z} \) and <b>thickness</b> \( \omega \in \mathbb{Z} \), which is conveniently denoted by \( D(a,b,\mu,\omega) \), is the set of digital points \( (x,y) \in \mathbb{Z}^2 \) such that \( \mu \leq ax - by &lt; \mu + \omega \) (Reveilles, 1991 <a class="el" href="citelist.html#CITEREF_Reveilles_1991_thesis">[104]</a>).</p>
+<p>A <b>digital</b> <b>straight</b> <b>line</b> (DSL) of <b>slope</b> \( a/b \) (with \( a,b, \in \mathbb{Z} \), \( \gcd(a,b) = 1 \)), <b>intercept</b> \( \mu \in \mathbb{Z} \) and <b>thickness</b> \( \omega \in \mathbb{Z} \), which is conveniently denoted by \( D(a,b,\mu,\omega) \), is the set of digital points \( (x,y) \in \mathbb{Z}^2 \) such that \( \mu \leq ax - by &lt; \mu + \omega \) (Reveilles, 1991 <a class="el" href="citelist.html#CITEREF_Reveilles_1991_thesis">[104]</a>).</p>
 <p>Any DSL such that \( \omega = \max(|a|,|b|) \) (resp. \( \omega = |a| + |b| \)) is said to be naive (resp. standard) and is simply 8-connected (resp. 4-connected) (Reveilles, 1991 <a class="el" href="citelist.html#CITEREF_Reveilles_1991_thesis">[104]</a>).</p>
 <p>For instance, the naive DSL \( D(2,5,0,5) \) is depicted below: </p><div class="image">
 <img src="NaiveDSL.png" alt=""/>
@@ -146,7 +146,7 @@ Standard DSL of same slope and same intercept</div></div>
 <p>From now on, let us assume that \( \omega \) is either equal to \(\max(|a|,|b|) \) (naive case) or to \( |a| + |b| \) (standard case). Then, any DSL is merely denoted by \( D(a,b,\mu) \).</p>
 <h2><a class="anchor" id="moduleArithDSSReco-DSL-Ex"></a>
 Short example</h2>
-<p><a class="el" href="structA.html">A</a> naive DSL can be declared and constructed as follows: </p><div class="fragment"><div class="line">  <span class="comment">// Construct a naive DSL from a, b, mu</span></div>
+<p>A naive DSL can be declared and constructed as follows: </p><div class="fragment"><div class="line">  <span class="comment">// Construct a naive DSL from a, b, mu</span></div>
 <div class="line">  NaiveDSL&lt;Integer&gt; line( 2, 5, 0 );</div>
 </div><!-- fragment --><p>Then, within a window defined by two points (called firstPoint and lastPoint below), you can iterate over the DSL points: </p><div class="fragment"><div class="line">  <span class="comment">// Draw the DSL points between firstPoint and lastPoint</span></div>
 <div class="line">  <span class="keywordflow">for</span> ( NaiveDSL&lt;Integer&gt;::ConstIterator</div>
@@ -254,10 +254,10 @@ To go further</h2>
 </table>
 <h1><a class="anchor" id="moduleArithDSSReco-DSS"></a>
 Digital straight segments</h1>
-<p>We have seen that the points of a DSL may be visited within a range bounded by two points. <a class="el" href="structA.html">A</a> <b>digital</b> <b>straight</b> <b>segment</b> (DSS) represents such a set of points.</p>
+<p>We have seen that the points of a DSL may be visited within a range bounded by two points. A <b>digital</b> <b>straight</b> <b>segment</b> (DSS) represents such a set of points.</p>
 <h2><a class="anchor" id="moduleArithDSSReco-DSS-Ex"></a>
 Short example</h2>
-<p><a class="el" href="structA.html">A</a> 8-connected naive DSS can be declared and constructed as follows: </p><div class="fragment"><div class="line">  <span class="comment">// Construct a naive DSS</span></div>
+<p>A 8-connected naive DSS can be declared and constructed as follows: </p><div class="fragment"><div class="line">  <span class="comment">// Construct a naive DSS</span></div>
 <div class="line">  NaiveDSS8&lt;Integer&gt; segment( 5, 8,                   <span class="comment">//slope</span></div>
 <div class="line">                              <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(0,0), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(8,5), <span class="comment">//ending points</span></div>
 <div class="line">                              <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(0,0), <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>(8,5), <span class="comment">//upper points</span></div>
@@ -577,7 +577,7 @@ Estimation of tangent direction</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

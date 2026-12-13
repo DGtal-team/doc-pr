@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -205,9 +205,9 @@ The usage of <code>T</code> <code>&amp;</code> or <code>T</code> <code>*</code> 
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classDGtal_1_1ConstAlias.html" title="Aim: This class encapsulates its parameter class so that to indicate to the user that the object/poin...">ConstAlias</a> </dd>
 <dd>
 <a class="el" href="classDGtal_1_1Clone.html" title="Aim: This class encapsulates its parameter class to indicate that the given parameter is required to ...">Clone</a></dd></dl>
-<p>It can be used as follows. Consider this simple example where class <em><a class="el" href="structA.html">A</a></em> is a big object.</p>
+<p>It can be used as follows. Consider this simple example where class <em>A</em> is a big object.</p>
 <div class="fragment"><div class="line"><span class="keyword">const</span> <span class="keywordtype">int</span> N = 10000;</div>
-<div class="line"><span class="keyword">struct </span><a class="code hl_class" href="structA.html">A</a> { ...</div>
+<div class="line"><span class="keyword">struct </span>A { ...</div>
 <div class="line">  <span class="keywordtype">int</span> table[N];</div>
 <div class="line">};</div>
 <div class="line"> </div>
@@ -219,19 +219,18 @@ The usage of <code>T</code> <code>&amp;</code> or <code>T</code> <code>*</code> 
 <div class="line"> </div>
 <div class="line"><span class="comment">// Only aliasing, but for a long lifetime.</span></div>
 <div class="line"><span class="keyword">struct </span>B1 {</div>
-<div class="line">  B1( <a class="code hl_class" href="structA.html">A</a> &amp; a ) <span class="comment">// ambiguous, cost is O(1) here and lifetime of a should exceed constructor.</span></div>
+<div class="line">  B1( A &amp; a ) <span class="comment">// ambiguous, cost is O(1) here and lifetime of a should exceed constructor.</span></div>
 <div class="line">  : myA( a ) {}</div>
 <div class="line">...</div>
-<div class="line">  <a class="code hl_class" href="structA.html">A</a> &amp; myA;</div>
+<div class="line">  A &amp; myA;</div>
 <div class="line">};</div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 </div><!-- fragment --><p>Sometimes it is very important that the developer that uses the library is conscious that an object, say <em>b</em>, may require that an instance <em>a</em> given as parameter should have a lifetime longer than <em>b</em> itself (case for an instance of <em>B1</em> above). Classes <a class="el" href="classDGtal_1_1Clone.html">Clone</a>, <a class="el" href="classDGtal_1_1Alias.html">Alias</a>, <a class="el" href="classDGtal_1_1ConstAlias.html">ConstAlias</a> exist for these reasons. The class above may be rewritten as follows.</p>
 <div class="fragment"><div class="line"><span class="comment">// Aliasing for a long lifetime is visible.</span></div>
 <div class="line"><span class="keyword">struct </span>B1_v2_1 {</div>
 <div class="line">  B1_v2_1( <a class="code hl_class" href="classDGtal_1_1Alias.html">Alias&lt;A&gt;</a> a ) <span class="comment">// not ambiguous, cost is O(1) here and lifetime of a should be long enough</span></div>
 <div class="line">  : myA( a ) {}</div>
 <div class="line">...</div>
-<div class="line">  <a class="code hl_class" href="structA.html">A</a> &amp; myA;</div>
+<div class="line">  A &amp; myA;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line"><span class="comment">// Aliasing for a long lifetime is visible.</span></div>
@@ -239,7 +238,7 @@ The usage of <code>T</code> <code>&amp;</code> or <code>T</code> <code>*</code> 
 <div class="line">  B1_v2_2( Alias&lt;A&gt; a ) <span class="comment">// not ambiguous, cost is O(1) here and lifetime of a should be long enough</span></div>
 <div class="line">  : myA( &amp;a ) {} <span class="comment">// Note the use of the address operator because of the pointer member</span></div>
 <div class="line">...</div>
-<div class="line">  <a class="code hl_class" href="structA.html">A</a>* myA;</div>
+<div class="line">  A* myA;</div>
 <div class="line">};</div>
 <div class="line"> </div>
 <div class="line"><span class="comment">// Aliasing for a long lifetime is visible.</span></div>
@@ -252,7 +251,7 @@ The usage of <code>T</code> <code>&amp;</code> or <code>T</code> <code>*</code> 
 <div class="line"> </div>
 <div class="line">...</div>
 <div class="line">A a1;</div>
-<div class="line">CountedPtr&lt;A&gt; cptr_a1( <span class="keyword">new</span> <a class="code hl_class" href="structA.html">A</a>( a1 ) );</div>
+<div class="line">CountedPtr&lt;A&gt; cptr_a1( <span class="keyword">new</span> A( a1 ) );</div>
 <div class="line">B1 ( a1 ); <span class="comment">// not duplicated</span></div>
 <div class="line">B1_v2_1 ( a1 ); <span class="comment">// not duplicated</span></div>
 <div class="line">B1_v2_2 ( a1 ); <span class="comment">// not duplicated</span></div>
@@ -900,7 +899,7 @@ template&lt;typename T &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespaceDGtal.html">DGtal</a></li><li class="navelem"><a class="el" href="classDGtal_1_1Alias.html">Alias</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:45 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:16 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

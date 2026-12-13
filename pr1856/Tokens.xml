@@ -22,12 +22,21 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>A</Name>
+      <Name>_A</Name>
       <APILanguage>c</APILanguage>
       <Type>tmplt</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
+    <Path>struct__A.html</Path>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_B</Name>
+      <APILanguage>c</APILanguage>
+      <Type>tmplt</Type>
+      <Scope>_B</Scope>
+    </TokenIdentifier>
+    <Path>class__B.html</Path>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -833,15 +842,6 @@
     </TokenIdentifier>
     <Path>structDGtal_1_1AxisDomainSplitter.html</Path>
     <DeclaredIn>DGtal/kernel/domains/DomainSplitter.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>B</Name>
-      <APILanguage>c</APILanguage>
-      <Type>tmplt</Type>
-      <Scope>B</Scope>
-    </TokenIdentifier>
-    <Path>classB.html</Path>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -14758,12 +14758,159 @@
   <Token>
     <TokenIdentifier>
       <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+    <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+    <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+    <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+    <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+    <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+    <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>aee5209397742722151ffcc0300f4db4d</Anchor>
+    <DeclaredIn>testPartialTemplateSpecialization.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
       <APILanguage>unknown</APILanguage>
       <Type>data</Type>
       <Scope>DGtal::LatticePolytope2D&lt; InternalSpace2 &gt;</Scope>
     </TokenIdentifier>
     <Path>classDGtal_1_1LatticePolytope2D.html</Path>
     <Anchor>a988498a2f784c823d830921abf6c7238</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>a19952c54d5bab1008b316ea7d02bbf37</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>af95dbd6b72011d07a46333817a184011</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>aee5209397742722151ffcc0300f4db4d</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -14937,26 +15084,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>_B</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::LatticePolytope2D</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1LatticePolytope2D.html</Path>
-    <Anchor>a79790e0da5d56aee322677e7fd3f893b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>_B</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::LatticePolytope2D&lt; InternalSpace2 &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1LatticePolytope2D.html</Path>
-    <Anchor>a79790e0da5d56aee322677e7fd3f893b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>_b</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -15017,6 +15144,37 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>_B</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::LatticePolytope2D</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1LatticePolytope2D.html</Path>
+    <Anchor>a79790e0da5d56aee322677e7fd3f893b</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_B</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>_B</Scope>
+    </TokenIdentifier>
+    <Path>class__B.html</Path>
+    <Anchor>a6942781b147c675c9ecc795d40bee603</Anchor>
+    <DeclaredIn>testPartialTemplateSpecialization.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_B</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::LatticePolytope2D&lt; InternalSpace2 &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1LatticePolytope2D.html</Path>
+    <Anchor>a79790e0da5d56aee322677e7fd3f893b</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>_B1</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -15064,6 +15222,36 @@
     </TokenIdentifier>
     <Path>classLibBoard_1_1Board.html</Path>
     <Anchor>a1e7bd3bf4c652bd42e31a07ad419b960</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_C</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>_A</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>ab6639056251c9175fd1e211520eeb129</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_C</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>_B</Scope>
+    </TokenIdentifier>
+    <Path>class__B.html</Path>
+    <Anchor>a9594fa3d709294bb00b9db59af191735</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>_C</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>_A&lt; TC, int &gt;</Scope>
+    </TokenIdentifier>
+    <Path>struct__A.html</Path>
+    <Anchor>ab6639056251c9175fd1e211520eeb129</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -16862,225 +17050,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::ChordNaivePlaneComputer::State</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1ChordNaivePlaneComputer_1_1State.html</Path>
-    <Anchor>ae2132b51275d93941fba913d6280dbd0</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::BoundedLatticePolytope</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1BoundedLatticePolytope.html</Path>
-    <Anchor>a8a3a76e31a55dc3f5ca31fffa99af01e</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::BoundedRationalPolytope</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1BoundedRationalPolytope.html</Path>
-    <Anchor>affc04655e1a696d6b255b4f3def5f531</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::PolygonalCalculus</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PolygonalCalculus.html</Path>
-    <Anchor>af914fd4f3434ad7c0beef5a23bc12d0b</Anchor>
-    <DeclaredIn>PolygonalCalculus.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::SphericalTriangle</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1SphericalTriangle.html</Path>
-    <Anchor>aaa2d97389077e0917fee3af7e1824868</Anchor>
-    <DeclaredIn>SphericalTriangle.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-    <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-    <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-    <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-    <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-    <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-    <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a09e1f616d7d0c697b57f89a4a574c60d</Anchor>
-    <DeclaredIn>testPartialTemplateSpecialization.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::ChordNaivePlaneComputer&lt; Space, InputPoint, InternalScalar &gt;::State</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1ChordNaivePlaneComputer_1_1State.html</Path>
-    <Anchor>ae2132b51275d93941fba913d6280dbd0</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::BoundedLatticePolytope&lt; Space &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1BoundedLatticePolytope.html</Path>
-    <Anchor>a8a3a76e31a55dc3f5ca31fffa99af01e</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a7ab996828938f34b6cc290cb46b9fa62</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ad1728e2934e260e34a984ce8a9ec6873</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>A</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a09e1f616d7d0c697b57f89a4a574c60d</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>a</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -17164,10 +17133,10 @@
       <Name>a</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a03ad43b960a76253883ace0ca42ac539</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a660a6dc361765f6208110b3c6597a677</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -17460,10 +17429,82 @@
       <Name>a</Name>
       <APILanguage>unknown</APILanguage>
       <Type>data</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a03ad43b960a76253883ace0ca42ac539</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a660a6dc361765f6208110b3c6597a677</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::ChordNaivePlaneComputer::State</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1ChordNaivePlaneComputer_1_1State.html</Path>
+    <Anchor>ae2132b51275d93941fba913d6280dbd0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::BoundedLatticePolytope</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1BoundedLatticePolytope.html</Path>
+    <Anchor>a8a3a76e31a55dc3f5ca31fffa99af01e</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::BoundedRationalPolytope</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1BoundedRationalPolytope.html</Path>
+    <Anchor>affc04655e1a696d6b255b4f3def5f531</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::PolygonalCalculus</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PolygonalCalculus.html</Path>
+    <Anchor>af914fd4f3434ad7c0beef5a23bc12d0b</Anchor>
+    <DeclaredIn>PolygonalCalculus.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::SphericalTriangle</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1SphericalTriangle.html</Path>
+    <Anchor>aaa2d97389077e0917fee3af7e1824868</Anchor>
+    <DeclaredIn>SphericalTriangle.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::ChordNaivePlaneComputer&lt; Space, InputPoint, InternalScalar &gt;::State</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1ChordNaivePlaneComputer_1_1State.html</Path>
+    <Anchor>ae2132b51275d93941fba913d6280dbd0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>A</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::BoundedLatticePolytope&lt; Space &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1BoundedLatticePolytope.html</Path>
+    <Anchor>a8a3a76e31a55dc3f5ca31fffa99af01e</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -19702,27 +19743,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>adjacency</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Object</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Object.html</Path>
-    <Anchor>a54054f176eb06c8558c4cf1865359909</Anchor>
-    <DeclaredIn>Object.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>adjacency</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Object&lt; FixtureDigitalTopology, FixtureDigitalSet &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Object.html</Path>
-    <Anchor>a54054f176eb06c8558c4cf1865359909</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Adjacency</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -19830,6 +19850,27 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1DomainAdjacency.html</Path>
     <Anchor>a1637528418cc61dff0f98b9894bec19c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>adjacency</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Object</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Object.html</Path>
+    <Anchor>a54054f176eb06c8558c4cf1865359909</Anchor>
+    <DeclaredIn>Object.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>adjacency</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Object&lt; FixtureDigitalTopology, FixtureDigitalSet &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Object.html</Path>
+    <Anchor>a54054f176eb06c8558c4cf1865359909</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -21461,36 +21502,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>any</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::IndexedListWithBlocks::BlockPointer</Scope>
-    </TokenIdentifier>
-    <Path>unionDGtal_1_1IndexedListWithBlocks_1_1BlockPointer.html</Path>
-    <Anchor>a5eb7f47db0c775dc8407f077b9c5da41</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>any</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::LabelledMap::BlockPointer</Scope>
-    </TokenIdentifier>
-    <Path>unionDGtal_1_1LabelledMap_1_1BlockPointer.html</Path>
-    <Anchor>a7058b90b466add1e6a0b21b1e87a7a0b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>any</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::LabelledMap&lt; Value, L, TWord, N, M &gt;::BlockPointer</Scope>
-    </TokenIdentifier>
-    <Path>unionDGtal_1_1LabelledMap_1_1BlockPointer.html</Path>
-    <Anchor>a7058b90b466add1e6a0b21b1e87a7a0b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Any</Name>
       <APILanguage>cpp</APILanguage>
       <Type>econst</Type>
@@ -21528,6 +21539,36 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1CubicalComplex.html</Path>
     <Anchor>ace655803b6d1411c4b04b106b8cae60ba021bd3f986f7643daafce35e8eb7b04c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>any</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::IndexedListWithBlocks::BlockPointer</Scope>
+    </TokenIdentifier>
+    <Path>unionDGtal_1_1IndexedListWithBlocks_1_1BlockPointer.html</Path>
+    <Anchor>a5eb7f47db0c775dc8407f077b9c5da41</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>any</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::LabelledMap::BlockPointer</Scope>
+    </TokenIdentifier>
+    <Path>unionDGtal_1_1LabelledMap_1_1BlockPointer.html</Path>
+    <Anchor>a7058b90b466add1e6a0b21b1e87a7a0b</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>any</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::LabelledMap&lt; Value, L, TWord, N, M &gt;::BlockPointer</Scope>
+    </TokenIdentifier>
+    <Path>unionDGtal_1_1LabelledMap_1_1BlockPointer.html</Path>
+    <Anchor>a7058b90b466add1e6a0b21b1e87a7a0b</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -21714,50 +21755,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>arc</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::PolygonalSurface</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PolygonalSurface.html</Path>
-    <Anchor>a5db040c9bdaede4c98cce1edc6bc7956</Anchor>
-    <DeclaredIn>PolygonalSurface.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>arc</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::TriangulatedSurface</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1TriangulatedSurface.html</Path>
-    <Anchor>a2e058cf9a8277bd42daa1fa0929766c4</Anchor>
-    <DeclaredIn>TriangulatedSurface.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>arc</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSurface</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSurface.html</Path>
-    <Anchor>a2efc999809e351fac7640a348919dad4</Anchor>
-    <DeclaredIn>DigitalSurface.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>arc</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::IndexedDigitalSurface</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1IndexedDigitalSurface.html</Path>
-    <Anchor>aa174c0e7251e3f5e71650bb5a0de6cca</Anchor>
-    <DeclaredIn>IndexedDigitalSurface.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Arc</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -21858,6 +21855,50 @@
     <Path>structLibBoard_1_1Arc.html</Path>
     <Anchor>ae6e4ed44cf06d15f70142d843f04a0ee</Anchor>
     <DeclaredIn>Board/Shapes.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>arc</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::PolygonalSurface</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PolygonalSurface.html</Path>
+    <Anchor>a5db040c9bdaede4c98cce1edc6bc7956</Anchor>
+    <DeclaredIn>PolygonalSurface.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>arc</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::TriangulatedSurface</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1TriangulatedSurface.html</Path>
+    <Anchor>a2e058cf9a8277bd42daa1fa0929766c4</Anchor>
+    <DeclaredIn>TriangulatedSurface.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>arc</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSurface</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSurface.html</Path>
+    <Anchor>a2efc999809e351fac7640a348919dad4</Anchor>
+    <DeclaredIn>DigitalSurface.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>arc</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::IndexedDigitalSurface</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1IndexedDigitalSurface.html</Path>
+    <Anchor>aa174c0e7251e3f5e71650bb5a0de6cca</Anchor>
+    <DeclaredIn>IndexedDigitalSurface.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -22027,16 +22068,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Area</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::FMM</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1FMM.html</Path>
-    <Anchor>a17151cdd3c0b4b5ed59b4f72f0b9b2dd</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>area</Name>
       <APILanguage>cpp</APILanguage>
       <Type>func</Type>
@@ -22155,6 +22186,16 @@
     <Path>classDynArrayXYOfLabelledMap.html</Path>
     <Anchor>a82df23e87e3d7d5bb4aa632e54e0305f</Anchor>
     <DeclaredIn>testMultiMap-benchmark.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Area</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::FMM</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1FMM.html</Path>
+    <Anchor>a17151cdd3c0b4b5ed59b4f72f0b9b2dd</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -25857,17 +25898,6 @@
   <Token>
     <TokenIdentifier>
       <Name>B</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>B</Scope>
-    </TokenIdentifier>
-    <Path>classB.html</Path>
-    <Anchor>ab91d43c8217174ea114d3ffd00189dab</Anchor>
-    <DeclaredIn>testPartialTemplateSpecialization.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>B</Name>
       <APILanguage>unknown</APILanguage>
       <Type>data</Type>
       <Scope>DGtal::ChordNaivePlaneComputer&lt; Space, InputPoint, InternalScalar &gt;::State</Scope>
@@ -26582,128 +26612,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::DigitalSurface::Arc</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1DigitalSurface_1_1Arc.html</Path>
-    <Anchor>aa7ea3ca7e711f11e537cb1a3c3e3d5e9</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>ConfigPointPredicate</Scope>
-    </TokenIdentifier>
-    <Path>structConfigPointPredicate.html</Path>
-    <Anchor>a731424d803d0607b455231b05633bce4</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Circulator</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Circulator.html</Path>
-    <Anchor>a633078547af220f931734c5a9e8015bd</Anchor>
-    <DeclaredIn>Circulator.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-    <DeclaredIn>PointVector.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; 2, Integer &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; 3, InternalInteger &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; 3, InternalScalar &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; dim, InternalInteger &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; dim, Integer &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; Space::dimension, Real &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; 2, double &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>base</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::PointVector&lt; 3, double &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PointVector.html</Path>
-    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Base</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -26861,6 +26769,128 @@
     </TokenIdentifier>
     <Path>structDGtal_1_1CubicalComplex_1_1Iterator.html</Path>
     <Anchor>a267a61f09514dd88b5da348a9ba76318</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::DigitalSurface::Arc</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1DigitalSurface_1_1Arc.html</Path>
+    <Anchor>aa7ea3ca7e711f11e537cb1a3c3e3d5e9</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>ConfigPointPredicate</Scope>
+    </TokenIdentifier>
+    <Path>structConfigPointPredicate.html</Path>
+    <Anchor>a731424d803d0607b455231b05633bce4</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Circulator</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Circulator.html</Path>
+    <Anchor>a633078547af220f931734c5a9e8015bd</Anchor>
+    <DeclaredIn>Circulator.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+    <DeclaredIn>PointVector.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; 2, Integer &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; 3, InternalInteger &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; 3, InternalScalar &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; dim, InternalInteger &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; dim, Integer &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; Space::dimension, Real &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; 2, double &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>base</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::PointVector&lt; 3, double &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PointVector.html</Path>
+    <Anchor>a20694701864ca3edbcbe8cf0fe706814</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -29328,16 +29358,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>BELOW</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>econst</Type>
-      <Scope>DGtal::DSLSubsegment</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DSLSubsegment.html</Path>
-    <Anchor>a778a5fd4a2b9612b2060e3643a2c62b6a33484de28756b3589a5fa8bbc07b643b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>below</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -29355,6 +29375,16 @@
     </TokenIdentifier>
     <Path>structDGtal_1_1QuickHull_1_1Facet.html</Path>
     <Anchor>a6b8bca97a4d5da10772255a15dd0b690</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>BELOW</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>econst</Type>
+      <Scope>DGtal::DSLSubsegment</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DSLSubsegment.html</Path>
+    <Anchor>a778a5fd4a2b9612b2060e3643a2c62b6a33484de28756b3589a5fa8bbc07b643b</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -29644,6 +29674,28 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>bin</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::SpatialCubicalSubdivision</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1SpatialCubicalSubdivision.html</Path>
+    <Anchor>aca091a47f6e776926e18f0587a7ecc8b</Anchor>
+    <DeclaredIn>SpatialCubicalSubdivision.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>bin</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Histogram</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Histogram.html</Path>
+    <Anchor>aee04880de18595d83fa52d77d16a38bc</Anchor>
+    <DeclaredIn>Histogram.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>Bin</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -29671,28 +29723,6 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1Histogram.html</Path>
     <Anchor>a443e1cd4e12c59a8f8ed3d6127c9794d</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>bin</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::SpatialCubicalSubdivision</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1SpatialCubicalSubdivision.html</Path>
-    <Anchor>aca091a47f6e776926e18f0587a7ecc8b</Anchor>
-    <DeclaredIn>SpatialCubicalSubdivision.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>bin</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Histogram</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Histogram.html</Path>
-    <Anchor>aee04880de18595d83fa52d77d16a38bc</Anchor>
-    <DeclaredIn>Histogram.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -30533,6 +30563,16 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>Blue</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::Color</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Color.html</Path>
+    <Anchor>aa42bc87bfec756eee51bc6bcdcf2d92e</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>blue</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -30552,16 +30592,6 @@
     <Path>classDGtal_1_1Color.html</Path>
     <Anchor>a1a2f6ae05d9b588ab17d315f67161df0</Anchor>
     <DeclaredIn>Color.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Blue</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::Color</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Color.html</Path>
-    <Anchor>aa42bc87bfec756eee51bc6bcdcf2d92e</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -43925,16 +43955,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>BoundingBox</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>econst</Type>
-      <Scope>LibBoard::Board</Scope>
-    </TokenIdentifier>
-    <Path>classLibBoard_1_1Board.html</Path>
-    <Anchor>a77cdb88a32ac2d3ad62baef58353bfc2af144212fe6448c8c8a41644a48c6c8ff</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>boundingBox</Name>
       <APILanguage>cpp</APILanguage>
       <Type>func</Type>
@@ -44031,6 +44051,16 @@
     <Path>structLibBoard_1_1Text.html</Path>
     <Anchor>a1d9dee2c656c9220025994fef41aef26</Anchor>
     <DeclaredIn>Board/Shapes.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>BoundingBox</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>econst</Type>
+      <Scope>LibBoard::Board</Scope>
+    </TokenIdentifier>
+    <Path>classLibBoard_1_1Board.html</Path>
+    <Anchor>a77cdb88a32ac2d3ad62baef58353bfc2af144212fe6448c8c8a41644a48c6c8ff</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -44332,26 +44362,6 @@
     <TokenIdentifier>
       <Name>C</Name>
       <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>A</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a1fd0f648b54e4425d422982251794b27</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>C</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>B</Scope>
-    </TokenIdentifier>
-    <Path>classB.html</Path>
-    <Anchor>a8fdbc45bce193ab1c095d6545cddca09</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>C</Name>
-      <APILanguage>cpp</APILanguage>
       <Type>data</Type>
       <Scope>DGtal::ChordNaivePlaneComputer::State</Scope>
     </TokenIdentifier>
@@ -44378,16 +44388,6 @@
     </TokenIdentifier>
     <Path>structDGtal_1_1ChordNaivePlaneComputer_1_1State.html</Path>
     <Anchor>a9ea9a846cc79971f6f9ee9ab596305de</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>C</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a1fd0f648b54e4425d422982251794b27</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -53070,6 +53070,26 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>CLOSED</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>econst</Type>
+      <Scope>DGtal::KhalimskySpaceND</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
+    <Anchor>ab1e57d8bd06fd2d995555de82b39d959a6517952369441939afd034a920e523f0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>CLOSED</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>econst</Type>
+      <Scope>DGtal::KhalimskySpaceND&lt; dimAmbient, DGtal::int32_t &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
+    <Anchor>ab1e57d8bd06fd2d995555de82b39d959a6517952369441939afd034a920e523f0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>closed</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -53088,26 +53108,6 @@
     <Path>structLibBoard_1_1Path.html</Path>
     <Anchor>a8f3d022c6f3161f385a5c079fee29b50</Anchor>
     <DeclaredIn>Path.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>CLOSED</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>econst</Type>
-      <Scope>DGtal::KhalimskySpaceND</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
-    <Anchor>ab1e57d8bd06fd2d995555de82b39d959a6517952369441939afd034a920e523f0</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>CLOSED</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>econst</Type>
-      <Scope>DGtal::KhalimskySpaceND&lt; dimAmbient, DGtal::int32_t &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
-    <Anchor>ab1e57d8bd06fd2d995555de82b39d959a6517952369441939afd034a920e523f0</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -53407,47 +53407,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>closure</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::CubicalComplex</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
-    <DeclaredIn>CubicalComplex.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>closure</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::CubicalComplex&lt; TKSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>closure</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::CubicalComplex&lt; KSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>closure</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::CubicalComplex&lt; KSpace, FixtureMap &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Closure</Name>
       <APILanguage>cpp</APILanguage>
       <Type>enum</Type>
@@ -53495,6 +53454,47 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
     <Anchor>ab1e57d8bd06fd2d995555de82b39d959</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>closure</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::CubicalComplex</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
+    <DeclaredIn>CubicalComplex.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>closure</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::CubicalComplex&lt; TKSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>closure</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::CubicalComplex&lt; KSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>closure</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::CubicalComplex&lt; KSpace, FixtureMap &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>a143cddfcdbcd8b137a576c12acb41f39</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -53655,16 +53655,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Code</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::OneBalancedWordComputer</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1OneBalancedWordComputer.html</Path>
-    <Anchor>aa776bb6434b813e1eff09c01e1425c55</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>code</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -53683,6 +53673,16 @@
     <Path>classDGtal_1_1FreemanChain.html</Path>
     <Anchor>a10ca9df6c20a52a99cc001dd9e553b1b</Anchor>
     <DeclaredIn>FreemanChain.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Code</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::OneBalancedWordComputer</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1OneBalancedWordComputer.html</Path>
+    <Anchor>aa776bb6434b813e1eff09c01e1425c55</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -54028,26 +54028,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>color</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::DisplayStyle</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1DisplayStyle.html</Path>
-    <Anchor>a474debab8d05b1c99deb1dd706d04581</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>color</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>SegmentedPlane</Scope>
-    </TokenIdentifier>
-    <Path>structSegmentedPlane.html</Path>
-    <Anchor>ad4aa12cebcf0cd16cb8fcb6379a1bbb8</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Color</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -54113,6 +54093,26 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>color</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::DisplayStyle</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1DisplayStyle.html</Path>
+    <Anchor>a474debab8d05b1c99deb1dd706d04581</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>color</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>SegmentedPlane</Scope>
+    </TokenIdentifier>
+    <Path>structSegmentedPlane.html</Path>
+    <Anchor>ad4aa12cebcf0cd16cb8fcb6379a1bbb8</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>ColorBrightnessColorMap</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -54146,6 +54146,17 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>colormap</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::TickedColorMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1TickedColorMap.html</Path>
+    <Anchor>ab08f2135f28ccd03c90c1e7bed05fb7c</Anchor>
+    <DeclaredIn>TickedColorMap.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>ColorMap</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -54173,17 +54184,6 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1TickedColorMap.html</Path>
     <Anchor>acef8481320becf60fe2e0fba01052ad6</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>colormap</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::TickedColorMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1TickedColorMap.html</Path>
-    <Anchor>ab08f2135f28ccd03c90c1e7bed05fb7c</Anchor>
-    <DeclaredIn>TickedColorMap.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -54499,26 +54499,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Compare</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::STLMapToVertexMapAdapter</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1STLMapToVertexMapAdapter.html</Path>
-    <Anchor>a96bff2eee24abc955198b16cbad10d68</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Compare</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::DigitalSetBySTLSet</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetBySTLSet.html</Path>
-    <Anchor>ab7fcd3256501a188ab84cb936ca7bb88</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>compare</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -54558,6 +54538,26 @@
     <Path>structDGtal_1_1CompareLocalEstimators.html</Path>
     <Anchor>a0c3e8dc7715f5c6e1c5ad6fb43828ab9</Anchor>
     <DeclaredIn>CompareLocalEstimators.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Compare</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::STLMapToVertexMapAdapter</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1STLMapToVertexMapAdapter.html</Path>
+    <Anchor>a96bff2eee24abc955198b16cbad10d68</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Compare</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::DigitalSetBySTLSet</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetBySTLSet.html</Path>
+    <Anchor>ab7fcd3256501a188ab84cb936ca7bb88</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -61523,227 +61523,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::IteratorCompletion</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1IteratorCompletion.html</Path>
-    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::DistanceTransformation</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DistanceTransformation.html</Path>
-    <Anchor>aa3bbc328e8a5c07a225a8f6a996e5cf0</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::PowerMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PowerMap.html</Path>
-    <Anchor>acf6cb66f822ab3e3445c4eec2ecb1117</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ReverseDistanceTransformation</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ReverseDistanceTransformation.html</Path>
-    <Anchor>abb5661d815b1b05ed67945880a0934e5</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoronoiMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMap.html</Path>
-    <Anchor>ae6c1a394b3df4a88777b27e5977f796d</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoronoiMapComplete</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMapComplete.html</Path>
-    <Anchor>ad26a4e6b0d63b6af44e2296426939e2a</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::concepts::CConstImage</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1concepts_1_1CConstImage.html</Path>
-    <Anchor>a5f8a2f41475c9fc62bc899d7c0063623</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ConstImageAdapter</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ConstImageAdapter.html</Path>
-    <Anchor>a7e9cabba0beea42e57a5812b05c06f6f</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::Image</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Image.html</Path>
-    <Anchor>a0f2c0b68fdedee9231353fc0900e94b6</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageAdapter</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageAdapter.html</Path>
-    <Anchor>a269bcb8e70971b3307be007c0fbabdd8</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::experimental::ImageContainerByHashTree</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1experimental_1_1ImageContainerByHashTree.html</Path>
-    <Anchor>a8576d8301197f0d2aff491932681d083</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageContainerByITKImage</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerByITKImage.html</Path>
-    <Anchor>a2862914f5285595533299799eef49186</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageContainerBySTLMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLMap.html</Path>
-    <Anchor>aa56e7c9d2f490431ac834dfb6b98b93d</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageContainerBySTLVector</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::TiledImage</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1TiledImage.html</Path>
-    <Anchor>a44e6b9cf883bceb2de5b1a480f229eea</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::functors::ConstImageFunctorHolder::ConstRange</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1functors_1_1ConstImageFunctorHolder_1_1ConstRange.html</Path>
-    <Anchor>a303507a9ba8a6a018002dfa26209c866</Anchor>
-    <DeclaredIn>ConstImageFunctorHolder.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::IteratorCompletion&lt; ArrayImageAdapter&lt; TArrayIterator, HyperRectDomain&lt; TSpace &gt; &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1IteratorCompletion.html</Path>
-    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::IteratorCompletion&lt; MyImage&lt; T, N &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1IteratorCompletion.html</Path>
-    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::PowerMap&lt; TWeightImage, TPSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; typename TWeightImage::Domain::Space &gt;, typename TWeightImage::Domain::Space::Vector &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PowerMap.html</Path>
-    <Anchor>acf6cb66f822ab3e3445c4eec2ecb1117</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoronoiMap&lt; TSpace, TPointPredicate, TSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; TSpace &gt;, typename TSpace::Vector &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMap.html</Path>
-    <Anchor>ae6c1a394b3df4a88777b27e5977f796d</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Value &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>ConstRange</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Storage * &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>constRange</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -61966,6 +61745,227 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
     <Anchor>ad6ae32df7837765ed551f95bef319b01</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::IteratorCompletion</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1IteratorCompletion.html</Path>
+    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::DistanceTransformation</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DistanceTransformation.html</Path>
+    <Anchor>aa3bbc328e8a5c07a225a8f6a996e5cf0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::PowerMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PowerMap.html</Path>
+    <Anchor>acf6cb66f822ab3e3445c4eec2ecb1117</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ReverseDistanceTransformation</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ReverseDistanceTransformation.html</Path>
+    <Anchor>abb5661d815b1b05ed67945880a0934e5</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoronoiMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMap.html</Path>
+    <Anchor>ae6c1a394b3df4a88777b27e5977f796d</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoronoiMapComplete</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMapComplete.html</Path>
+    <Anchor>ad26a4e6b0d63b6af44e2296426939e2a</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::concepts::CConstImage</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1concepts_1_1CConstImage.html</Path>
+    <Anchor>a5f8a2f41475c9fc62bc899d7c0063623</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ConstImageAdapter</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ConstImageAdapter.html</Path>
+    <Anchor>a7e9cabba0beea42e57a5812b05c06f6f</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::Image</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Image.html</Path>
+    <Anchor>a0f2c0b68fdedee9231353fc0900e94b6</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageAdapter</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageAdapter.html</Path>
+    <Anchor>a269bcb8e70971b3307be007c0fbabdd8</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::experimental::ImageContainerByHashTree</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1experimental_1_1ImageContainerByHashTree.html</Path>
+    <Anchor>a8576d8301197f0d2aff491932681d083</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageContainerByITKImage</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerByITKImage.html</Path>
+    <Anchor>a2862914f5285595533299799eef49186</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageContainerBySTLMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLMap.html</Path>
+    <Anchor>aa56e7c9d2f490431ac834dfb6b98b93d</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageContainerBySTLVector</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::TiledImage</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1TiledImage.html</Path>
+    <Anchor>a44e6b9cf883bceb2de5b1a480f229eea</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::functors::ConstImageFunctorHolder::ConstRange</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1functors_1_1ConstImageFunctorHolder_1_1ConstRange.html</Path>
+    <Anchor>a303507a9ba8a6a018002dfa26209c866</Anchor>
+    <DeclaredIn>ConstImageFunctorHolder.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::IteratorCompletion&lt; ArrayImageAdapter&lt; TArrayIterator, HyperRectDomain&lt; TSpace &gt; &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1IteratorCompletion.html</Path>
+    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::IteratorCompletion&lt; MyImage&lt; T, N &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1IteratorCompletion.html</Path>
+    <Anchor>ae9ab996530ffc2db8d214f5160543116</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::PowerMap&lt; TWeightImage, TPSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; typename TWeightImage::Domain::Space &gt;, typename TWeightImage::Domain::Space::Vector &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PowerMap.html</Path>
+    <Anchor>acf6cb66f822ab3e3445c4eec2ecb1117</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoronoiMap&lt; TSpace, TPointPredicate, TSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; TSpace &gt;, typename TSpace::Vector &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMap.html</Path>
+    <Anchor>ae6c1a394b3df4a88777b27e5977f796d</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Value &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>ConstRange</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Storage * &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a7fe95c267f8c05f9ba595063f7c7150b</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -73098,176 +73098,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::LabelledMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1LabelledMap.html</Path>
-    <Anchor>a383ad8063ec1a68cf93132652ccb1782</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::BreadthFirstVisitor</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1BreadthFirstVisitor.html</Path>
-    <Anchor>a5548a314b4e36dfaa767b669e551c8fb</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::concepts::CGraphVisitor</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1concepts_1_1CGraphVisitor.html</Path>
-    <Anchor>ac28056b522913ecb0fcac9cc1056e6ca</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::DepthFirstVisitor</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DepthFirstVisitor.html</Path>
-    <Anchor>a714814639600159361959f75eebce7c9</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::DistanceBreadthFirstVisitor</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DistanceBreadthFirstVisitor.html</Path>
-    <Anchor>ac1c8e40705458a533389150413185299</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::GraphVisitorRange</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1GraphVisitorRange.html</Path>
-    <Anchor>add3b22f92716f4f2c232709bccf086d0</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::PolygonalSurface::IndexedPropertyMap</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1PolygonalSurface_1_1IndexedPropertyMap.html</Path>
-    <Anchor>ad6ed20dfb7ada1639ec62917d7f4219f</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::TriangulatedSurface::IndexedPropertyMap</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1TriangulatedSurface_1_1IndexedPropertyMap.html</Path>
-    <Anchor>a765efeebd2250fe94d991a55b9e50387</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::CubicalComplex</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::IndexedDigitalSurface::IndexedPropertyMap</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1IndexedDigitalSurface_1_1IndexedPropertyMap.html</Path>
-    <Anchor>a9430b2050f5592c0068041f5e2df509c</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoxelComplex</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoxelComplex.html</Path>
-    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::LabelledMap&lt; Value, L, TWord, N, M &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1LabelledMap.html</Path>
-    <Anchor>a383ad8063ec1a68cf93132652ccb1782</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::CubicalComplex&lt; TKSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::CubicalComplex&lt; KSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::CubicalComplex&lt; KSpace, FixtureMap &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1CubicalComplex.html</Path>
-    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoxelComplex&lt; KSpace &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoxelComplex.html</Path>
-    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Data</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::VoxelComplex&lt; KSpace, FixtureMap &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoxelComplex.html</Path>
-    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>data</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -73662,6 +73492,176 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1PointVector.html</Path>
     <Anchor>a6ed839dd3bd5d6ea42a7da4296608c0c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::LabelledMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1LabelledMap.html</Path>
+    <Anchor>a383ad8063ec1a68cf93132652ccb1782</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::BreadthFirstVisitor</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1BreadthFirstVisitor.html</Path>
+    <Anchor>a5548a314b4e36dfaa767b669e551c8fb</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::concepts::CGraphVisitor</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1concepts_1_1CGraphVisitor.html</Path>
+    <Anchor>ac28056b522913ecb0fcac9cc1056e6ca</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::DepthFirstVisitor</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DepthFirstVisitor.html</Path>
+    <Anchor>a714814639600159361959f75eebce7c9</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::DistanceBreadthFirstVisitor</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DistanceBreadthFirstVisitor.html</Path>
+    <Anchor>ac1c8e40705458a533389150413185299</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::GraphVisitorRange</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1GraphVisitorRange.html</Path>
+    <Anchor>add3b22f92716f4f2c232709bccf086d0</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::PolygonalSurface::IndexedPropertyMap</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1PolygonalSurface_1_1IndexedPropertyMap.html</Path>
+    <Anchor>ad6ed20dfb7ada1639ec62917d7f4219f</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::TriangulatedSurface::IndexedPropertyMap</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1TriangulatedSurface_1_1IndexedPropertyMap.html</Path>
+    <Anchor>a765efeebd2250fe94d991a55b9e50387</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::CubicalComplex</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::IndexedDigitalSurface::IndexedPropertyMap</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1IndexedDigitalSurface_1_1IndexedPropertyMap.html</Path>
+    <Anchor>a9430b2050f5592c0068041f5e2df509c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoxelComplex</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoxelComplex.html</Path>
+    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::LabelledMap&lt; Value, L, TWord, N, M &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1LabelledMap.html</Path>
+    <Anchor>a383ad8063ec1a68cf93132652ccb1782</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::CubicalComplex&lt; TKSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::CubicalComplex&lt; KSpace, typename TKSpace::template CellMap&lt; CubicalCellData &gt;::Type &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::CubicalComplex&lt; KSpace, FixtureMap &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1CubicalComplex.html</Path>
+    <Anchor>acc1b8a91a1a03ef5f289b01fc2248185</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoxelComplex&lt; KSpace &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoxelComplex.html</Path>
+    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Data</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::VoxelComplex&lt; KSpace, FixtureMap &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoxelComplex.html</Path>
+    <Anchor>a1df24ff796fc19112404546638093cd4</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -74457,16 +74457,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Degree</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>LibBoard::Board</Scope>
-    </TokenIdentifier>
-    <Path>classLibBoard_1_1Board.html</Path>
-    <Anchor>a809c4701e9c467a747476ad3b27badd1</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>degree</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -74647,6 +74637,16 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1Object.html</Path>
     <Anchor>a8c6b12c34cddae097f6cbdafc7fa6c91</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Degree</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>LibBoard::Board</Scope>
+    </TokenIdentifier>
+    <Path>classLibBoard_1_1Board.html</Path>
+    <Anchor>a809c4701e9c467a747476ad3b27badd1</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -77490,16 +77490,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>digitalCurve</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::NaiveParametricCurveDigitizer3D</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1NaiveParametricCurveDigitizer3D.html</Path>
-    <Anchor>a53db52b1139e9d2fe14ad9cbd6780564</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>DigitalCurve</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -77507,6 +77497,16 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1NaiveParametricCurveDigitizer3D.html</Path>
     <Anchor>abbf23462e7353c16d8ccb8d9e65771f7</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>digitalCurve</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::NaiveParametricCurveDigitizer3D</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1NaiveParametricCurveDigitizer3D.html</Path>
+    <Anchor>a53db52b1139e9d2fe14ad9cbd6780564</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -79042,36 +79042,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>DIM</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::KhalimskyPreSpaceND</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1KhalimskyPreSpaceND.html</Path>
-    <Anchor>acbaeb641d932b6c2780a798bdc6c7cfa</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>DIM</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::KhalimskySpaceND</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
-    <Anchor>a355246a684b8df51a84e25d8faf2edc6</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>DIM</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::KhalimskySpaceND&lt; dimAmbient, DGtal::int32_t &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
-    <Anchor>a355246a684b8df51a84e25d8faf2edc6</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>dim</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -79212,6 +79182,36 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1functors_1_1SphereFittingEstimator_1_1PoncaPoint.html</Path>
     <Anchor>a33ea5d04ac1bf81d2be90b475649ea99a500422508d4123c08c26cd40c18db1ba</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>DIM</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::KhalimskyPreSpaceND</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1KhalimskyPreSpaceND.html</Path>
+    <Anchor>acbaeb641d932b6c2780a798bdc6c7cfa</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>DIM</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::KhalimskySpaceND</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
+    <Anchor>a355246a684b8df51a84e25d8faf2edc6</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>DIM</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::KhalimskySpaceND&lt; dimAmbient, DGtal::int32_t &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1KhalimskySpaceND.html</Path>
+    <Anchor>a355246a684b8df51a84e25d8faf2edc6</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -81585,50 +81585,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>distance</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>func</Type>
-      <Scope>DGtal::TangencyComputer::ShortestPaths</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1TangencyComputer_1_1ShortestPaths.html</Path>
-    <Anchor>aae2488f29b80d65761181a5c6d48b4ea</Anchor>
-    <DeclaredIn>TangencyComputer.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>distance</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Expander</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Expander.html</Path>
-    <Anchor>a88e0d31e1ce6380dab15f8eb003624dd</Anchor>
-    <DeclaredIn>Expander.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>distance</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>clm</Type>
-      <Scope>DGtal::MeshVoxelizer</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1MeshVoxelizer.html</Path>
-    <Anchor>a3c8c055b885411b6d0b308c081c66f58</Anchor>
-    <DeclaredIn>MeshVoxelizer.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>distance</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>func</Type>
-      <Scope>DGtal::SurfaceMesh</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1SurfaceMesh.html</Path>
-    <Anchor>a94e2b676c2c1cd9ec39f4354d222868e</Anchor>
-    <DeclaredIn>SurfaceMesh.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Distance</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -81696,6 +81652,50 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1CircleFrom3Points.html</Path>
     <Anchor>ade17fe797fa821e4c9ea9a1d8a969718</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>distance</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>func</Type>
+      <Scope>DGtal::TangencyComputer::ShortestPaths</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1TangencyComputer_1_1ShortestPaths.html</Path>
+    <Anchor>aae2488f29b80d65761181a5c6d48b4ea</Anchor>
+    <DeclaredIn>TangencyComputer.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>distance</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Expander</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Expander.html</Path>
+    <Anchor>a88e0d31e1ce6380dab15f8eb003624dd</Anchor>
+    <DeclaredIn>Expander.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>distance</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>clm</Type>
+      <Scope>DGtal::MeshVoxelizer</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1MeshVoxelizer.html</Path>
+    <Anchor>a3c8c055b885411b6d0b308c081c66f58</Anchor>
+    <DeclaredIn>MeshVoxelizer.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>distance</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>func</Type>
+      <Scope>DGtal::SurfaceMesh</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1SurfaceMesh.html</Path>
+    <Anchor>a94e2b676c2c1cd9ec39f4354d222868e</Anchor>
+    <DeclaredIn>SurfaceMesh.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -82158,476 +82158,6 @@
     <Path>classDGtal_1_1RealFFT_3_01HyperRectDomain_3_01TSpace_01_4_00_01T_01_4.html</Path>
     <Anchor>ac6bfdef2f4f8db003c6ccc1eecb2fc63</Anchor>
     <DeclaredIn>RealFFT.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::SplitInfo</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1SplitInfo.html</Path>
-    <Anchor>abf96a3eff7495a812a724220ea2f759c</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::DigitalSetByOctree::TraversalMemory</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1DigitalSetByOctree_1_1TraversalMemory.html</Path>
-    <Anchor>ab9ff140a909e69d1169524a669d147c7</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>BenchDomain</Scope>
-    </TokenIdentifier>
-    <Path>structBenchDomain.html</Path>
-    <Anchor>ac4337ccbf8eb254fd79ccd011abddeaa</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>TestImage</Scope>
-    </TokenIdentifier>
-    <Path>structTestImage.html</Path>
-    <Anchor>aa3d85318c40a99581dbc61082690d2f5</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>TestFixture</Scope>
-    </TokenIdentifier>
-    <Path>structTestFixture.html</Path>
-    <Anchor>aadb94794730ecf2f1c6c98c79d44c865</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::SpatialCubicalSubdivision</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1SpatialCubicalSubdivision.html</Path>
-    <Anchor>a5e90744be3e80029af26448164d4590c</Anchor>
-    <DeclaredIn>SpatialCubicalSubdivision.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DistanceTransformation</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DistanceTransformation.html</Path>
-    <Anchor>ab53b58cb61819511cb3798aff7f974dd</Anchor>
-    <DeclaredIn>DistanceTransformation.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::PowerMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PowerMap.html</Path>
-    <Anchor>a8240ab7f27f6d7ab5a713264d9f5a738</Anchor>
-    <DeclaredIn>PowerMap.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ReverseDistanceTransformation</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ReverseDistanceTransformation.html</Path>
-    <Anchor>ac3b80b2059fc4405aea7968fa2bd40c2</Anchor>
-    <DeclaredIn>ReverseDistanceTransformation.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::VoronoiMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMap.html</Path>
-    <Anchor>ad548b5590b725323e05920677b8712ca</Anchor>
-    <DeclaredIn>VoronoiMap.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::VoronoiMapComplete</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMapComplete.html</Path>
-    <Anchor>a094aa8d8b4fc51d41190100f0b3dfbfa</Anchor>
-    <DeclaredIn>VoronoiMapComplete.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::VoronoiCovarianceMeasure</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiCovarianceMeasure.html</Path>
-    <Anchor>a9e2cd3680525e864de75df8e1bcb1113</Anchor>
-    <DeclaredIn>VoronoiCovarianceMeasure.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::NeighborhoodConvexityAnalyzer</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1NeighborhoodConvexityAnalyzer.html</Path>
-    <Anchor>a7229894c11281bce2635d64383a2d8b9</Anchor>
-    <DeclaredIn>NeighborhoodConvexityAnalyzer.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArrayImageAdapter&lt; TArrayIterator, HyperRectDomain&lt; TSpace &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArrayImageAdapter_3_01TArrayIterator_00_01HyperRectDomain_3_01TSpace_01_4_01_4.html</Path>
-    <Anchor>a6b090311ee876cda9be8dbab528b8887</Anchor>
-    <DeclaredIn>ArrayImageAdapter.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ConstImageAdapter</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ConstImageAdapter.html</Path>
-    <Anchor>affe762919efec16d9440b805b421260d</Anchor>
-    <DeclaredIn>ConstImageAdapter.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::functors::ConstImageFunctorHolder</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1functors_1_1ConstImageFunctorHolder.html</Path>
-    <Anchor>a54cd42a8678997e520fc3bed1fe845ad</Anchor>
-    <DeclaredIn>ConstImageFunctorHolder.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Image</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Image.html</Path>
-    <Anchor>a0e27ef0f1f6763d9d0d87f3789dc6395</Anchor>
-    <DeclaredIn>Image.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageAdapter</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageAdapter.html</Path>
-    <Anchor>ad004544e14e10160294c26aba8b2081b</Anchor>
-    <DeclaredIn>ImageAdapter.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::experimental::ImageContainerByHashTree</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1experimental_1_1ImageContainerByHashTree.html</Path>
-    <Anchor>a0a7ab4bb8307f8828ac1c829adca4f48</Anchor>
-    <DeclaredIn>ImageContainerByHashTree.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageContainerByITKImage</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerByITKImage.html</Path>
-    <Anchor>a9e084aadfce6fb7739b78170a6b223eb</Anchor>
-    <DeclaredIn>ImageContainerByITKImage.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageContainerBySTLMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLMap.html</Path>
-    <Anchor>a3edd5ed63b4f1e738fa0bf3fff2ae650</Anchor>
-    <DeclaredIn>ImageContainerBySTLMap.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageContainerBySTLVector</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
-    <DeclaredIn>ImageContainerBySTLVector.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageFactoryFromHDF5</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageFactoryFromHDF5.html</Path>
-    <Anchor>afe06a392c433da5ab2f1af40fd0fb3ec</Anchor>
-    <DeclaredIn>ImageFactoryFromHDF5.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageFactoryFromImage</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageFactoryFromImage.html</Path>
-    <Anchor>a482abb70ad146c4cd68d73a678a39981</Anchor>
-    <DeclaredIn>ImageFactoryFromImage.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::TiledImage</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1TiledImage.html</Path>
-    <Anchor>a6ad63379e62c377429eb1cf2d835f88d</Anchor>
-    <DeclaredIn>TiledImage.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>func</Type>
-      <Scope>DGtal::functors::DomainPredicate</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1functors_1_1DomainPredicate.html</Path>
-    <Anchor>ad98af089e93c68e300549d529bfbfe70</Anchor>
-    <DeclaredIn>DomainPredicate.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::concepts::CDigitalSetArchetype</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1concepts_1_1CDigitalSetArchetype.html</Path>
-    <Anchor>a46eaf7d96d073e03e7282af7ebd1442d</Anchor>
-    <DeclaredIn>CDigitalSetArchetype.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetByAssociativeContainer</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetByAssociativeContainer.html</Path>
-    <Anchor>a69e8f54a5121d40fb2b8fb9e5e2ab6e5</Anchor>
-    <DeclaredIn>DigitalSetByAssociativeContainer.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetByOctree</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetByOctree.html</Path>
-    <Anchor>ae64df84cc968ecb8c42e7379fc843d10</Anchor>
-    <DeclaredIn>DigitalSetByOctree.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetBySTLSet</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetBySTLSet.html</Path>
-    <Anchor>a358e62702e85eb78e60349c6bdde4c29</Anchor>
-    <DeclaredIn>DigitalSetBySTLSet.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetBySTLVector</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetBySTLVector.html</Path>
-    <Anchor>aaf3564735ebc84770b5789b1bc2f76ab</Anchor>
-    <DeclaredIn>DigitalSetBySTLVector.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetFromMap</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetFromMap.html</Path>
-    <Anchor>a1d4bd6f97a9bf8d810cdc24e7c7c9ead</Anchor>
-    <DeclaredIn>DigitalSetFromMap.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DomainAdjacency</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DomainAdjacency.html</Path>
-    <Anchor>a5c73a08f274da35b787e0f6f60166cd9</Anchor>
-    <DeclaredIn>DomainAdjacency.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Object</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Object.html</Path>
-    <Anchor>a7b952e306e224ca9553f8a863ccb24df</Anchor>
-    <DeclaredIn>Object.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>MyImage</Scope>
-    </TokenIdentifier>
-    <Path>classMyImage.html</Path>
-    <Anchor>a502af8c6eaaa2a104bdc5b2bdd5fc584</Anchor>
-    <DeclaredIn>exampleIteratorCompletion.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::PowerMap&lt; TWeightImage, TPSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; typename TWeightImage::Domain::Space &gt;, typename TWeightImage::Domain::Space::Vector &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1PowerMap.html</Path>
-    <Anchor>a8240ab7f27f6d7ab5a713264d9f5a738</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::VoronoiMap&lt; TSpace, TPointPredicate, TSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; TSpace &gt;, typename TSpace::Vector &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiMap.html</Path>
-    <Anchor>ad548b5590b725323e05920677b8712ca</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::VoronoiCovarianceMeasure&lt; Space, Metric &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1VoronoiCovarianceMeasure.html</Path>
-    <Anchor>a9e2cd3680525e864de75df8e1bcb1113</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Value &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Storage * &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
-    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::functors::DomainPredicate&lt; Domain &gt;</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1functors_1_1DomainPredicate.html</Path>
-    <Anchor>ad98af089e93c68e300549d529bfbfe70</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DigitalSetByAssociativeContainer&lt; DGtal::Z3i::Domain, std::unordered_set&lt; typename DGtal::Z3i::Domain::Point &gt; &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DigitalSetByAssociativeContainer.html</Path>
-    <Anchor>a69e8f54a5121d40fb2b8fb9e5e2ab6e5</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::DomainAdjacency&lt; ObjectDomain, ForegroundAdjacency &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1DomainAdjacency.html</Path>
-    <Anchor>a5c73a08f274da35b787e0f6f60166cd9</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>domain</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::Object&lt; FixtureDigitalTopology, FixtureDigitalSet &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1Object.html</Path>
-    <Anchor>a7b952e306e224ca9553f8a863ccb24df</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -83591,6 +83121,476 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::SplitInfo</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1SplitInfo.html</Path>
+    <Anchor>abf96a3eff7495a812a724220ea2f759c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::DigitalSetByOctree::TraversalMemory</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1DigitalSetByOctree_1_1TraversalMemory.html</Path>
+    <Anchor>ab9ff140a909e69d1169524a669d147c7</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>BenchDomain</Scope>
+    </TokenIdentifier>
+    <Path>structBenchDomain.html</Path>
+    <Anchor>ac4337ccbf8eb254fd79ccd011abddeaa</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>TestImage</Scope>
+    </TokenIdentifier>
+    <Path>structTestImage.html</Path>
+    <Anchor>aa3d85318c40a99581dbc61082690d2f5</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>TestFixture</Scope>
+    </TokenIdentifier>
+    <Path>structTestFixture.html</Path>
+    <Anchor>aadb94794730ecf2f1c6c98c79d44c865</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::SpatialCubicalSubdivision</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1SpatialCubicalSubdivision.html</Path>
+    <Anchor>a5e90744be3e80029af26448164d4590c</Anchor>
+    <DeclaredIn>SpatialCubicalSubdivision.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DistanceTransformation</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DistanceTransformation.html</Path>
+    <Anchor>ab53b58cb61819511cb3798aff7f974dd</Anchor>
+    <DeclaredIn>DistanceTransformation.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::PowerMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PowerMap.html</Path>
+    <Anchor>a8240ab7f27f6d7ab5a713264d9f5a738</Anchor>
+    <DeclaredIn>PowerMap.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ReverseDistanceTransformation</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ReverseDistanceTransformation.html</Path>
+    <Anchor>ac3b80b2059fc4405aea7968fa2bd40c2</Anchor>
+    <DeclaredIn>ReverseDistanceTransformation.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::VoronoiMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMap.html</Path>
+    <Anchor>ad548b5590b725323e05920677b8712ca</Anchor>
+    <DeclaredIn>VoronoiMap.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::VoronoiMapComplete</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMapComplete.html</Path>
+    <Anchor>a094aa8d8b4fc51d41190100f0b3dfbfa</Anchor>
+    <DeclaredIn>VoronoiMapComplete.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::VoronoiCovarianceMeasure</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiCovarianceMeasure.html</Path>
+    <Anchor>a9e2cd3680525e864de75df8e1bcb1113</Anchor>
+    <DeclaredIn>VoronoiCovarianceMeasure.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::NeighborhoodConvexityAnalyzer</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1NeighborhoodConvexityAnalyzer.html</Path>
+    <Anchor>a7229894c11281bce2635d64383a2d8b9</Anchor>
+    <DeclaredIn>NeighborhoodConvexityAnalyzer.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArrayImageAdapter&lt; TArrayIterator, HyperRectDomain&lt; TSpace &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArrayImageAdapter_3_01TArrayIterator_00_01HyperRectDomain_3_01TSpace_01_4_01_4.html</Path>
+    <Anchor>a6b090311ee876cda9be8dbab528b8887</Anchor>
+    <DeclaredIn>ArrayImageAdapter.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ConstImageAdapter</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ConstImageAdapter.html</Path>
+    <Anchor>affe762919efec16d9440b805b421260d</Anchor>
+    <DeclaredIn>ConstImageAdapter.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::functors::ConstImageFunctorHolder</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1functors_1_1ConstImageFunctorHolder.html</Path>
+    <Anchor>a54cd42a8678997e520fc3bed1fe845ad</Anchor>
+    <DeclaredIn>ConstImageFunctorHolder.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Image</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Image.html</Path>
+    <Anchor>a0e27ef0f1f6763d9d0d87f3789dc6395</Anchor>
+    <DeclaredIn>Image.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageAdapter</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageAdapter.html</Path>
+    <Anchor>ad004544e14e10160294c26aba8b2081b</Anchor>
+    <DeclaredIn>ImageAdapter.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::experimental::ImageContainerByHashTree</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1experimental_1_1ImageContainerByHashTree.html</Path>
+    <Anchor>a0a7ab4bb8307f8828ac1c829adca4f48</Anchor>
+    <DeclaredIn>ImageContainerByHashTree.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageContainerByITKImage</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerByITKImage.html</Path>
+    <Anchor>a9e084aadfce6fb7739b78170a6b223eb</Anchor>
+    <DeclaredIn>ImageContainerByITKImage.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageContainerBySTLMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLMap.html</Path>
+    <Anchor>a3edd5ed63b4f1e738fa0bf3fff2ae650</Anchor>
+    <DeclaredIn>ImageContainerBySTLMap.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageContainerBySTLVector</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
+    <DeclaredIn>ImageContainerBySTLVector.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageFactoryFromHDF5</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageFactoryFromHDF5.html</Path>
+    <Anchor>afe06a392c433da5ab2f1af40fd0fb3ec</Anchor>
+    <DeclaredIn>ImageFactoryFromHDF5.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageFactoryFromImage</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageFactoryFromImage.html</Path>
+    <Anchor>a482abb70ad146c4cd68d73a678a39981</Anchor>
+    <DeclaredIn>ImageFactoryFromImage.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::TiledImage</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1TiledImage.html</Path>
+    <Anchor>a6ad63379e62c377429eb1cf2d835f88d</Anchor>
+    <DeclaredIn>TiledImage.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>func</Type>
+      <Scope>DGtal::functors::DomainPredicate</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1functors_1_1DomainPredicate.html</Path>
+    <Anchor>ad98af089e93c68e300549d529bfbfe70</Anchor>
+    <DeclaredIn>DomainPredicate.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::concepts::CDigitalSetArchetype</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1concepts_1_1CDigitalSetArchetype.html</Path>
+    <Anchor>a46eaf7d96d073e03e7282af7ebd1442d</Anchor>
+    <DeclaredIn>CDigitalSetArchetype.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetByAssociativeContainer</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetByAssociativeContainer.html</Path>
+    <Anchor>a69e8f54a5121d40fb2b8fb9e5e2ab6e5</Anchor>
+    <DeclaredIn>DigitalSetByAssociativeContainer.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetByOctree</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetByOctree.html</Path>
+    <Anchor>ae64df84cc968ecb8c42e7379fc843d10</Anchor>
+    <DeclaredIn>DigitalSetByOctree.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetBySTLSet</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetBySTLSet.html</Path>
+    <Anchor>a358e62702e85eb78e60349c6bdde4c29</Anchor>
+    <DeclaredIn>DigitalSetBySTLSet.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetBySTLVector</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetBySTLVector.html</Path>
+    <Anchor>aaf3564735ebc84770b5789b1bc2f76ab</Anchor>
+    <DeclaredIn>DigitalSetBySTLVector.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetFromMap</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetFromMap.html</Path>
+    <Anchor>a1d4bd6f97a9bf8d810cdc24e7c7c9ead</Anchor>
+    <DeclaredIn>DigitalSetFromMap.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DomainAdjacency</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DomainAdjacency.html</Path>
+    <Anchor>a5c73a08f274da35b787e0f6f60166cd9</Anchor>
+    <DeclaredIn>DomainAdjacency.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Object</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Object.html</Path>
+    <Anchor>a7b952e306e224ca9553f8a863ccb24df</Anchor>
+    <DeclaredIn>Object.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>MyImage</Scope>
+    </TokenIdentifier>
+    <Path>classMyImage.html</Path>
+    <Anchor>a502af8c6eaaa2a104bdc5b2bdd5fc584</Anchor>
+    <DeclaredIn>exampleIteratorCompletion.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::PowerMap&lt; TWeightImage, TPSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; typename TWeightImage::Domain::Space &gt;, typename TWeightImage::Domain::Space::Vector &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1PowerMap.html</Path>
+    <Anchor>a8240ab7f27f6d7ab5a713264d9f5a738</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::VoronoiMap&lt; TSpace, TPointPredicate, TSeparableMetric, ImageContainerBySTLVector&lt; HyperRectDomain&lt; TSpace &gt;, typename TSpace::Vector &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiMap.html</Path>
+    <Anchor>ad548b5590b725323e05920677b8712ca</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::VoronoiCovarianceMeasure&lt; Space, Metric &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1VoronoiCovarianceMeasure.html</Path>
+    <Anchor>a9e2cd3680525e864de75df8e1bcb1113</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Value &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ImageContainerBySTLVector&lt; Domain, Storage * &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ImageContainerBySTLVector.html</Path>
+    <Anchor>a5101c25a228c9c4ce8c94a043cbfe63c</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::functors::DomainPredicate&lt; Domain &gt;</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1functors_1_1DomainPredicate.html</Path>
+    <Anchor>ad98af089e93c68e300549d529bfbfe70</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DigitalSetByAssociativeContainer&lt; DGtal::Z3i::Domain, std::unordered_set&lt; typename DGtal::Z3i::Domain::Point &gt; &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DigitalSetByAssociativeContainer.html</Path>
+    <Anchor>a69e8f54a5121d40fb2b8fb9e5e2ab6e5</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::DomainAdjacency&lt; ObjectDomain, ForegroundAdjacency &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1DomainAdjacency.html</Path>
+    <Anchor>a5c73a08f274da35b787e0f6f60166cd9</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>domain</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::Object&lt; FixtureDigitalTopology, FixtureDigitalSet &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1Object.html</Path>
+    <Anchor>a7b952e306e224ca9553f8a863ccb24df</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>DomainAdjacency</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -83927,17 +83927,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Dot</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>func</Type>
-      <Scope>LibBoard::Dot</Scope>
-    </TokenIdentifier>
-    <Path>structLibBoard_1_1Dot.html</Path>
-    <Anchor>a16ae31693f212211a5ca04d9ffb7155e</Anchor>
-    <DeclaredIn>Board/Shapes.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>dot</Name>
       <APILanguage>cpp</APILanguage>
       <Type>func</Type>
@@ -84107,6 +84096,17 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1PointVector.html</Path>
     <Anchor>a3f503e466ac845411ff5cf4379b63e01</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Dot</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>func</Type>
+      <Scope>LibBoard::Dot</Scope>
+    </TokenIdentifier>
+    <Path>structLibBoard_1_1Dot.html</Path>
+    <Anchor>a16ae31693f212211a5ca04d9ffb7155e</Anchor>
+    <DeclaredIn>Board/Shapes.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -87641,6 +87641,67 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+    <DeclaredIn>ArithmeticalDSS.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS&lt; TCoordinate, TCoordinate, 8 &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS&lt; TCoordinate, TCoordinate, 4 &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, 8 &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, 4 &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dsl</Name>
+      <APILanguage>unknown</APILanguage>
+      <Type>instm</Type>
+      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, adjacency &gt;</Scope>
+    </TokenIdentifier>
+    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
+    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>DSL</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -87738,67 +87799,6 @@
     </TokenIdentifier>
     <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
     <Anchor>ada6d38a5797c5cc9ed3d83a78517b32c</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
-    <DeclaredIn>ArithmeticalDSS.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS&lt; TCoordinate, TCoordinate, 8 &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS&lt; TCoordinate, TCoordinate, 4 &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, 8 &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, 4 &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>dsl</Name>
-      <APILanguage>unknown</APILanguage>
-      <Type>instm</Type>
-      <Scope>DGtal::ArithmeticalDSS&lt; Coordinate, Integer, adjacency &gt;</Scope>
-    </TokenIdentifier>
-    <Path>classDGtal_1_1ArithmeticalDSS.html</Path>
-    <Anchor>a7dcf85b8504ae132cd15f4609df61eda</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -88793,16 +88793,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>e</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::detail::power_node</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1detail_1_1power__node.html</Path>
-    <Anchor>a9433e4e31d445eb2cb93d5b1e5431393</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>E</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
@@ -88811,6 +88801,16 @@
     <Path>classDGtal_1_1PolygonalCalculus.html</Path>
     <Anchor>a63a4c27d54124153058d77992bd3762a</Anchor>
     <DeclaredIn>PolygonalCalculus.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>e</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::detail::power_node</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1detail_1_1power__node.html</Path>
+    <Anchor>a9433e4e31d445eb2cb93d5b1e5431393</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -98996,6 +98996,16 @@
   </Token>
   <Token>
     <TokenIdentifier>
+      <Name>face</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::HalfEdgeDataStructure::HalfEdge</Scope>
+    </TokenIdentifier>
+    <Path>structDGtal_1_1HalfEdgeDataStructure_1_1HalfEdge.html</Path>
+    <Anchor>adf24ad847f8298ffe2d473b75655b419</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
       <Name>Face</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -99134,16 +99144,6 @@
     <Path>structDGtal_1_1DigitalSurface_1_1Face.html</Path>
     <Anchor>a879f0cc2eeac8db370dcad50fa5dda0a</Anchor>
     <DeclaredIn>DigitalSurface.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>face</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::HalfEdgeDataStructure::HalfEdge</Scope>
-    </TokenIdentifier>
-    <Path>structDGtal_1_1HalfEdgeDataStructure_1_1HalfEdge.html</Path>
-    <Anchor>adf24ad847f8298ffe2d473b75655b419</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -179321,10 +179321,10 @@
       <Name>nb</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a55a655e0cc1ef928fe8f1b578e4ba563</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>ad77f739f54ed01d1785c81666c2fbbf0</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -179353,10 +179353,10 @@
       <Name>nb</Name>
       <APILanguage>unknown</APILanguage>
       <Type>data</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a55a655e0cc1ef928fe8f1b578e4ba563</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>ad77f739f54ed01d1785c81666c2fbbf0</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -203502,10 +203502,10 @@
       <Name>operator=</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
     <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
   </Token>
   <Token>
@@ -203513,10 +203513,10 @@
       <Name>operator=</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
     <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
   </Token>
   <Token>
@@ -203524,10 +203524,10 @@
       <Name>operator=</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
     <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
   </Token>
   <Token>
@@ -205869,30 +205869,30 @@
       <Name>operator=</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
       <Name>operator=</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
       <Name>operator=</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>a4c36409217fe6bf18abb9cd3fc5d1fe1</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>a0c09b3817f9316504a1fd066f1aefd21</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -266546,10 +266546,10 @@
       <Name>Super</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
-      <Scope>B</Scope>
+      <Scope>_B</Scope>
     </TokenIdentifier>
-    <Path>classB.html</Path>
-    <Anchor>a5d8b4123b498934e96910d583fc8b6af</Anchor>
+    <Path>class__B.html</Path>
+    <Anchor>a58420cb0ceafd51b52ea5c286fd627cb</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -288481,66 +288481,66 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
     <DeclaredIn>testCountedConstPtrOrConstPtr.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
     <DeclaredIn>testCountedPtr.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>cpp</APILanguage>
       <Type>instm</Type>
-      <Scope>A</Scope>
+      <Scope>_A</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
     <DeclaredIn>testCountedPtrOrPtr.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>~A</Name>
+      <Name>~_A</Name>
       <APILanguage>unknown</APILanguage>
       <Type>instm</Type>
-      <Scope>A&lt; TC, int &gt;</Scope>
+      <Scope>_A&lt; TC, int &gt;</Scope>
     </TokenIdentifier>
-    <Path>structA.html</Path>
-    <Anchor>ab71b74c1ee1cebe396bdb0a85ed32035</Anchor>
+    <Path>struct__A.html</Path>
+    <Anchor>aa69b8c9a8fbbdf4c8cedf28558635507</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -294002,17 +294002,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Adj4</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::Z2i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z2i.html</Path>
-    <Anchor>a4d25eff23463be573774eff2ac86a794</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>adj4</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -294020,6 +294009,17 @@
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z2i.html</Path>
     <Anchor>ab85365bfaeb1bf55ff96eee60026a852</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Adj4</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::Z2i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z2i.html</Path>
+    <Anchor>a4d25eff23463be573774eff2ac86a794</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -298116,17 +298116,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>DT18_6</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::Z3i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z3i.html</Path>
-    <Anchor>abd11647f8c12d8be9d8c89a805505459</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>dt18_6</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -298138,13 +298127,13 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>dt26_6</Name>
+      <Name>DT18_6</Name>
       <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
       <Scope>DGtal::Z3i</Scope>
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z3i.html</Path>
-    <Anchor>aa8a991cc7510590d9271da69f9aac49d</Anchor>
+    <Anchor>abd11647f8c12d8be9d8c89a805505459</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -298156,6 +298145,17 @@
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z3i.html</Path>
     <Anchor>ae6e790b7439eafa5c22f890a025e3b80</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>dt26_6</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::Z3i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z3i.html</Path>
+    <Anchor>aa8a991cc7510590d9271da69f9aac49d</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -298312,16 +298312,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Edge</Name>
-      <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
-    </TokenIdentifier>
-    <Path>testHalfEdgeDataStructure_8cpp.html</Path>
-    <Anchor>add673d917719b89030ca306c015ea729</Anchor>
-    <DeclaredIn>testHalfEdgeDataStructure.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>EDGE</Name>
       <APILanguage>cpp</APILanguage>
       <Type>econst</Type>
@@ -298329,6 +298319,16 @@
     </TokenIdentifier>
     <Path>namespaceDGtal.html</Path>
     <Anchor>aef35e7b705d20e7c100161c1be646ac5a6563b7570ee4add31ffc4e94fa86b6fb</Anchor>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Edge</Name>
+      <APILanguage>c</APILanguage>
+      <Type>tdef</Type>
+    </TokenIdentifier>
+    <Path>testHalfEdgeDataStructure_8cpp.html</Path>
+    <Anchor>add673d917719b89030ca306c015ea729</Anchor>
+    <DeclaredIn>testHalfEdgeDataStructure.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -298723,16 +298723,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>FACE</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>econst</Type>
-      <Scope>DGtal</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal.html</Path>
-    <Anchor>aef35e7b705d20e7c100161c1be646ac5a345094d9e282b0f2b2b49fab9b8ad89f</Anchor>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>Face</Name>
       <APILanguage>c</APILanguage>
       <Type>tdef</Type>
@@ -298780,6 +298770,16 @@
     <Path>dgtalCalculus-single_8cpp.html</Path>
     <Anchor>a5a3cb1829fd39f10b2f27a60b77aadeb</Anchor>
     <DeclaredIn>dgtalCalculus-single.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>FACE</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>econst</Type>
+      <Scope>DGtal</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal.html</Path>
+    <Anchor>aef35e7b705d20e7c100161c1be646ac5a345094d9e282b0f2b2b49fab9b8ad89f</Anchor>
   </Token>
   <Token>
     <TokenIdentifier>
@@ -301503,28 +301503,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>l1Metric</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::Z2i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z2i.html</Path>
-    <Anchor>a8343a3623ca3dc5a8df6d4c3088b268d</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>l1Metric</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>data</Type>
-      <Scope>DGtal::Z3i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z3i.html</Path>
-    <Anchor>a617ba09b91f7446a86ecaeae43cc1e77</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>L1Metric</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
@@ -301543,6 +301521,28 @@
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z3i.html</Path>
     <Anchor>a8a4f0535b2982fe69dbeddcc4012577c</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>l1Metric</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::Z2i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z2i.html</Path>
+    <Anchor>a8343a3623ca3dc5a8df6d4c3088b268d</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>l1Metric</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>data</Type>
+      <Scope>DGtal::Z3i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z3i.html</Path>
+    <Anchor>a617ba09b91f7446a86ecaeae43cc1e77</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -301591,28 +301591,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>L2Metric</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::Z2i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z2i.html</Path>
-    <Anchor>a5334b5612687982f0154e4ee8f5dd93d</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>L2Metric</Name>
-      <APILanguage>cpp</APILanguage>
-      <Type>tdef</Type>
-      <Scope>DGtal::Z3i</Scope>
-    </TokenIdentifier>
-    <Path>namespaceDGtal_1_1Z3i.html</Path>
-    <Anchor>a74fdaa954f5ea4c44642f6d879277523</Anchor>
-    <DeclaredIn>StdDefs.h</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>l2Metric</Name>
       <APILanguage>cpp</APILanguage>
       <Type>data</Type>
@@ -301635,24 +301613,24 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>L2PowerMetric</Name>
+      <Name>L2Metric</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
       <Scope>DGtal::Z2i</Scope>
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z2i.html</Path>
-    <Anchor>a6968c1b561cd3374f5c632a13e48781d</Anchor>
+    <Anchor>a5334b5612687982f0154e4ee8f5dd93d</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>L2PowerMetric</Name>
+      <Name>L2Metric</Name>
       <APILanguage>cpp</APILanguage>
       <Type>tdef</Type>
       <Scope>DGtal::Z3i</Scope>
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z3i.html</Path>
-    <Anchor>aeb114d9edb3c41b09fdcf6c543da2ba0</Anchor>
+    <Anchor>a74fdaa954f5ea4c44642f6d879277523</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -301675,6 +301653,28 @@
     </TokenIdentifier>
     <Path>namespaceDGtal_1_1Z3i.html</Path>
     <Anchor>a27e494d312d9b4418d7a8cf7cce81c5c</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>L2PowerMetric</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::Z2i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z2i.html</Path>
+    <Anchor>a6968c1b561cd3374f5c632a13e48781d</Anchor>
+    <DeclaredIn>StdDefs.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>L2PowerMetric</Name>
+      <APILanguage>cpp</APILanguage>
+      <Type>tdef</Type>
+      <Scope>DGtal::Z3i</Scope>
+    </TokenIdentifier>
+    <Path>namespaceDGtal_1_1Z3i.html</Path>
+    <Anchor>aeb114d9edb3c41b09fdcf6c543da2ba0</Anchor>
     <DeclaredIn>StdDefs.h</DeclaredIn>
   </Token>
   <Token>
@@ -316852,102 +316852,102 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>SurfMesh</Name>
+      <Name>surfmesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
+      <Type>data</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-bunny_8cpp.html</Path>
-    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
+    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
     <DeclaredIn>dgtalCalculus-bunny.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>SurfMesh</Name>
+      <Name>surfmesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
+      <Type>data</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-geodesic_8cpp.html</Path>
-    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
+    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
     <DeclaredIn>dgtalCalculus-geodesic.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>SurfMesh</Name>
+      <Name>surfmesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
+      <Type>data</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-halfsphere_8cpp.html</Path>
-    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
+    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
     <DeclaredIn>dgtalCalculus-halfsphere.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>SurfMesh</Name>
+      <Name>surfmesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
+      <Type>data</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-poisson_8cpp.html</Path>
-    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
+    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
     <DeclaredIn>dgtalCalculus-poisson.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>SurfMesh</Name>
+      <Name>surfmesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
+      <Type>data</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-single_8cpp.html</Path>
-    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
+    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
     <DeclaredIn>dgtalCalculus-single.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>surfmesh</Name>
+      <Name>SurfMesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-bunny_8cpp.html</Path>
-    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
+    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
     <DeclaredIn>dgtalCalculus-bunny.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>surfmesh</Name>
+      <Name>SurfMesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-geodesic_8cpp.html</Path>
-    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
+    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
     <DeclaredIn>dgtalCalculus-geodesic.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>surfmesh</Name>
+      <Name>SurfMesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-halfsphere_8cpp.html</Path>
-    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
+    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
     <DeclaredIn>dgtalCalculus-halfsphere.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>surfmesh</Name>
+      <Name>SurfMesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-poisson_8cpp.html</Path>
-    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
+    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
     <DeclaredIn>dgtalCalculus-poisson.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>surfmesh</Name>
+      <Name>SurfMesh</Name>
       <APILanguage>c</APILanguage>
-      <Type>data</Type>
+      <Type>tdef</Type>
     </TokenIdentifier>
     <Path>dgtalCalculus-single_8cpp.html</Path>
-    <Anchor>ae3ccdba7d575baf979261b4c02a6b9bb</Anchor>
+    <Anchor>a0da7de0f9d769404c143f3d032eaa496</Anchor>
     <DeclaredIn>dgtalCalculus-single.cpp</DeclaredIn>
   </Token>
   <Token>
@@ -323667,26 +323667,6 @@
   </Token>
   <Token>
     <TokenIdentifier>
-      <Name>Vertices</Name>
-      <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
-    </TokenIdentifier>
-    <Path>fullConvexitySphereGeodesics_8cpp.html</Path>
-    <Anchor>a9b69eb98bda12d4cfd17ccc15a223abc</Anchor>
-    <DeclaredIn>fullConvexitySphereGeodesics.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
-      <Name>Vertices</Name>
-      <APILanguage>c</APILanguage>
-      <Type>tdef</Type>
-    </TokenIdentifier>
-    <Path>dgtalCalculus-single_8cpp.html</Path>
-    <Anchor>a558f7255a8ae226275c84b416d8cceea</Anchor>
-    <DeclaredIn>dgtalCalculus-single.cpp</DeclaredIn>
-  </Token>
-  <Token>
-    <TokenIdentifier>
       <Name>vertices</Name>
       <APILanguage>cpp</APILanguage>
       <Type>func</Type>
@@ -323706,6 +323686,26 @@
     <Path>namespaceboost.html</Path>
     <Anchor>a5f06945ef3ebb800b10f2f3736810684</Anchor>
     <DeclaredIn>ObjectBoostGraphInterface.h</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Vertices</Name>
+      <APILanguage>c</APILanguage>
+      <Type>tdef</Type>
+    </TokenIdentifier>
+    <Path>fullConvexitySphereGeodesics_8cpp.html</Path>
+    <Anchor>a9b69eb98bda12d4cfd17ccc15a223abc</Anchor>
+    <DeclaredIn>fullConvexitySphereGeodesics.cpp</DeclaredIn>
+  </Token>
+  <Token>
+    <TokenIdentifier>
+      <Name>Vertices</Name>
+      <APILanguage>c</APILanguage>
+      <Type>tdef</Type>
+    </TokenIdentifier>
+    <Path>dgtalCalculus-single_8cpp.html</Path>
+    <Anchor>a558f7255a8ae226275c84b416d8cceea</Anchor>
+    <DeclaredIn>dgtalCalculus-single.cpp</DeclaredIn>
   </Token>
   <Token>
     <TokenIdentifier>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -134,7 +134,7 @@ $(document).ready(function(){initNavTree('moduleDigitalSurfaces.html',''); initR
 </div>
 <div class="textblock"><dl class="section user"><dt>Author(s) of this documentation: </dt><dd>Jacques-Olivier Lachaud</dd></dl>
 <p>Part of the <a class="el" href="packageTopology.html">Topology package</a>.</p>
-<p>This part of the manual describes how to define digital surfaces, closed or open. <a class="el" href="structA.html">A</a> lot of the ideas, concepts, algorithms, documentation and code is a backport from <em>ImaGene</em> <a class="el" href="citelist.html#CITEREF_ImaGene">[65]</a>. Digital surfaces can be defined in very different way depending on input data, but they can be manipulated uniformly with class <a class="el" href="classDGtal_1_1DigitalSurface.html">DigitalSurface</a>, whichever is the dimension. Note that the topology within digital surfaces is computed on-the-fly. Since 0.9.4, one can precompute the topology of a 3D digital surface with class <a class="el" href="classDGtal_1_1IndexedDigitalSurface.html">IndexedDigitalSurface</a>. In some usages (typically local traversals), this can speed-up algorithms up to three times faster.</p>
+<p>This part of the manual describes how to define digital surfaces, closed or open. A lot of the ideas, concepts, algorithms, documentation and code is a backport from <em>ImaGene</em> <a class="el" href="citelist.html#CITEREF_ImaGene">[65]</a>. Digital surfaces can be defined in very different way depending on input data, but they can be manipulated uniformly with class <a class="el" href="classDGtal_1_1DigitalSurface.html">DigitalSurface</a>, whichever is the dimension. Note that the topology within digital surfaces is computed on-the-fly. Since 0.9.4, one can precompute the topology of a 3D digital surface with class <a class="el" href="classDGtal_1_1IndexedDigitalSurface.html">IndexedDigitalSurface</a>. In some usages (typically local traversals), this can speed-up algorithms up to three times faster.</p>
 <p>The following programs are related to this documentation: <a class="el" href="volToOFF_8cpp.html">volToOFF.cpp</a>, <a class="el" href="volMarchingCubes_8cpp.html">volMarchingCubes.cpp</a>, <a class="el" href="volScanBoundary_8cpp.html">volScanBoundary.cpp</a>, <a class="el" href="volTrackBoundary_8cpp.html">volTrackBoundary.cpp</a>, <a class="el" href="frontierAndBoundary_8cpp.html">frontierAndBoundary.cpp</a>, <a class="el" href="volBreadthFirstTraversal_8cpp.html">volBreadthFirstTraversal.cpp</a>, <a class="el" href="trackImplicitPolynomialSurfaceToOFF_8cpp.html">trackImplicitPolynomialSurfaceToOFF.cpp</a>, <a class="el" href="area-estimation-with-digital-surface_8cpp.html">area-estimation-with-digital-surface.cpp</a>, <a class="el" href="area-estimation-with-indexed-digital-surface_8cpp.html">area-estimation-with-indexed-digital-surface.cpp</a></p>
 <h1><a class="anchor" id="dgtal_digsurf_sec1"></a>
 Introduction to digital surfaces</h1>
@@ -151,7 +151,7 @@ Possible definitions for digital surfaces</h2>
 <p>We focus here on the last method to define digital surfaces.</p>
 <h2><a class="anchor" id="dgtal_digsurf_sec1_2"></a>
 Digital surface as a set of n-1-cells</h2>
-<p>Formally, the elements of the digital space \( Z^n \) are called <em>spels</em>, and often <em>pixels</em> in 2D and <em>voxels</em> in 3D. <a class="el" href="structA.html">A</a> <em>surfel</em> is a couple (u,v) of face-adjacent voxels. <a class="el" href="structA.html">A</a> <em>digital</em> <em>surface</em> is a set of surfels. It is obvious that a spel is a n-cell in the cellular grid decomposition of the space, while a surfel is clearly some oriented n-1-cell which is incident to the two n-cells u and v (see <a class="el" href="moduleCellularTopology.html">Cellular grid space and topology, unoriented and oriented cells, incidence</a>).</p>
+<p>Formally, the elements of the digital space \( Z^n \) are called <em>spels</em>, and often <em>pixels</em> in 2D and <em>voxels</em> in 3D. A <em>surfel</em> is a couple (u,v) of face-adjacent voxels. A <em>digital</em> <em>surface</em> is a set of surfels. It is obvious that a spel is a n-cell in the cellular grid decomposition of the space, while a surfel is clearly some oriented n-1-cell which is incident to the two n-cells u and v (see <a class="el" href="moduleCellularTopology.html">Cellular grid space and topology, unoriented and oriented cells, incidence</a>).</p>
 <p>Let <em>s</em> be some surfel. It is incident to two oriented voxels. By convention, its <em>interior</em> pixel is the one that is <b>positively</b> oriented.</p>
 <p>We assume from now on that you have instantiated some cellular space <em>K</em> of type <em>KSpace</em> (see dgtal_ctopo_sec4), for instance with the following lines:</p>
 <div class="fragment"><div class="line"><a class="code hl_typedef" href="testArithmeticalDSSComputerOnSurfels_8cpp.html#aebe586e91159919ccf2f565d4407fff7">KSpace</a> <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>;</div>
@@ -161,7 +161,7 @@ Digital surface as a set of n-1-cells</h2>
 <div class="ttc" id="aclassMyPointD_html"><div class="ttname"><a href="classMyPointD.html">MyPointD</a></div><div class="ttdef"><b>Definition</b> <a href="testClone2_8cpp_source.html#l00346">testClone2.cpp:346</a></div></div>
 <div class="ttc" id="atestArithmeticalDSSComputerOnSurfels_8cpp_html_aebe586e91159919ccf2f565d4407fff7"><div class="ttname"><a href="testArithmeticalDSSComputerOnSurfels_8cpp.html#aebe586e91159919ccf2f565d4407fff7">KSpace</a></div><div class="ttdeci">Z3i::KSpace KSpace</div><div class="ttdef"><b>Definition</b> <a href="testArithmeticalDSSComputerOnSurfels_8cpp_source.html#l00048">testArithmeticalDSSComputerOnSurfels.cpp:48</a></div></div>
 <div class="ttc" id="atestCubicalComplex_8cpp_html_a2b87ed989d2519d025bd5d4fbcbac062"><div class="ttname"><a href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a></div><div class="ttdeci">KSpace K</div><div class="ttdef"><b>Definition</b> <a href="testCubicalComplex_8cpp_source.html#l00062">testCubicalComplex.cpp:62</a></div></div>
-</div><!-- fragment --><p><a class="el" href="structA.html">A</a> surfel is an oriented \(n-1\)-cell, i.e. some SCell. Surfel may be obtained from spels by incidence relation. Reciprocally, you can use incidence to get spels.</p>
+</div><!-- fragment --><p>A surfel is an oriented \(n-1\)-cell, i.e. some SCell. Surfel may be obtained from spels by incidence relation. Reciprocally, you can use incidence to get spels.</p>
 <div class="fragment"><div class="line"><span class="keyword">typedef</span> <a class="code hl_struct" href="structDGtal_1_1SignedKhalimskyCell.html">KSpace::SCell</a> <a class="code hl_typedef" href="testArithmeticalDSSComputerOnSurfels_8cpp.html#ae805f534b9b47a55ae624c6afa17c365">Surfel</a>; <span class="comment">// or typedef KSpace::Surfel Surfel;</span></div>
 <div class="line"><span class="keyword">typedef</span> <a class="code hl_struct" href="structDGtal_1_1SignedKhalimskyCell.html">KSpace::SCell</a> Spel; <span class="comment">// or typedef KSpace::Surfel Surfel;</span></div>
 <div class="line">Spel v = <a class="code hl_variable" href="testCubicalComplex_8cpp.html#a2b87ed989d2519d025bd5d4fbcbac062">K</a>.sSpel( <a class="code hl_typedef" href="testClone2_8cpp.html#a15e9592ccc512dc691b46185e6814758">Point</a>( 0, 0, 0 ), POS ); <span class="comment">// +v</span></div>
@@ -207,7 +207,7 @@ configuration", symbolized below:</p>
    - + -    O: exterior spels               b + c
    X | O    - and |: surfels a,b,c,d        X d O
             +: n-2-cell
-</pre><p><a class="el" href="structA.html">A</a> bel adjacency makes a deterministic choice to connect b to d and a to c when interior, and b to a and c to d when exterior. This choice has to be made along each possible pair of directions when going nD. In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, this is encoded with the class <a class="el" href="classDGtal_1_1SurfelAdjacency.html" title="Aim: Represent adjacencies between surfel elements, telling if it follows an interior to exterior ord...">SurfelAdjacency</a>.</p>
+</pre><p>A bel adjacency makes a deterministic choice to connect b to d and a to c when interior, and b to a and c to d when exterior. This choice has to be made along each possible pair of directions when going nD. In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, this is encoded with the class <a class="el" href="classDGtal_1_1SurfelAdjacency.html" title="Aim: Represent adjacencies between surfel elements, telling if it follows an interior to exterior ord...">SurfelAdjacency</a>.</p>
 <div class="image">
 <img src="digital-surface-IntAdjacency.png" alt=""/>
 <div class="caption">
@@ -318,7 +318,7 @@ High-level classes for digital surfaces</h1>
 <p>Since there are so many digital surfaces, it is necessary to provide a mechanism to handle them generically. The class <a class="el" href="classDGtal_1_1DigitalSurface.html" title="Aim: Represents a set of n-1-cells in a nD space, together with adjacency relation between these cell...">DigitalSurface</a> will be the common proxy to hide models of <a class="el" href="structDGtal_1_1concepts_1_1CDigitalSurfaceContainer.html" title="Aim: The digital surface container concept describes a minimal set of inner types and methods so as t...">concepts::CDigitalSurfaceContainer</a>.</p>
 <h2><a class="anchor" id="dgtal_digsurf_sec3_1"></a>
 A common architecture for digital surfaces</h2>
-<p>Since there may be several types of digital surfaces, there are several container classes for them. All of them follow the concept <a class="el" href="structDGtal_1_1concepts_1_1CDigitalSurfaceContainer.html" title="Aim: The digital surface container concept describes a minimal set of inner types and methods so as t...">concepts::CDigitalSurfaceContainer</a>. Essentially, a model of this class should provide methods begin() and end() to visit all the surfels, and a <em>Tracker</em> which allows to move by adjacencies on the surface. <a class="el" href="structA.html">A</a> Tracker should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CDigitalSurfaceTracker.html" title="Aim:">concepts::CDigitalSurfaceTracker</a>. The architecture is sumed up below:</p>
+<p>Since there may be several types of digital surfaces, there are several container classes for them. All of them follow the concept <a class="el" href="structDGtal_1_1concepts_1_1CDigitalSurfaceContainer.html" title="Aim: The digital surface container concept describes a minimal set of inner types and methods so as t...">concepts::CDigitalSurfaceContainer</a>. Essentially, a model of this class should provide methods begin() and end() to visit all the surfels, and a <em>Tracker</em> which allows to move by adjacencies on the surface. A Tracker should be a model of <a class="el" href="structDGtal_1_1concepts_1_1CDigitalSurfaceTracker.html" title="Aim:">concepts::CDigitalSurfaceTracker</a>. The architecture is sumed up below:</p>
 <div class="image">
 <img src="diag-digital-surface-1.png" alt=""/>
 <div class="caption">
@@ -382,7 +382,7 @@ A digital surface is a graph, example of breadth-first traversal</h2>
 <div class="line">      visitor.expand();</div>
 <div class="line">    }</div>
 <div class="line">  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#afa3a2874289734884107b1ce68ccb93d">endBlock</a>();</div>
-</div><!-- fragment --><p>Here, we only use it to get the maximal distance to the starting bel. <a class="el" href="structA.html">A</a> second pass could be done to display cells with a color that depends on the distance to the starting surfel.</p>
+</div><!-- fragment --><p>Here, we only use it to get the maximal distance to the starting bel. A second pass could be done to display cells with a color that depends on the distance to the starting surfel.</p>
 <div class="fragment"><div class="line">  <a class="code hl_variable" href="namespaceDGtal.html#a8fc7012708b0416880a5c8b12dfdf9dd">trace</a>.<a class="code hl_function" href="classDGtal_1_1Trace.html#a352b7160bf722e2f0bcbee5d0bad6ef3">beginBlock</a>( <span class="stringliteral">&quot;Displaying surface in PolyscopeViewer.&quot;</span> );</div>
 <div class="line">  PolyscopeViewer&lt;&gt; viewer;</div>
 <div class="line">  MyBreadthFirstVisitor visitor2( digSurf, bel );</div>
@@ -626,7 +626,7 @@ When using an IndexedDigitalSurface instead of a DigitalSurface ?</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageTopology.html">Topology package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:44 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:15 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

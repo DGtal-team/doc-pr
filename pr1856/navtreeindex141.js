@@ -1,11 +1,5 @@
 var NAVTREEINDEX141 =
 {
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a0e144638d2436537644158877b6d4105":[2,0,29,2],
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a3416fa0c09887800c360bbaf3f9034da":[2,0,29,8],
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a347b66475c55b82e43ef1fa40c64e728":[2,0,29,5],
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a45ee831615285f93702576032a7ae60f":[2,0,29,10],
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a76265de794d25bb70107238ebc294964":[2,0,29,7],
-"structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a8e1fafbcd8c5f077b02b51fad9b6afe6":[2,0,29,3],
 "structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#a917235e12a223536a68bae65ba9ec103":[2,0,29,0],
 "structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#aa00219379b4f3b587a67b0f7e359fc8c":[2,0,29,9],
 "structDGtal_1_1concepts_1_1CGlobalGeometricEstimator.html#aa5cae5e9dbd36934ad1e75f47b4f6e3a":[2,0,29,4],
@@ -249,5 +243,11 @@ var NAVTREEINDEX141 =
 "structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#ac7e72f083c8660528eb0175ca65330bc":[2,0,0,14],
 "structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#acf5e9735475df3cd375db4eca9b0e86c":[2,0,0,24],
 "structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#ae4c4a5bac979c18e94fd857510c7e38c":[2,0,0,10],
-"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#af2d171c38796099482f4c8c034da1e15":[2,0,0,17]
+"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#af2d171c38796099482f4c8c034da1e15":[2,0,0,17],
+"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#af95f9a87a946ece04c3fc8772e697041":[2,0,0,8],
+"structDGtal_1_1concepts_1_1CPositiveIrreducibleFraction.html#afc1cc32b1f3ded65d8bd9a100cbf24b6":[2,0,0,9],
+"structDGtal_1_1concepts_1_1CPowerMetric.html":[2,0,47],
+"structDGtal_1_1concepts_1_1CPowerMetric.html#a09003d8a6159d61b7572dd813b44b579":[2,0,47,15],
+"structDGtal_1_1concepts_1_1CPowerMetric.html#a15b34a663d5bf592f13bbeaa6a96f688":[2,0,47,10],
+"structDGtal_1_1concepts_1_1CPowerMetric.html#a19ae03a329cdf15369789f246dad1f91":[2,0,47,1]
 };

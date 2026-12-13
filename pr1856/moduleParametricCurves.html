@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -132,7 +132,7 @@ Digitization - The algorithm</h2>
 <p><b>Input:</b> a 3D parametric curve \( \gamma \) (model of C3DParametricCurve), sampling step \(
 t \), and a sampling interval \( [t_{min}, t_{max}] \) such that \( t \in [t_{min}, t_{max}]
 \). Optionally, the user may provide a search parameter \( K_{NEXT} &gt; 0 \) that controls how 26-adjacent neighbors are found. By default \( K_{NEXT} = 5 \).</p>
-<p><b>Output:</b> <a class="el" href="structA.html">A</a> sequence of integer points, which connectivity, in some places, may depends on \( K_{NEXT}, t \) and the relation between the curve's curvature and the digital grid (see some examples below).</p>
+<p><b>Output:</b> A sequence of integer points, which connectivity, in some places, may depends on \( K_{NEXT}, t \) and the relation between the curve's curvature and the digital grid (see some examples below).</p>
 <p>Simplified pseudo-code: </p><div class="fragment"><div class="line"><span class="comment">//Create a raw digitization</span></div>
 <div class="line"> <span class="keywordflow">while</span> t in  [t_{min}, t_{tmax}]  <span class="keywordflow">do</span></div>
 <div class="line">  point = [ \gamma(t)]       <span class="comment">// [.] stands for a rounding function</span></div>
@@ -273,7 +273,7 @@ Step values</h2>
 <img src="knot_3_1_low_step_value.png" alt=""/>
 </div>
 <p>In order, to solve the above issue it is necessary to lower the step value e.g., to 0.003.</p>
-<p><a class="el" href="structA.html">A</a> high step value can also lead to wrong weights which can impact quality of the digitization.</p>
+<p>A high step value can also lead to wrong weights which can impact quality of the digitization.</p>
 <h2><a class="anchor" id="connectProblems"></a>
 Connectivity Problems</h2>
 <p>By trying to digitize a curve with a high, with respect to the grid, curvature we can arrive at a connectivity problems. For instance, if we consider an elliptic helix of radii 20, 1 and period distance 1, and \( K_{NEXT} = 2 \), we can observe connectivity issues i.e., there are at least three points such that they are 26-connected to each other and therefore the curve is not 26-connected in such a place.</p>
@@ -286,7 +286,7 @@ Connectivity Problems</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

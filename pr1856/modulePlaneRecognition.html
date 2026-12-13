@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -136,13 +136,13 @@ $(document).ready(function(){initNavTree('modulePlaneRecognition.html',''); init
 <p>This module thus extends to the 3D case the recognition of <b>digital</b> <b>straight</b> <b>segments</b> and of <b>blurred</b> <b>segments</b>.</p>
 <p>For now, these problems are solved thanks to two algorithms: the COBA algorithm by Charrier and Buzer <a class="el" href="citelist.html#CITEREF_Charrier_2008_dgci">[22]</a> and the Chord algorithm by Gerard, Debled-Rennesson and Zimmermann <a class="el" href="citelist.html#CITEREF_Gerard_2005_dam">[61]</a> .</p>
 <p>More precisely, these modules tackle <em>naive</em> <em>digital</em> <em>planes</em> (with or without a specified axis) and <em>digital</em> <em>planes</em> of arbitrary <em>rational</em> <em>axis</em> <em>width</em>.</p>
-<dl class="section note"><dt>Note</dt><dd><a class="el" href="structA.html">A</a> current limitation is that these algorithms do not compute the <em>minimal</em> characteristics of the digital plane containing the input points, but only a valid parallel strip of approximated normal.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>A current limitation is that these algorithms do not compute the <em>minimal</em> characteristics of the digital plane containing the input points, but only a valid parallel strip of approximated normal.</dd></dl>
 <p>Related examples are <a class="el" href="viewer3D-7-planes_8cpp.html">viewer3D-7-planes.cpp</a>, viewer3D-7bis-planes.cpp, <a class="el" href="viewer3D-7-stdplane_8cpp.html">viewer3D-7-stdplane.cpp</a>, <a class="el" href="greedy-plane-segmentation_8cpp.html">greedy-plane-segmentation.cpp</a>, <a class="el" href="greedy-plane-segmentation-ex2_8cpp.html">greedy-plane-segmentation-ex2.cpp</a>.</p>
 <h1><a class="anchor" id="modulePlaneRecognition_sec1"></a>
 Planarity as a parallel strip</h1>
 <h2><a class="anchor" id="modulePlaneRecognition_sec11"></a>
 Definition of parallel strip</h2>
-<p><a class="el" href="structA.html">A</a> <b>parallel</b> <b>strip</b> is the intersection of two parallel half-planes such that each half-plane includes the other. Half-planes may be closed or open. Hence, parallel strips take one of the following form:</p>
+<p>A <b>parallel</b> <b>strip</b> is the intersection of two parallel half-planes such that each half-plane includes the other. Half-planes may be closed or open. Hence, parallel strips take one of the following form:</p>
 <ul>
 <li>\( \mu \le \vec{N} \cdot \vec{X} \le \mu + \epsilon \), class <a class="el" href="classDGtal_1_1ParallelStrip.html">ParallelStrip&lt;Space, true, true&gt;</a></li>
 <li>\( \mu \le \vec{N} \cdot \vec{X} &lt; \mu + \epsilon \), class <a class="el" href="classDGtal_1_1ParallelStrip.html">ParallelStrip&lt;Space, true, false&gt;</a></li>
@@ -161,12 +161,12 @@ Definition of parallel strip</h2>
 <p>Digital planes are specific cases of parallel strips. We give below their 3D definitions, but their <em>n-dimensional</em> definition is straightforward.</p>
 <h2><a class="anchor" id="modulePlaneRecognition_sec12"></a>
 Naive digital planes</h2>
-<p><a class="el" href="structA.html">A</a> <b>naive</b> <b>digital</b> <b>plane</b> is a set of digital points \((x,y,z)
+<p>A <b>naive</b> <b>digital</b> <b>plane</b> is a set of digital points \((x,y,z)
 \in Z^3\) such that \( d \le ax+by+cz &lt; d + \omega \), with <em>a</em>, <em>b</em>, <em>c</em> integer numbers and \( \omega = \max(|a|,|b|,|c|) \).</p>
 <p>It is easily seen that naive planes are parallel strips of <em>axis</em> <em>width</em> strictly smaller than 1, by a simple division of both inequalities by \(\omega\).</p>
 <h2><a class="anchor" id="modulePlaneRecognition_sec13"></a>
 Standard digital planes</h2>
-<p><a class="el" href="structA.html">A</a> <b>standard</b> <b>digital</b> <b>plane</b> is a set of digital points \((x,y,z)
+<p>A <b>standard</b> <b>digital</b> <b>plane</b> is a set of digital points \((x,y,z)
 \in Z^3\) such that \( d \le ax+by+cz &lt; d + \omega \), with <em>a</em>, <em>b</em>, <em>c</em> integer numbers and \( \omega = |a|+|b|+|c| \).</p>
 <p>It is easily seen that standard planes are parallel strips of <em>diagonal</em> <em>width</em> strictly smaller than \( \sqrt{3} \), by a simple division of both inequalities by \(\sqrt{a^2+b^2+c^2}\).</p>
 <h1><a class="anchor" id="modulePlaneRecognition_sec2"></a>
@@ -358,7 +358,7 @@ Evaluation of computation times of COBA and Chord algorithms according to the nu
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

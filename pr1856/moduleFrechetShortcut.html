@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -140,7 +140,7 @@ d(f(\alpha(t)),g(\beta(t))) \)</p>
 Difference between the Fréchet distance and the Hausdorff distance</div></div>
 <h2><a class="anchor" id="subsectCurve"></a>
 Curve simplification problem</h2>
-<p>Given a polygonal curve \( P=\langle p_1,\dots p_n\rangle \), <a class="el" href="structA.html">A</a> curve \( P&#39;=\langle p_{i_1},\dots p_{i_k}\rangle \) with \( 1=i_1 &lt; \dots &lt; i_k=n \) is said to <b>simplify</b> the curve \( P \). \( P(i,j) \) denotes the subpath from \( p_i \) to \( p_j \).</p>
+<p>Given a polygonal curve \( P=\langle p_1,\dots p_n\rangle \), A curve \( P&#39;=\langle p_{i_1},\dots p_{i_k}\rangle \) with \( 1=i_1 &lt; \dots &lt; i_k=n \) is said to <b>simplify</b> the curve \( P \). \( P(i,j) \) denotes the subpath from \( p_i \) to \( p_j \).</p>
 <p>Given a pair of indices \( 1 \leq i \leq j
 \leq n \), \( \delta_F(p_ip_j,P) \) denotes the Fréchet distance between the segment \( p_ip_j \) and the part \( P(i,j) \) of the curve. For the sake of clarity, the simplified notation \( error(i,j) =  \delta_F(p_ip_j,P) \) will sometimes be used. We also say that \( p_ip_j \) is a <b>shortcut</b>.</p>
 <p>In other words, the vertices of \( P&#39; \) form a subset of the vertices of \( P \), and the computation of \( P&#39; \) comes down to the selection of "shortcuts" \( p_ip_j \).</p>
@@ -259,7 +259,7 @@ direction. Moreover, we see from Algorithm 2 line
 6 that for each negative shift, we can have as many backpathes as
 active occulters. All in all, testing individually all the possible
 backpathes when a new point is added is too expensive.
-To solve this problem, we propose to maintain a `&amp;lsquo;set&amp;rsquo;' of the directions
+To solve this problem, we propose to maintain a "set" of the directions
 for which there exists a backpath of length greater than the error
  \_form#692.
 
@@ -353,7 +353,7 @@ Implementation in DGtal</h1>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -133,7 +133,7 @@ Introduction</h1>
 <p>In the following, we restrict our attention to metric spaces even if some of them are induced by norms.</p>
 <h1><a class="anchor" id="subConcepts"></a>
 Main concepts</h1>
-<p>In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, the concept of <a class="el" href="structDGtal_1_1concepts_1_1CMetricSpace.html" title="Aim: defines the concept of metric spaces.">CMetricSpace</a> is associated with metric space definition. <a class="el" href="structA.html">A</a> first refinement of this concept is the concept of <a class="el" href="structDGtal_1_1concepts_1_1CDigitalMetricSpace.html" title="Aim: defines the concept of digital metric spaces.">CDigitalMetricSpace</a> whose models implement distance functions on integer numbers (i.e. \((\mathbb{Z}^n, \mathbb{Z}, d)\)). For example,</p>
+<p>In <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a>, the concept of <a class="el" href="structDGtal_1_1concepts_1_1CMetricSpace.html" title="Aim: defines the concept of metric spaces.">CMetricSpace</a> is associated with metric space definition. A first refinement of this concept is the concept of <a class="el" href="structDGtal_1_1concepts_1_1CDigitalMetricSpace.html" title="Aim: defines the concept of digital metric spaces.">CDigitalMetricSpace</a> whose models implement distance functions on integer numbers (i.e. \((\mathbb{Z}^n, \mathbb{Z}, d)\)). For example,</p>
 <ul>
 <li><a class="el" href="classDGtal_1_1LpMetric.html" title="Aim: implements l_p metrics.">LpMetric</a> are models of <a class="el" href="structDGtal_1_1concepts_1_1CMetricSpace.html" title="Aim: defines the concept of metric spaces.">CMetricSpace</a> on \((\mathbb{R}^n, \mathbb{R}, d)\) spaces (i.e. all computations are performed on C++ "double").</li>
 <li>\( l_p\) metrics (<a class="el" href="classDGtal_1_1ExactPredicateLpSeparableMetric.html" title="Aim: implements separable l_p metrics with exact predicates.">ExactPredicateLpSeparableMetric</a> or <a class="el" href="classDGtal_1_1InexactPredicateLpSeparableMetric.html" title="Aim: implements separable l_p metrics with approximated predicates.">InexactPredicateLpSeparableMetric</a>) are models of <a class="el" href="structDGtal_1_1concepts_1_1CMetricSpace.html" title="Aim: defines the concept of metric spaces.">CMetricSpace</a> on \((\mathbb{Z}^n, \mathbb{Z}, d)\) for \(p&gt;1\) with specific separability methods.</li>
@@ -157,7 +157,7 @@ l_2\) metric, the power distance between a point \( x\) and a ball \((y,r)\) wit
 <h1><a class="anchor" id="subSepMetrics"></a>
 SeparableMetric Concept</h1>
 <p>We perform volumetric analysis using separable approaches (see <a class="el" href="moduleVolumetric.html">nD Volumetric Analysis using Separable Processes</a>), additional properties are required for the model of metrics (see <a class="el" href="citelist.html#CITEREF_Maurer2003PAMI">[90]</a>, <a class="el" href="citelist.html#CITEREF_Hirata1996">[64]</a>, <a class="el" href="citelist.html#CITEREF_dcoeurjo_metric14">[36]</a>).</p>
-<p>Such properties are related to a <em>monotonicity</em> property of the metric. In dimension 2, consider two points \( p(x,y)\), \(q(x&#39;,y&#39;)\) with \(x&lt;x&#39;\). Let \(r( x&#39;&#39;,0)\) be a point on the x-axis such that \(d(p,r) = d(q,r)\) and \( s(u,0)\) be another point on the x-axis. <a class="el" href="structA.html">A</a> metric \( d\) is <em>monotonic</em> if</p>
+<p>Such properties are related to a <em>monotonicity</em> property of the metric. In dimension 2, consider two points \( p(x,y)\), \(q(x&#39;,y&#39;)\) with \(x&lt;x&#39;\). Let \(r( x&#39;&#39;,0)\) be a point on the x-axis such that \(d(p,r) = d(q,r)\) and \( s(u,0)\) be another point on the x-axis. A metric \( d\) is <em>monotonic</em> if</p>
 <p class="formulaDsp">
 \[     u &lt; x&#39;&#39; \implies d(p,s) \leq d(q,s) \]
 </p>
@@ -223,7 +223,7 @@ Main models and Computational Costs for Volumetric Analysis</h1>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -127,7 +127,7 @@ The Boost Graph library.</h1>
 <li><a class="el" href="classDGtal_1_1DigitalSurface.html" title="Aim: Represents a set of n-1-cells in a nD space, together with adjacency relation between these cell...">DigitalSurface</a>.</li>
 <li><a class="el" href="classDGtal_1_1Object.html" title="Aim: An object (or digital object) represents a set in some digital space associated with a digital t...">Object</a>, since 0.9.2.</li>
 </ul>
-<dl class="section note"><dt>Note</dt><dd><a class="el" href="structA.html">A</a> natural question is why <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> graph concepts do not match exactly boost graph concepts. This is for mainly three reasons:<ul>
+<dl class="section note"><dt>Note</dt><dd>A natural question is why <a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> graph concepts do not match exactly boost graph concepts. This is for mainly three reasons:<ul>
 <li><a class="el" href="namespaceDGtal.html" title="DGtal is the top-level namespace which contains all DGtal functions and types.">DGtal</a> graph concepts are very light compared to boost graph, and new models are thus easier to define.</li>
 <li>boost graphs only handle finite graphs and we would like to see the adjacency graph of digital spaces as a graph.</li>
 <li>boost graphs do not handle implicitly defined graphs, like graphs discover on-the-fly. If you really need boost graph, a copy / conversion is still possible.</li>
@@ -147,7 +147,7 @@ Making DigitalSurface a boost graph model</h2>
 <div class="line"><span class="preprocessor">#include &lt;boost/graph/graph_concepts.hpp&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;boost/graph/breadth_first_search.hpp&gt;</span></div>
 <div class="line">...</div>
-</div><!-- fragment --><p><a class="el" href="structA.html">A</a> model of boost graph must satisfy a given number of traits (to define types) as well as functions acting on these types. This is done through specialization of boost::graph_traits. This is done for concrete realizations of template class <a class="el" href="classDGtal_1_1DigitalSurface.html" title="Aim: Represents a set of n-1-cells in a nD space, together with adjacency relation between these cell...">DigitalSurface</a>. The following snippet shows the boost graph way to get the types associated to a graph.</p>
+</div><!-- fragment --><p>A model of boost graph must satisfy a given number of traits (to define types) as well as functions acting on these types. This is done through specialization of boost::graph_traits. This is done for concrete realizations of template class <a class="el" href="classDGtal_1_1DigitalSurface.html" title="Aim: Represents a set of n-1-cells in a nD space, together with adjacency relation between these cell...">DigitalSurface</a>. The following snippet shows the boost graph way to get the types associated to a graph.</p>
 <div class="fragment"><div class="line"><span class="keyword">typedef</span> DigitalSurface&lt; .... &gt; Graph; <span class="comment">// your preferred model of digital surface</span></div>
 <div class="line"><span class="keyword">typedef</span> boost::graph_traits&lt;Graph&gt;::vertex_descriptor vertex_descriptor;   <span class="comment">// ie DigitalSurface::Vertex</span></div>
 <div class="line"><span class="keyword">typedef</span> boost::graph_traits&lt;Graph&gt;::edge_descriptor edge_descriptor;       <span class="comment">// ie DigitalSurface::Arc</span></div>
@@ -286,7 +286,7 @@ Wrapping Object as a boost graph</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGraph.html">Graph package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

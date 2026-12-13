@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['_7ea_0',['~a',['../structA.html#ab71b74c1ee1cebe396bdb0a85ed32035',1,'A::~A()'],['../structA.html#ab71b74c1ee1cebe396bdb0a85ed32035',1,'A::~A()'],['../structA.html#ab71b74c1ee1cebe396bdb0a85ed32035',1,'A::~A()']]],
+  ['_7e_5fa_0',['~_a',['../struct__A.html#aa69b8c9a8fbbdf4c8cedf28558635507',1,'_A::~_A()'],['../struct__A.html#aa69b8c9a8fbbdf4c8cedf28558635507',1,'_A::~_A()'],['../struct__A.html#aa69b8c9a8fbbdf4c8cedf28558635507',1,'_A::~_A()']]],
   ['_7ea1_1',['~A1',['../structA1.html#a00747b75d1fc140280488f2e9c36f11d',1,'A1']]],
   ['_7eaccflower2d_2',['~AccFlower2D',['../classDGtal_1_1AccFlower2D.html#ad37959cdfe081ef83667a9fd56d8bac2',1,'DGtal::AccFlower2D']]],
   ['_7ealias_3',['~Alias',['../classDGtal_1_1Alias.html#a135299e424df4d945c05a9b7bc7ba90e',1,'DGtal::Alias']]],

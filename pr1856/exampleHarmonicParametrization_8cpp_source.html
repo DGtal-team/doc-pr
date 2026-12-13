@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -211,13 +211,13 @@ $(document).ready(function(){initNavTree('exampleHarmonicParametrization_8cpp_so
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    std::cout&lt;&lt;<span class="stringliteral">&quot;Nb boundaries  = &quot;</span>&lt;&lt; chains.size() &lt;&lt; std::endl;</div>
 <div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span> </div>
 <div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="comment">//choose longest chain as boundary of the parametrization</span></div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <span class="keyword">auto</span> <a class="code hl_class" href="classB.html">B</a> = *std::max_element(chains.begin(),chains.end(),[] (<span class="keyword">const</span> chain&amp; <a class="code hl_class" href="structA.html">A</a>,<span class="keyword">const</span> chain&amp; <a class="code hl_class" href="classB.html">B</a>) {return A.size() &lt; B.size();});</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <span class="keyword">auto</span> B = *std::max_element(chains.begin(),chains.end(),[] (<span class="keyword">const</span> chain&amp; A,<span class="keyword">const</span> chain&amp; B) {return A.size() &lt; B.size();});</div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    IntegerVector boundary = IntegerVector::Zero(n);</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#ae931baebcf0de56dd5f3b9342207e4fd">Vertex</a> v : <a class="code hl_class" href="classB.html">B</a>)</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="testTriangulatedSurface_8cpp.html#ae931baebcf0de56dd5f3b9342207e4fd">Vertex</a> v : B)</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>        boundary(v) = 1;</div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span> </div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    std::pair&lt;Vector,Vector&gt; uv_b = FixBoundaryParametrization(<a class="code hl_class" href="classB.html">B</a>);<span class="comment">//maps boundary to circle</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    std::pair&lt;Vector,Vector&gt; uv_b = FixBoundaryParametrization(B);<span class="comment">//maps boundary to circle</span></div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <a class="code hl_variable" href="dgtalCalculus-geodesic_8cpp.html#a4e9d205fb8308b3d07478e48bf63308c">calculus</a> = <span class="keyword">new</span> PC(surfmesh);</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
@@ -295,7 +295,6 @@ $(document).ready(function(){initNavTree('exampleHarmonicParametrization_8cpp_so
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    polyscope::show();</div>
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    <span class="keywordflow">return</span> EXIT_SUCCESS;</div>
 <div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>}</div>
-<div class="ttc" id="aclassB_html"><div class="ttname"><a href="classB.html">B</a></div><div class="ttdef"><b>Definition</b> <a href="testPartialTemplateSpecialization_8cpp_source.html#l00062">testPartialTemplateSpecialization.cpp:63</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1DirichletConditions_html"><div class="ttname"><a href="classDGtal_1_1DirichletConditions.html">DGtal::DirichletConditions</a></div><div class="ttdoc">Aim: A helper class to solve a system with Dirichlet boundary conditions.</div><div class="ttdef"><b>Definition</b> <a href="DirichletConditions_8h_source.html#l00097">DirichletConditions.h:98</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1DirichletConditions_html_a3fbf86ae65740af6137af3e3f6d4424b"><div class="ttname"><a href="classDGtal_1_1DirichletConditions.html#a3fbf86ae65740af6137af3e3f6d4424b">DGtal::DirichletConditions::IntegerVector</a></div><div class="ttdeci">LinearAlgebraBackend::IntegerVector IntegerVector</div><div class="ttdef"><b>Definition</b> <a href="DirichletConditions_8h_source.html#l00105">DirichletConditions.h:105</a></div></div>
 <div class="ttc" id="aclassDGtal_1_1DirichletConditions_html_a54862b6e08f6034f0848a44642bf089a"><div class="ttname"><a href="classDGtal_1_1DirichletConditions.html#a54862b6e08f6034f0848a44642bf089a">DGtal::DirichletConditions::dirichletVector</a></div><div class="ttdeci">static DenseVector dirichletVector(const SparseMatrix &amp;A, const DenseVector &amp;b, const IntegerVector &amp;p, const DenseVector &amp;u)</div><div class="ttdef"><b>Definition</b> <a href="DirichletConditions_8h_source.html#l00170">DirichletConditions.h:170</a></div></div>
@@ -333,7 +332,6 @@ $(document).ready(function(){initNavTree('exampleHarmonicParametrization_8cpp_so
 <div class="ttc" id="afullConvexitySphereGeodesics_8cpp_html_a9b69eb98bda12d4cfd17ccc15a223abc"><div class="ttname"><a href="fullConvexitySphereGeodesics_8cpp.html#a9b69eb98bda12d4cfd17ccc15a223abc">Vertices</a></div><div class="ttdeci">SMesh::Vertices Vertices</div><div class="ttdef"><b>Definition</b> <a href="fullConvexitySphereGeodesics_8cpp_source.html#l00118">fullConvexitySphereGeodesics.cpp:118</a></div></div>
 <div class="ttc" id="anamespaceDGtal_html"><div class="ttname"><a href="namespaceDGtal.html">DGtal</a></div><div class="ttdoc">DGtal is the top-level namespace which contains all DGtal functions and types.</div></div>
 <div class="ttc" id="anamespaceDGtal_html_abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587"><div class="ttname"><a href="namespaceDGtal.html#abb201440d2d4b97d7078c6716a8d6f49ad20caec3b48a1eef164cb4ca81ba2587">DGtal::ProbingMode::L</a></div><div class="ttdeci">@ L</div></div>
-<div class="ttc" id="astructA_html"><div class="ttname"><a href="structA.html">A</a></div><div class="ttdef"><b>Definition</b> <a href="testCountedConstPtrOrConstPtr_8cpp_source.html#l00043">testCountedConstPtrOrConstPtr.cpp:43</a></div></div>
 <div class="ttc" id="astructDGtal_1_1SurfaceMesh_html"><div class="ttname"><a href="structDGtal_1_1SurfaceMesh.html">DGtal::SurfaceMesh</a></div><div class="ttdoc">Aim: Represents an embedded mesh as faces and a list of vertices. Vertices may be shared among faces ...</div><div class="ttdef"><b>Definition</b> <a href="SurfaceMesh_8h_source.html#l00091">SurfaceMesh.h:92</a></div></div>
 <div class="ttc" id="astructDGtal_1_1SurfaceMesh_html_a26bfbda7e780e4104ac3781dfbc785df"><div class="ttname"><a href="structDGtal_1_1SurfaceMesh.html#a26bfbda7e780e4104ac3781dfbc785df">DGtal::SurfaceMesh::Vertices</a></div><div class="ttdeci">std::vector&lt; Vertex &gt; Vertices</div><div class="ttdoc">The type that defines a list/range of vertices (e.g. to define faces)</div><div class="ttdef"><b>Definition</b> <a href="SurfaceMesh_8h_source.html#l00112">SurfaceMesh.h:112</a></div></div>
 <div class="ttc" id="astructDGtal_1_1SurfaceMesh_html_a4b9fada6e40d9a3389a5ae9a092da721"><div class="ttname"><a href="structDGtal_1_1SurfaceMesh.html#a4b9fada6e40d9a3389a5ae9a092da721">DGtal::SurfaceMesh::RealPoint</a></div><div class="ttdeci">TRealPoint RealPoint</div><div class="ttdef"><b>Definition</b> <a href="SurfaceMesh_8h_source.html#l00093">SurfaceMesh.h:93</a></div></div>
@@ -352,7 +350,7 @@ $(document).ready(function(){initNavTree('exampleHarmonicParametrization_8cpp_so
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="dir_d28a4824dc47e487b107a5db32ef43c4.html">examples</a></li><li class="navelem"><a class="el" href="dir_be8641fa4d4d5ebb6e23d02c55dfd0c9.html">io</a></li><li class="navelem"><a class="el" href="dir_cf18207636304ba8cfde9476819d956d.html">external-viewers</a></li><li class="navelem"><a class="el" href="dir_b29503d029c7bde6b5ea665425230733.html">polyscope</a></li><li class="navelem"><b>exampleHarmonicParametrization.cpp</b></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:13 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:15:44 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

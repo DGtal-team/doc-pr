@@ -35,7 +35,7 @@ window.MathJax = {
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.0</span>
+   <div id="projectname">DGtal<span id="projectnumber">&#160;2.2.1</span>
    </div>
   </td>
  </tr>
@@ -124,7 +124,7 @@ $(document).ready(function(){initNavTree('modulePlaneProbing.html',''); initResi
 <p>The following programs are related to this documentation: <a class="el" href="examplePlaneProbingTetrahedronEstimator_8cpp.html">geometry/surfaces/examplePlaneProbingTetrahedronEstimator.cpp</a>, <a class="el" href="examplePlaneProbingParallelepipedEstimator_8cpp.html">geometry/surfaces/examplePlaneProbingParallelepipedEstimator.cpp</a>, <a class="el" href="examplePlaneProbingSurfaceLocalEstimator_8cpp.html">geometry/surfaces/examplePlaneProbingSurfaceLocalEstimator.cpp</a>, <a class="el" href="testDigitalPlanePredicate_8cpp.html">testDigitalPlanePredicate.cpp</a>, <a class="el" href="testPlaneProbingTetrahedronEstimator_8cpp.html">testPlaneProbingTetrahedronEstimator.cpp</a>, <a class="el" href="testPlaneProbingParallelepipedEstimator_8cpp.html">testPlaneProbingParallelepipedEstimator.cpp</a>.</p>
 <h1><a class="anchor" id="sectPlaneProbing1"></a>
 Introduction to plane-probing algorithms</h1>
-<p><a class="el" href="structA.html">A</a> plane-probing algorithm (see <a class="el" href="citelist.html#CITEREF_LPRJMIV2017">[74]</a>, <a class="el" href="citelist.html#CITEREF_RLDGCI2019">[108]</a>, <a class="el" href="citelist.html#CITEREF_LMRJMIV2020">[78]</a> and <a class="el" href="citelist.html#CITEREF_Lu2022">[89]</a>) computes the normal vector of a set of digital points from a starting point and a predicate <b>InPlane:</b> "Is a point x in the set of digital points?". This predicate is used to probe the set as locally as possible and decide on-the-fly the next points to consider, in order to deform a particular set of points, which is tangent by construction. The growth direction is given by both arithmetic and geometric properties. The main characteristics of these algorithms is that <em>no</em> <em>parameter</em> is required for the analysis of the local geometry of digital surfaces. Furthermore, they present theoretical guarantees, most notably they extract the exact normal vector of any digital plane.</p>
+<p>A plane-probing algorithm (see <a class="el" href="citelist.html#CITEREF_LPRJMIV2017">[74]</a>, <a class="el" href="citelist.html#CITEREF_RLDGCI2019">[108]</a>, <a class="el" href="citelist.html#CITEREF_LMRJMIV2020">[78]</a> and <a class="el" href="citelist.html#CITEREF_Lu2022">[89]</a>) computes the normal vector of a set of digital points from a starting point and a predicate <b>InPlane:</b> "Is a point x in the set of digital points?". This predicate is used to probe the set as locally as possible and decide on-the-fly the next points to consider, in order to deform a particular set of points, which is tangent by construction. The growth direction is given by both arithmetic and geometric properties. The main characteristics of these algorithms is that <em>no</em> <em>parameter</em> is required for the analysis of the local geometry of digital surfaces. Furthermore, they present theoretical guarantees, most notably they extract the exact normal vector of any digital plane.</p>
 <h2><a class="anchor" id="subsectPlaneProbing11"></a>
 Tetrahedron-based probing methods</h2>
 <p>The first kind of plane-probing algorithms is based on the deformation of a tetrahedron. The objective of the algorithm is to iteratively update one vertex of this tetrahedron until one of its faces is parallel to the digital set. The update procedure will consist in selecting a point inside a <em>candidate</em> <em>set</em>. Multiple candidate sets have been proposed but we will start by describing the simplest one, the so-called <em>H-neighborhood</em>. We start by illustrating its behavior when the digital set is a digital plane segment. The next image shows the initial state of the estimator. We will denote by \(
@@ -313,7 +313,7 @@ Implementing your own candidate set</h2>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="index.html">DGtal - Digital Geometry Tools and Algorithms Library.</a></li><li class="navelem"><a class="el" href="packageGeometry.html">Geometry package</a></li>
-    <li class="footer">Generated on Tue Oct 13 2026 14:01:43 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sun Dec 13 2026 13:16:14 for DGtal by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
